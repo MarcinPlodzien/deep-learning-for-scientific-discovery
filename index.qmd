@@ -45,6 +45,9 @@ The course is for doctoral students of physics, mathematics, chemistry, biology 
 | 8 | [Guest Lecture](lectures/lecture-08.qmd) | |
 | 9 | [Decision Trees and Random Forests](lectures/lecture-09.qmd) | galaxy trees, Gini impurity, depth selection, regression trees, random forests, feature importance, comparison with a neural network; diabetes, Iris, breast cancer, MNIST |
 | 10 | [Reinforcement Learning: Values, Bellman Equations and Policy Gradients](lectures/lecture-10.qmd) | MDP, value functions, Bellman equations, value iteration, TD learning, Q-learning and the Q-table, exploration, REINFORCE with a baseline, deep Q-learning on the Lunar Lander, policy network on the cart-pole |
+| 11 | [Guest Lecture](lectures/lecture-11.qmd) | |
+| 12 | [Guest Lecture](lectures/lecture-12.qmd) | |
+| 13 | [From Text to Vectors: Counting, Word Vectors and Recurrent Networks](lectures/lecture-13.qmd) | a corpus of 61,000 abstracts, statistics of language, bag of words, TF-IDF, naive Bayes, LSA, tokens and BPE, word2vec in PyTorch and gensim, word vectors, convolution over words |
 
 ## Main reading
 

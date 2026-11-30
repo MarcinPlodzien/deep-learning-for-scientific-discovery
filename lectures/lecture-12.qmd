@@ -1,0 +1,7 @@
+---
+title: "12 · Guest Lecture"
+code-tools: false
+toc: false
+---
+
+Lecture 12 was a guest lecture.

@@ -23,7 +23,8 @@ REPO = "MarcinPlodzien/deep-learning-for-scientific-discovery"
 FOLDERS = {1: "Lecture_01-02_2026.10.06", 2: "Lecture_03_2026.10.13", 3: "Lecture_04_2026.10.14", 4: "Lecture_04_2026.10.14",
            5: "Lecture_05_2026.10.20", 6: "Lecture_06_2026.10.21", 7: "Lecture_07_2026.10.27",
            9: "Lecture_09_decision_trees_2026.11.10",
-           10: "Lecture_10_reinforcement_learning_2026.11.17"}
+           10: "Lecture_10_reinforcement_learning_2026.11.17",
+           13: "Lecture_13_large_language_models_2026.12.01"}
 DECKS = {
     1: dict(sections=["01a_discovery_story", "01_motivation", "02_ai_landscape", "03_learning_recipe", "04_breakthroughs", "05_closing"],
             subtitle=r"Lecture 1: & AI and Machine Learning\\ & Paradigms and Scientific Discovery"),
@@ -41,7 +42,8 @@ DECKS = {
             subtitle=r"Lecture 7: & Time Series\\ & AR, MA, ARMA and NVAR\\ & MLP, RNN and LSTM\\ & Neural ODEs and Physics-Informed Networks"),
     9: dict(as_is=True),
     10: dict(sections=["motivation", "setting", "values", "td", "qlearning", "policygradient", "deepq", "closing", "appendix"],
-             subtitle=r"Lecture 10: & Reinforcement Learning\\ & Value Functions and Bellman Equations\\ & Q-Learning and Policy Gradients\\ & Deep Networks in Place of Tables"),    # deck written as one main.tex with title, footer "Lecture 9" and no lecture date
+             subtitle=r"Lecture 10: & Reinforcement Learning\\ & Value Functions and Bellman Equations\\ & Q-Learning and Policy Gradients\\ & Deep Networks in Place of Tables"),
+    13: dict(as_is=True),    # deck written as one main.tex with title, footer "Lecture 9" and no lecture date
 }
 
 # lecture, source notebook (relative to the lecture folder), web name, title[, lecture folder if not FOLDERS[lecture]]
@@ -103,6 +105,11 @@ NOTEBOOKS = [
     (10, "notebook_2026-11-17-gridworld_bellman.ipynb", "gridworld-bellman", "Value functions and Bellman equations on a gridworld"),
     (10, "notebook_2026-11-17-policy_gradient_cartpole.ipynb", "policy-gradient-cartpole", "Policy gradient on the cart-pole"),
     (10, "notebook_2026-11-17-dqn_lunar_lander.ipynb", "dqn-lunar-lander", "Deep Q-learning on the Lunar Lander"),
+    (13, "notebook_2026-12-01-01-counting_words.ipynb", "counting-words", "Counting words: statistics of language, bag of words, TF-IDF and LSA"),
+    (13, "notebook_2026-12-01-02-tokens_and_word_vectors.ipynb", "tokens-and-word-vectors", "Tokens and word vectors"),
+    (13, "notebook_2026-12-01-03-training_word_vectors.ipynb", "training-word-vectors", "Training word vectors in PyTorch"),
+    (13, "notebook_2026-12-01-04-preview_words_to_knowledge.ipynb", "preview-words-to-knowledge", "Preview: from words to knowledge"),
+    (13, "notebook_2026-12-01-05-convolution_over_words.ipynb", "convolution-over-words", "Convolution over words"),
 ]
 
 # Lecture notes are published only for chapters that Marcin has approved (L7 2026-10-29; L5, L6, L9, L10 2026-11-09).

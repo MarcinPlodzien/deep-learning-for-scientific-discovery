@@ -1,0 +1,47 @@
+---
+title: "13 · From Text to Vectors: Counting, Word Vectors and Recurrent Networks"
+code-tools: false
+toc: false
+---
+
+To compute with text, a computer needs numbers. This lecture follows how a text becomes a vector, on a corpus of about 61,000 scientific abstracts from thirty fields. Counting words gives the bag of words and TF-IDF vectors, which already recognise the field of three abstracts in four, and latent semantic analysis finds topics in the counts, so that words used in the same documents get similar vectors.
+
+A tokenizer cuts any text into pieces from a fixed list, and word2vec learns a vector for every word by predicting its neighbours, so that words with similar contexts end up close and relations between words become directions. A recurrent network reads the words in order and carries a state from word to word, which lets it generate text, and attention in translation leads to the transformer of the next lecture.
+
+## Slides
+
+[Download the slides (PDF)](../slides/lecture-13.pdf){.btn .btn-outline-primary}
+
+<iframe src="../slides/lecture-13.pdf" width="100%" height="620" style="border:1px solid #dde6ef; border-radius:6px;"></iframe>
+
+## Notebooks
+
+::: {.nb-item}
+[Counting words](../notebooks/lecture-13/counting-words.ipynb)
+
+The corpus and how it was collected, statistics of letters and words, Zipf's and Heaps' laws, the bag of words, TF-IDF, field classification with logistic regression and naive Bayes, latent semantic analysis and a graph of meaning.
+:::
+
+::: {.nb-item}
+[Tokens and word vectors](../notebooks/lecture-13/tokens-and-word-vectors.ipynb)
+
+Segmentation, tokenization and normalisation, byte-pair encoding and the GPT-2 tokenizer, word vectors from gensim's word2vec and the published GloVe vectors, similarity and vector arithmetic.
+:::
+
+::: {.nb-item}
+[Training word vectors](../notebooks/lecture-13/training-word-vectors.ipynb)
+
+From words to integers to one-hot vectors, the embedding table, skip-gram and CBOW written in PyTorch and trained on the abstracts, and the emergence of word vectors during training.
+:::
+
+::: {.nb-item}
+[Preview: from words to knowledge](../notebooks/lecture-13/preview-words-to-knowledge.ipynb)
+
+Homework and a preview of the next lecture: five ways to turn an abstract into one vector compared, contextual vectors of a transformer, and the first steps from sentences to a knowledge graph.
+:::
+
+::: {.nb-item}
+[Convolution over words](../notebooks/lecture-13/convolution-over-words.ipynb)
+
+A one-dimensional convolutional network on frozen word vectors that reads word order within a window, trained to recognise the field of an abstract and compared with the bag-of-words classifiers.
+:::
