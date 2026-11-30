@@ -2,310 +2,310 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/about.html</loc>
-    <lastmod>2026-11-30T18:55:25.503Z</lastmod>
+    <lastmod>2026-11-30T21:36:03.744Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/index.html</loc>
-    <lastmod>2026-11-30T18:55:26.912Z</lastmod>
+    <lastmod>2026-11-30T21:36:04.258Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-01.html</loc>
-    <lastmod>2026-11-30T18:55:28.457Z</lastmod>
+    <lastmod>2026-11-30T21:36:04.714Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-02.html</loc>
-    <lastmod>2026-11-30T18:55:29.919Z</lastmod>
+    <lastmod>2026-11-30T21:36:05.199Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-03.html</loc>
-    <lastmod>2026-11-30T18:55:30.983Z</lastmod>
+    <lastmod>2026-11-30T21:36:05.645Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-04.html</loc>
-    <lastmod>2026-11-30T18:55:32.259Z</lastmod>
+    <lastmod>2026-11-30T21:36:06.091Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-05.html</loc>
-    <lastmod>2026-11-30T18:55:33.458Z</lastmod>
+    <lastmod>2026-11-30T21:36:06.530Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-06.html</loc>
-    <lastmod>2026-11-30T18:55:34.757Z</lastmod>
+    <lastmod>2026-11-30T21:36:06.986Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-07.html</loc>
-    <lastmod>2026-11-30T18:55:36.113Z</lastmod>
+    <lastmod>2026-11-30T21:36:07.474Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-08.html</loc>
-    <lastmod>2026-11-30T18:55:37.091Z</lastmod>
+    <lastmod>2026-11-30T21:36:07.901Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-09.html</loc>
-    <lastmod>2026-11-30T18:55:39.192Z</lastmod>
+    <lastmod>2026-11-30T21:36:08.364Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-10.html</loc>
-    <lastmod>2026-11-30T18:55:41.660Z</lastmod>
+    <lastmod>2026-11-30T21:36:08.812Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-11.html</loc>
-    <lastmod>2026-11-30T18:55:43.662Z</lastmod>
+    <lastmod>2026-11-30T21:36:09.216Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-12.html</loc>
-    <lastmod>2026-11-30T18:55:45.185Z</lastmod>
+    <lastmod>2026-11-30T21:36:09.664Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/lectures/lecture-13.html</loc>
-    <lastmod>2026-11-30T18:55:46.119Z</lastmod>
+    <lastmod>2026-11-30T21:36:10.114Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-01/lab-001-python-matplotlib-pandas.html</loc>
-    <lastmod>2026-11-30T18:55:54.103Z</lastmod>
+    <lastmod>2026-11-30T21:36:11.826Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-01/lab-002-numpy.html</loc>
-    <lastmod>2026-11-30T18:55:56.966Z</lastmod>
+    <lastmod>2026-11-30T21:36:12.845Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-01/lab-003-pytorch.html</loc>
-    <lastmod>2026-11-30T18:56:03.207Z</lastmod>
+    <lastmod>2026-11-30T21:36:14.600Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-02/lab-004-automatic-differentiation.html</loc>
-    <lastmod>2026-11-30T18:56:06.943Z</lastmod>
+    <lastmod>2026-11-30T21:36:16.087Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-02/lab-005-n-pendulum.html</loc>
-    <lastmod>2026-11-30T18:56:12.688Z</lastmod>
+    <lastmod>2026-11-30T21:36:18.495Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-02/lab-006-uat-and-minimisers.html</loc>
-    <lastmod>2026-11-30T18:56:17.863Z</lastmod>
+    <lastmod>2026-11-30T21:36:20.139Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-02/lab-007-building-and-training.html</loc>
-    <lastmod>2026-11-30T18:56:23.906Z</lastmod>
+    <lastmod>2026-11-30T21:36:22.034Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-02/lab-008-analysing-networks.html</loc>
-    <lastmod>2026-11-30T18:56:27.399Z</lastmod>
+    <lastmod>2026-11-30T21:36:23.398Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-02/lab-009-mnist.html</loc>
-    <lastmod>2026-11-30T18:56:31.370Z</lastmod>
+    <lastmod>2026-11-30T21:36:25.118Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-02/universal-approximation-steps.html</loc>
-    <lastmod>2026-11-30T18:56:33.571Z</lastmod>
+    <lastmod>2026-11-30T21:36:26.103Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-03/cam-cifar10.html</loc>
-    <lastmod>2026-11-30T18:56:35.361Z</lastmod>
+    <lastmod>2026-11-30T21:36:27.118Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-03/lab-013a-cnn-pytorch.html</loc>
-    <lastmod>2026-11-30T18:56:39.480Z</lastmod>
+    <lastmod>2026-11-30T21:36:29.248Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-03/lab-013b-cnn-jax.html</loc>
-    <lastmod>2026-11-30T18:56:43.966Z</lastmod>
+    <lastmod>2026-11-30T21:36:31.778Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-03/limits-of-deep-networks.html</loc>
-    <lastmod>2026-11-30T18:56:45.316Z</lastmod>
+    <lastmod>2026-11-30T21:36:33.147Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-04/bloodmnist-cnn-regularisation-cam.html</loc>
-    <lastmod>2026-11-30T18:56:48.941Z</lastmod>
+    <lastmod>2026-11-30T21:36:35.309Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-04/convolution-and-ising.html</loc>
-    <lastmod>2026-11-30T18:56:50.148Z</lastmod>
+    <lastmod>2026-11-30T21:36:36.685Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-04/lab-010-ising-monte-carlo.html</loc>
-    <lastmod>2026-11-30T18:56:52.308Z</lastmod>
+    <lastmod>2026-11-30T21:36:37.825Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-04/lab-011-cnn-tc.html</loc>
-    <lastmod>2026-11-30T18:56:54.460Z</lastmod>
+    <lastmod>2026-11-30T21:36:39.202Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-04/lab-012-onsager.html</loc>
-    <lastmod>2026-11-30T18:56:56.462Z</lastmod>
+    <lastmod>2026-11-30T21:36:40.682Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-04/lab-014a-transfer-pytorch.html</loc>
-    <lastmod>2026-11-30T18:57:00.067Z</lastmod>
+    <lastmod>2026-11-30T21:36:42.984Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-04/lab-014b-transfer-jax.html</loc>
-    <lastmod>2026-11-30T18:57:04.257Z</lastmod>
+    <lastmod>2026-11-30T21:36:45.778Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-05/unsupervised-learning.html</loc>
-    <lastmod>2026-11-30T18:57:11.782Z</lastmod>
+    <lastmod>2026-11-30T21:36:48.945Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-06/beta-vae.html</loc>
-    <lastmod>2026-11-30T18:57:14.659Z</lastmod>
+    <lastmod>2026-11-30T21:36:50.984Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-06/conditional-generation.html</loc>
-    <lastmod>2026-11-30T18:57:17.727Z</lastmod>
+    <lastmod>2026-11-30T21:36:52.940Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-06/galaxy-beta-vae.html</loc>
-    <lastmod>2026-11-30T18:57:20.295Z</lastmod>
+    <lastmod>2026-11-30T21:36:55.002Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-06/generative-models.html</loc>
-    <lastmod>2026-11-30T18:57:26.004Z</lastmod>
+    <lastmod>2026-11-30T21:36:57.606Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-06/ising-cvae.html</loc>
-    <lastmod>2026-11-30T18:57:28.403Z</lastmod>
+    <lastmod>2026-11-30T21:36:59.459Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-06/lab-015-trajectories.html</loc>
-    <lastmod>2026-11-30T18:57:34.443Z</lastmod>
+    <lastmod>2026-11-30T21:37:02.567Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-06/latent-space.html</loc>
-    <lastmod>2026-11-30T18:57:38.018Z</lastmod>
+    <lastmod>2026-11-30T21:37:04.845Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/central-england-temperature.html</loc>
-    <lastmod>2026-11-30T18:57:42.164Z</lastmod>
+    <lastmod>2026-11-30T21:37:07.010Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/comparison-of-models.html</loc>
-    <lastmod>2026-11-30T18:57:47.471Z</lastmod>
+    <lastmod>2026-11-30T21:37:09.974Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/exercise-enso.html</loc>
-    <lastmod>2026-11-30T18:57:49.792Z</lastmod>
+    <lastmod>2026-11-30T21:37:11.660Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/exercise-sp500.html</loc>
-    <lastmod>2026-11-30T18:57:52.554Z</lastmod>
+    <lastmod>2026-11-30T21:37:13.566Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/koopman-operator.html</loc>
-    <lastmod>2026-11-30T18:57:55.750Z</lastmod>
+    <lastmod>2026-11-30T21:37:15.409Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/linear-models-and-nvar.html</loc>
-    <lastmod>2026-11-30T18:58:00.164Z</lastmod>
+    <lastmod>2026-11-30T21:37:17.842Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/lstm-forecaster.html</loc>
-    <lastmod>2026-11-30T18:58:03.904Z</lastmod>
+    <lastmod>2026-11-30T21:37:19.675Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/mlp-forecaster.html</loc>
-    <lastmod>2026-11-30T18:58:06.905Z</lastmod>
+    <lastmod>2026-11-30T21:37:21.975Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/neural-ode.html</loc>
-    <lastmod>2026-11-30T18:58:09.986Z</lastmod>
+    <lastmod>2026-11-30T21:37:24.366Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/pendulum-unknown-friction.html</loc>
-    <lastmod>2026-11-30T18:58:11.768Z</lastmod>
+    <lastmod>2026-11-30T21:37:25.479Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/physics-informed-networks.html</loc>
-    <lastmod>2026-11-30T18:58:15.717Z</lastmod>
+    <lastmod>2026-11-30T21:37:28.058Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/rnn-forecaster.html</loc>
-    <lastmod>2026-11-30T18:58:21.594Z</lastmod>
+    <lastmod>2026-11-30T21:37:30.525Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/signals-and-predictability.html</loc>
-    <lastmod>2026-11-30T18:58:28.579Z</lastmod>
+    <lastmod>2026-11-30T21:37:34.239Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-07/sunspots.html</loc>
-    <lastmod>2026-11-30T18:58:33.193Z</lastmod>
+    <lastmod>2026-11-30T21:37:36.519Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/breast-cancer-tree.html</loc>
-    <lastmod>2026-11-30T18:58:34.492Z</lastmod>
+    <lastmod>2026-11-30T21:37:37.103Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/concentration-response-tree.html</loc>
-    <lastmod>2026-11-30T18:58:37.022Z</lastmod>
+    <lastmod>2026-11-30T21:37:37.969Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/diabetes-progression-classes.html</loc>
-    <lastmod>2026-11-30T18:58:40.913Z</lastmod>
+    <lastmod>2026-11-30T21:37:38.542Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/diabetes-regression-tree.html</loc>
-    <lastmod>2026-11-30T18:58:43.880Z</lastmod>
+    <lastmod>2026-11-30T21:37:39.210Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/galaxy-classification-tree.html</loc>
-    <lastmod>2026-11-30T18:58:45.504Z</lastmod>
+    <lastmod>2026-11-30T21:37:39.755Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/galaxy-forests-networks.html</loc>
-    <lastmod>2026-11-30T18:58:46.386Z</lastmod>
+    <lastmod>2026-11-30T21:37:40.661Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/iris-classification-tree.html</loc>
-    <lastmod>2026-11-30T18:58:47.983Z</lastmod>
+    <lastmod>2026-11-30T21:37:41.200Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/iris-diabetes-forests.html</loc>
-    <lastmod>2026-11-30T18:58:49.074Z</lastmod>
+    <lastmod>2026-11-30T21:37:41.740Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/mnist-trees.html</loc>
-    <lastmod>2026-11-30T18:58:50.352Z</lastmod>
+    <lastmod>2026-11-30T21:37:42.329Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/tree-foundations.html</loc>
-    <lastmod>2026-11-30T18:58:51.659Z</lastmod>
+    <lastmod>2026-11-30T21:37:43.592Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-09/trees-forests-neural-networks.html</loc>
-    <lastmod>2026-11-30T18:58:53.002Z</lastmod>
+    <lastmod>2026-11-30T21:37:44.133Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-10/dqn-lunar-lander.html</loc>
-    <lastmod>2026-11-30T18:58:56.043Z</lastmod>
+    <lastmod>2026-11-30T21:37:45.595Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-10/gridworld-bellman.html</loc>
-    <lastmod>2026-11-30T18:59:00.378Z</lastmod>
+    <lastmod>2026-11-30T21:37:47.535Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-10/policy-gradient-cartpole.html</loc>
-    <lastmod>2026-11-30T18:59:02.352Z</lastmod>
+    <lastmod>2026-11-30T21:37:48.443Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-13/convolution-over-words.html</loc>
-    <lastmod>2026-11-30T18:59:05.729Z</lastmod>
+    <lastmod>2026-11-30T21:37:49.976Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-13/counting-words.html</loc>
-    <lastmod>2026-11-30T18:59:15.515Z</lastmod>
+    <lastmod>2026-11-30T21:37:54.492Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-13/preview-words-to-knowledge.html</loc>
-    <lastmod>2026-11-30T18:59:20.252Z</lastmod>
+    <lastmod>2026-11-30T21:37:57.412Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-13/tokens-and-word-vectors.html</loc>
-    <lastmod>2026-11-30T18:59:25.442Z</lastmod>
+    <lastmod>2026-11-30T21:38:00.363Z</lastmod>
   </url>
   <url>
     <loc>https://marcinplodzien.github.io/deep-learning-for-scientific-discovery/notebooks/lecture-13/training-word-vectors.html</loc>
-    <lastmod>2026-11-30T18:59:28.445Z</lastmod>
+    <lastmod>2026-11-30T21:38:03.025Z</lastmod>
   </url>
 </urlset>
