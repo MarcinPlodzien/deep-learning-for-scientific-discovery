@@ -11,6 +11,7 @@ A tokenizer cuts any text into pieces from a fixed list, and word2vec learns a v
 ## Slides
 
 [Download the slides (PDF)](../slides/lecture-13.pdf){.btn .btn-outline-primary}
+[Lecture notes (PDF)](../notes/lecture-13.pdf){.btn .btn-outline-primary}
 
 <iframe src="../slides/lecture-13.pdf" width="100%" height="620" style="border:1px solid #dde6ef; border-radius:6px;"></iframe>
 

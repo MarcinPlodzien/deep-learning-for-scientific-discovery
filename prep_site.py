@@ -112,7 +112,7 @@ NOTEBOOKS = [
     (13, "notebook_2026-12-01-05-convolution_over_words.ipynb", "convolution-over-words", "Convolution over words"),
 ]
 
-# Lecture notes are published only for chapters that Marcin has approved (L7 2026-10-29; L5, L6, L9, L10 2026-11-09).
+# Lecture notes are published only for chapters that Marcin has approved (L7 2026-10-29; L5, L6, L9, L10 2026-11-09; L13 2026-12-01).
 # files published next to the notebooks: (lecture, source relative to the lecture folder, web path)
 EXTRA_FILES = [
     (3, "Notebooks/results/model_E.pt", "weights/lecture-03/model_E.pt"),
@@ -122,6 +122,7 @@ EXTRA_FILES = [
     (7, "lecture_notes/lecture_07_notes.pdf", "notes/lecture-07.pdf"),
     (9, "lecture_notes/lecture_09_notes.pdf", "notes/lecture-09.pdf"),
     (10, "lecture_notes/lecture_10_notes.pdf", "notes/lecture-10.pdf"),
+    (13, "lecture_notes/lecture_13_notes.pdf", "notes/lecture-13.pdf"),
     (9, "Notebooks/lecture09_data.py", "notebooks/lecture-09/lecture09_data.py"),
     (9, "Notebooks/data/galaxy10_measurements.csv", "notebooks/lecture-09/data/galaxy10_measurements.csv"),
 ]
