@@ -771,7 +771,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <section id="software-environment" class="level2">
 <h2 class="anchored" data-anchor-id="software-environment">Software environment</h2>
 <p>The function <code>ensure</code> imports a package and installs it with pip if the import fails, here gensim, PyTorch and scikit-learn. On Colab most of them are present already, and on any machine only the missing ones are installed.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:14.810182Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:14.809836Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:16.747207Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:16.746787Z&quot;}" data-execution_count="1">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:27.606720Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:27.606360Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.336723Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.336302Z&quot;}" data-execution_count="1">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> importlib, subprocess, sys</span>
@@ -785,7 +785,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The standard-library modules for files, regular expressions, JSON, timing and web requests are imported together with numpy for arrays, pandas for tables and matplotlib for figures. Emptying the variable <code>CUDA_VISIBLE_DEVICES</code> keeps every library on the CPU. The generator <code>rng</code> draws random numbers from the fixed seed 0, so that every run gives the same samples and the same plots.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:16.749448Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:16.749148Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.168618Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.168013Z&quot;}" data-execution_count="2">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.338885Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.338601Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.724317Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.723759Z&quot;}" data-execution_count="2">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> os, re, json, time, collections, itertools, urllib.request, urllib.parse, urllib.error</span>
@@ -798,7 +798,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>Two helpers store the results. <code>record(key, value)</code> writes one number into the file <code>nb_results/numbers.json</code> and keeps the numbers already stored there, and <code>save_fig(name)</code> saves the current matplotlib figure as <code>nb_results/name.pdf</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.170916Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.170560Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.174604Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.174049Z&quot;}" data-execution_count="3">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.726587Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.726316Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.730327Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.729920Z&quot;}" data-execution_count="3">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Figures are saved here as PDF and key numbers in numbers.json.</span></span>
@@ -814,7 +814,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The figures use fixed colours, the list <code>cols</code> with one colour for each of the thirty fields and the dictionary <code>GCOL</code> with one colour for each of the five groups of fields.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.176633Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.176314Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.199972Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.199486Z&quot;}" data-execution_count="4">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.732151Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.731774Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.755977Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.755482Z&quot;}" data-execution_count="4">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># colours: thirty fields, and five groups of fields</span></span>
@@ -828,7 +828,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </div>
 </div>
 <p>PyTorch [7] is imported with its module of layers <code>torch.nn</code> (as <code>nn</code>) and its module of functions without parameters <code>torch.nn.functional</code> (as <code>F</code>), <code>torch.manual_seed(0)</code> fixes its random numbers, <code>torch.set_num_threads(4)</code> limits it to four threads of the processor, and the variable <code>device</code> keeps every computation on the CPU.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.201946Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.201712Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.217340Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.216895Z&quot;}" data-execution_count="5">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.757542Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.757294Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.776655Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.775411Z&quot;}" data-execution_count="5">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> torch, torch.nn <span class="im">as</span> nn, torch.nn.functional <span class="im">as</span> F</span>
@@ -843,7 +843,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <p>The abstracts come from three public databases. Physics, mathematics, machine learning, economics, biological physics and four fields of quantitative biology come from the arXiv preprint server, whose descriptive metadata, abstracts included, may be reused freely under the CC0 public-domain dedication (<a href="https://info.arxiv.org/help/api/tou.html">arXiv API terms of use</a>). Cardiology, oncology, infectious diseases and neurology come from PubMed, the database of biomedical literature of the US National Library of Medicine, which states that publishers or authors may hold the copyright of the abstracts (<a href="https://www.ncbi.nlm.nih.gov/home/about/policies/">NLM policies</a>). Ecology, botany, zoology, microbiology, the social sciences and the humanities come from the Directory of Open Access Journals (DOAJ), whose article metadata is released under CC0 (<a href="https://doaj.org/terms/">DOAJ terms</a>).</p>
 <p>The corpus was collected through the public web interfaces of the three databases. For every field and year the interface reported how many articles exist, and articles were taken from random positions in that list, so that every field covers the decade evenly. From arXiv only articles whose primary category is the field were kept, and from PubMed and DOAJ only English abstracts of at least sixty words. The result is stored in the course repository on GitHub as one table per field, with the columns identifier, field, year, date, title and abstract. The tables of the medical fields hold only the PubMed identifiers, because of the copyright, and the abstracts are fetched from PubMed when the code first runs. Every table is downloaded once and kept in the folder <code>data/abstracts</code>, from which later runs read it. Only if the repository cannot be reached does the code collect the abstracts again from the original interfaces, which takes long.</p>
 <p><code>GROUPS</code> maps each group to the short codes of its fields, <code>FIELDS</code> lists all thirty codes in the order of the groups, <code>GROUP_OF</code> gives the group of a field and <code>NAMES</code> its full name.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.219313Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.219121Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.232100Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.231752Z&quot;}" data-execution_count="6">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.780932Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.780239Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.789265Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.788828Z&quot;}" data-execution_count="6">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>GROUPS <span class="op">=</span> {</span>
@@ -867,7 +867,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>Each field comes from one of three sources. <code>ARXIV</code> lists the arXiv categories, <code>PUBMED</code> gives for each medical field its PubMed search term, a major subject heading of the Medical Subject Headings, and <code>DOAJ</code> gives for each of the other fields its subject in the Directory of Open Access Journals.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.233971Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.233652Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.254070Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.253543Z&quot;}" data-execution_count="7">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.790538Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.790286Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.819307Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.818944Z&quot;}" data-execution_count="7">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>ARXIV <span class="op">=</span> GROUPS[<span class="st">"physical sciences"</span>] <span class="op">+</span> GROUPS[<span class="st">"computing and economics"</span>] <span class="op">+</span> GROUPS[<span class="st">"life sciences"</span>][:<span class="dv">5</span>]</span>
@@ -880,28 +880,36 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The prepared tables lie in the course repository on GitHub, under the address <code>DATA_BASE</code>, and a local copy is kept in the folder <code>data/abstracts</code>. The function <code>get</code> downloads one address, <code>clean</code> replaces every run of white space by a single space, and <code>COLS</code> names the six columns of every table, the identifier, field, year, date, title and abstract.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.255782Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.255521Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.275417Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.275102Z&quot;}" data-execution_count="8">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.820595Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.820453Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.841410Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.840999Z&quot;}" data-execution_count="8">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>DATA_BASE <span class="op">=</span> <span class="st">"https://raw.githubusercontent.com/MarcinPlodzien/deep-learning-for-scientific-discovery/main/data/lecture-13/"</span></span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>LOCAL <span class="op">=</span> <span class="st">"data/abstracts"</span></span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>YEARS <span class="op">=</span> <span class="bu">range</span>(<span class="dv">2015</span>, <span class="dv">2026</span>)</span>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>UA <span class="op">=</span> {<span class="st">"User-Agent"</span>: <span class="st">"course-notebook"</span>}</span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>get <span class="op">=</span> <span class="kw">lambda</span> url: urllib.request.urlopen(urllib.request.Request(url, headers<span class="op">=</span>UA), timeout<span class="op">=</span><span class="dv">120</span>).read()</span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>clean <span class="op">=</span> <span class="kw">lambda</span> s: re.sub(<span class="vs">r"\s+"</span>, <span class="st">" "</span>, s <span class="kw">or</span> <span class="st">""</span>).strip()</span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>COLS <span class="op">=</span> [<span class="st">"id"</span>, <span class="st">"field"</span>, <span class="st">"year"</span>, <span class="st">"date"</span>, <span class="st">"title"</span>, <span class="st">"abstract"</span>]</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get(url, tries<span class="op">=</span><span class="dv">5</span>):</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Download a URL. On a network error, wait 2, 4, 8, 16 s and try again."""</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(tries):</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">try</span>:</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> urllib.request.urlopen(urllib.request.Request(url, headers<span class="op">=</span>UA), timeout<span class="op">=</span><span class="dv">120</span>).read()</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">except</span> <span class="pp">Exception</span>:</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> k <span class="op">==</span> tries <span class="op">-</span> <span class="dv">1</span>:</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>                <span class="cf">raise</span></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>            time.sleep(<span class="dv">2</span> <span class="op">**</span> (k <span class="op">+</span> <span class="dv">1</span>))</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>clean <span class="op">=</span> <span class="kw">lambda</span> s: re.sub(<span class="vs">r"\s+"</span>, <span class="st">" "</span>, s <span class="kw">or</span> <span class="st">""</span>).strip()</span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>COLS <span class="op">=</span> [<span class="st">"id"</span>, <span class="st">"field"</span>, <span class="st">"year"</span>, <span class="st">"date"</span>, <span class="st">"title"</span>, <span class="st">"abstract"</span>]</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 </div>
 <p>The prepared table of a medical field stores only the PubMed identifiers of its articles, because the abstracts may be protected by the copyright of their publishers. <code>pubmed_by_ids</code> fetches the articles for these identifiers from the <code>efetch</code> service of PubMed, two hundred per request, and returns a table with the columns <code>COLS</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.277040Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.276888Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.291612Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.291335Z&quot;}" data-execution_count="9">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.842722Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.842528Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.857596Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.857188Z&quot;}" data-execution_count="9">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> pubmed_by_ids(field, ids):</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Fetch PubMed abstracts for a list of identifiers (the prepared file stores only the identifiers)."""</span></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    base, rows <span class="op">=</span> <span class="st">"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"</span>, []</span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    pmids <span class="op">=</span> [<span class="bu">str</span>(i).replace(<span class="st">"pmid:"</span>, <span class="st">""</span>) <span class="cf">for</span> i <span class="kw">in</span> ids.<span class="bu">id</span>]<span class="op">;</span> year <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">zip</span>(pmids, ids.year))</span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">0</span>, <span class="bu">len</span>(pmids), <span class="dv">200</span>):</span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>        q <span class="op">=</span> urllib.parse.urlencode({<span class="st">"db"</span>: <span class="st">"pubmed"</span>, <span class="st">"id"</span>: <span class="st">","</span>.join(pmids[k:k <span class="op">+</span> <span class="dv">200</span>]), <span class="st">"retmode"</span>: <span class="st">"xml"</span>, <span class="st">"tool"</span>: <span class="st">"course-notebook"</span>})</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">0</span>, <span class="bu">len</span>(pmids), <span class="dv">100</span>):</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>        q <span class="op">=</span> urllib.parse.urlencode({<span class="st">"db"</span>: <span class="st">"pubmed"</span>, <span class="st">"id"</span>: <span class="st">","</span>.join(pmids[k:k <span class="op">+</span> <span class="dv">100</span>]), <span class="st">"retmode"</span>: <span class="st">"xml"</span>, <span class="st">"tool"</span>: <span class="st">"course-notebook"</span>})</span>
 <span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> art <span class="kw">in</span> ET.fromstring(get(base <span class="op">+</span> <span class="st">"efetch.fcgi?"</span> <span class="op">+</span> q)).<span class="bu">iter</span>(<span class="st">"PubmedArticle"</span>):</span>
 <span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>            p <span class="op">=</span> art.findtext(<span class="st">".//PMID"</span>)<span class="op">;</span> t <span class="op">=</span> art.find(<span class="st">".//ArticleTitle"</span>)</span>
 <span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>            abst <span class="op">=</span> clean(<span class="st">" "</span>.join(<span class="st">""</span>.join(a.itertext()) <span class="cf">for</span> a <span class="kw">in</span> art.findall(<span class="st">".//Abstract/AbstractText"</span>)))</span>
@@ -912,7 +920,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>load_field(f)</code> returns the table of the field <code>f</code>. It reads the local copy if one exists, otherwise the prepared table from the repository, and saves it locally. Only if the repository cannot be reached does it call <code>download_field</code>, the full download from the original sources.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.292933Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.292814Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.313293Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.312999Z&quot;}" data-execution_count="10">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.858863Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.858757Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.879526Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.879171Z&quot;}" data-execution_count="10">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> load_field(f):</span>
@@ -920,20 +928,26 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> os.path.exists(path):</span>
 <span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> pd.read_csv(path, dtype<span class="op">=</span>{<span class="st">"id"</span>: <span class="bu">str</span>})          <span class="co"># identifiers as text: 1509.05310 keeps its last zero</span></span>
 <span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    os.makedirs(LOCAL, exist_ok<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">try</span>:</span>
-<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> f <span class="kw">in</span> PUBMED:</span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> f <span class="kw">in</span> PUBMED:</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">try</span>:</span>
 <span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>            part <span class="op">=</span> pubmed_by_ids(f, pd.read_csv(DATA_BASE <span class="op">+</span> <span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">_2015_2025_ids.csv"</span>))</span>
-<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
-<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>            part <span class="op">=</span> pd.read_csv(DATA_BASE <span class="op">+</span> <span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">_2015_2025.csv"</span>, dtype<span class="op">=</span>{<span class="st">"id"</span>: <span class="bu">str</span>})</span>
-<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">except</span> <span class="pp">Exception</span> <span class="im">as</span> err:</span>
-<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">: prepared file not available (</span><span class="sc">{</span>err<span class="sc">}</span><span class="ss">); downloading from the source, which can take long"</span>)</span>
-<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>        part <span class="op">=</span> download_field(f)</span>
-<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>    part.to_csv(path, index<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> part</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">except</span> <span class="pp">Exception</span> <span class="im">as</span> err:</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">: PubMed did not answer (</span><span class="sc">{</span>err<span class="sc">}</span><span class="ss">). This field is skipped now; run the cell again later to add it."</span>)</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> pd.DataFrame(columns<span class="op">=</span>COLS)</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>        part.to_csv(path, index<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> part</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">try</span>:</span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">True</span>:</span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>            part <span class="op">=</span> pd.read_csv(DATA_BASE <span class="op">+</span> <span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">_2015_2025.csv"</span>, dtype<span class="op">=</span>{<span class="st">"id"</span>: <span class="bu">str</span>})</span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">except</span> <span class="pp">Exception</span> <span class="im">as</span> err:</span>
+<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">: prepared file not available (</span><span class="sc">{</span>err<span class="sc">}</span><span class="ss">); downloading from the source, which can take long"</span>)</span>
+<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>        part <span class="op">=</span> download_field(f)</span>
+<span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>    part.to_csv(path, index<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> part</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 </div>
 <p>The functions of the full download repeat the collection of the corpus from arXiv, PubMed and DOAJ. They run only when the prepared tables cannot be reached, and they can be run without reading them. <code>arxiv_page</code> requests one page of results from the arXiv API and waits three seconds, as the API asks, and <code>arxiv_months</code> counts the papers of every month of a year.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.314998Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.314862Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.329366Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.329069Z&quot;}" data-execution_count="11">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.881082Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.880886Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.896308Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.895849Z&quot;}" data-execution_count="11">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- full download from the sources (used only when the prepared files cannot be reached)</span></span>
@@ -959,7 +973,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>arxiv_year</code> draws up to <code>k</code> papers of one category and year. The API returns at most ten thousand results per query, so it picks a month with a probability proportional to its number of papers and reads fifty papers from a random position in that month, keeping only papers whose primary category is the field.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.330870Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.330653Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.354125Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.353387Z&quot;}" data-execution_count="12">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.898156Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.897866Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.918229Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.917914Z&quot;}" data-execution_count="12">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> arxiv_year(cat, year, k, seen, rng):</span>
@@ -988,7 +1002,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>pubmed_year</code> asks the <code>esearch</code> service for up to a thousand English articles of one year with an abstract, shuffles their identifiers and fetches them until <code>k</code> abstracts of at least sixty words are found.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.357060Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.356955Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.379082Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.378263Z&quot;}" data-execution_count="13">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.919571Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.919450Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.939641Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.939312Z&quot;}" data-execution_count="13">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> pubmed_year(field, term, year, k, seen, rng):</span>
@@ -1010,7 +1024,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>doaj_year</code> reads pages of one hundred articles of a subject and year from the DOAJ in random order. It keeps abstracts of at least sixty words in which ten common English words, such as <em>the</em>, <em>and</em> and <em>of</em>, make up at least twelve per cent of the words, a test that removes abstracts written in other languages.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.382331Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.382141Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.403510Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.402729Z&quot;}" data-execution_count="14">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.941038Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.940875Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.961284Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.960737Z&quot;}" data-execution_count="14">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> doaj_year(field, subject, year, k, seen, rng):</span>
@@ -1032,7 +1046,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>download_field</code> collects up to two hundred abstracts per year from 2015 to 2025 for one field from its source, with a random generator of fixed seed and a set <code>seen</code> that prevents an article from being taken twice.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.407228Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.406894Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:17.428267Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:17.427364Z&quot;}" data-execution_count="15">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.963325Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.962991Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:29.982062Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:29.981798Z&quot;}" data-execution_count="15">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> download_field(f, per_year<span class="op">=</span><span class="dv">200</span>):</span>
@@ -1049,7 +1063,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The thirty tables, one per field, are stacked into one pandas <code>DataFrame</code>, <code>df</code>, with one row per abstract. <code>pd.concat</code> puts them one under the other in the order of <code>FIELDS</code>, and <code>ignore_index=True</code> numbers the rows afresh from 0. The number of rows from each of the three sources shows that every table has arrived.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:17.430599Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:17.430466Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:18.348639Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:18.348075Z&quot;}" data-execution_count="16">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:29.983584Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:29.983338Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:30.826762Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:30.826350Z&quot;}" data-execution_count="16">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.concat([load_field(f) <span class="cf">for</span> f <span class="kw">in</span> FIELDS], ignore_index<span class="op">=</span><span class="va">True</span>)</span>
@@ -1063,7 +1077,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>Two kinds of rows would distort every count that follows. A row without an abstract has no text to analyse, and an article stored twice, for example a DOAJ article filed under both ecology and zoology, would count twice. <code>dropna(subset=["abstract"])</code> removes the first kind and <code>drop_duplicates("id")</code> the second, keeping the first copy of an article, which therefore stays in the field listed first in <code>FIELDS</code>. The prepared tables contain neither kind, so both counts are zero, and the two filters matter only for tables collected again from the sources.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:18.350868Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:18.350371Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:18.389217Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:18.388725Z&quot;}" data-execution_count="17">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:30.828696Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:30.828470Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:30.861328Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:30.860840Z&quot;}" data-execution_count="17">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>n_read <span class="op">=</span> <span class="bu">len</span>(df)</span>
@@ -1077,7 +1091,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>No abstract is removed for being short. The number of words of every abstract, counted with <code>str.split</code>, shows the range of lengths, and the three shortest abstracts show what lies at the lower end, such as a placeholder or a one-sentence abstract. They are kept, because a handful of such texts among sixty thousand abstracts barely changes any count.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:18.390943Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:18.390773Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.459583Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.458911Z&quot;}" data-execution_count="18">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:30.863063Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:30.862914Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:31.848773Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:31.848275Z&quot;}" data-execution_count="18">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>abstract_len <span class="op">=</span> df.abstract.<span class="bu">str</span>.split().<span class="bu">str</span>.<span class="bu">len</span>()</span>
@@ -1095,7 +1109,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>The year is converted to an integer and the text columns to plain Python strings, and the column types and the size of the final table are printed.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.461669Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.461342Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.473516Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.472954Z&quot;}" data-execution_count="19">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:31.850559Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:31.850401Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:31.860680Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:31.860258Z&quot;}" data-execution_count="19">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"year"</span>] <span class="op">=</span> df.year.astype(<span class="bu">int</span>)</span>
@@ -1109,7 +1123,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>Every row of <code>df</code> is one abstract, with six columns, the identifier, the field code, the year, the date, the title and the text. The prefix of the identifier names the source, an arXiv number such as <code>1501.00012</code>, <code>pmid:</code> for PubMed and <code>doaj:</code> for the DOAJ. <code>df.head()</code> prints the first five rows, with every text cut to forty characters.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.475424Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.475264Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.493824Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.493432Z&quot;}" data-execution_count="20">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:31.862229Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:31.862033Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:31.886240Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:31.885890Z&quot;}" data-execution_count="20">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(df.head().to_string(max_colwidth<span class="op">=</span><span class="dv">40</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1124,7 +1138,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>The label of an abstract is its field. The method <code>value_counts</code> counts the abstracts of every field, which are printed in the order of <code>FIELDS</code> with their full names and groups.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.495874Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.495530Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.528254Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.527272Z&quot;}" data-execution_count="21">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:31.887467Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:31.887325Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:31.909128Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:31.908223Z&quot;}" data-execution_count="21">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>per_field <span class="op">=</span> df.field.value_counts().loc[FIELDS]</span>
@@ -1165,7 +1179,7 @@ philosophy                 social sciences and humanities       1687</code></pre
 </div>
 </div>
 <p>The first row of the table, a quantum-physics abstract, printed in full, shows what one sample looks like before any processing.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.530102Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.529894Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.546757Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.545633Z&quot;}" data-execution_count="22">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:31.911749Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:31.911414Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:31.928495Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:31.927466Z&quot;}" data-execution_count="22">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>first_row <span class="op">=</span> df.iloc[<span class="dv">0</span>]</span>
@@ -1184,7 +1198,7 @@ Probabilistic quantum state transformations can be characterized by the degree o
 <section id="word-order-and-the-bag-of-words" class="level2">
 <h2 class="anchored" data-anchor-id="word-order-and-the-bag-of-words">1. Word order and the bag of words</h2>
 <p>We cut a text into lower-case words with the regular expression of notebooks 01 and 03, which keeps runs of at least two letters and hyphens. <code>collections.Counter</code> turns a list of words into a dictionary of counts, the bag of words, and two counters compare equal when every word has the same count in both.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.549543Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.549343Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.574747Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.573749Z&quot;}" data-execution_count="23">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:31.931893Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:31.931559Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:31.959054Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:31.957686Z&quot;}" data-execution_count="23">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>tok <span class="op">=</span> <span class="kw">lambda</span> t: re.findall(<span class="vs">r"[a-z][a-z\-]+"</span>, t.lower())          <span class="co"># lower-case words, as in notebooks 01 and 03</span></span>
@@ -1205,7 +1219,7 @@ same bag of words: True</code></pre>
 <section id="word-vectors-of-the-abstracts" class="level2">
 <h2 class="anchored" data-anchor-id="word-vectors-of-the-abstracts">2. Word vectors of the abstracts</h2>
 <p>The network reads word vectors, so we first train them. We split the abstracts into 80 % for training and 20 % for testing exactly as notebook 01 does, with <code>train_test_split(..., test_size=0.2, stratify=y, random_state=0)</code> from scikit-learn [9], so that the test abstracts are the same 12,255 abstracts on which notebook 01 measured its classifiers. The word vectors are trained on the sentences of the training abstracts only, so that no test abstract influences any part of the model. The split returns two arrays of row numbers of <code>df</code>, <code>idx_tr</code> for training and <code>idx_te</code> for testing, and <code>y</code> holds the field of every abstract.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.577864Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.577723Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.880816Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.880190Z&quot;}" data-execution_count="24">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:31.963171Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:31.962828Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:32.255008Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:32.254458Z&quot;}" data-execution_count="24">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> train_test_split</span>
@@ -1218,7 +1232,7 @@ same bag of words: True</code></pre>
 </div>
 </div>
 <p>Stratification keeps the share of every field the same in both parts. The table <code>split_counts</code> counts the training and test abstracts of each field, and the test share of a field, its test abstracts divided by all its abstracts, should be close to 0.2 for all thirty fields.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.883199Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.882859Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:19.901702Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:19.901304Z&quot;}" data-execution_count="25">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:32.257264Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:32.256918Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:32.274044Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:32.273571Z&quot;}" data-execution_count="25">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>split_counts <span class="op">=</span> pd.DataFrame({<span class="st">"training"</span>: pd.Series(y[idx_tr]).value_counts(), <span class="st">"test"</span>: pd.Series(y[idx_te]).value_counts()}).loc[FIELDS]</span>
@@ -1240,7 +1254,7 @@ abstracts in both parts: 0</code></pre>
 </div>
 </div>
 <p>Word2vec learns from sentences, each given as a list of words. We cut every training abstract into sentences after a full stop, question mark or exclamation mark followed by white space, and every sentence into words with <code>tok</code>, which gives the list <code>sents</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:19.903848Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:19.903479Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:50:23.773162Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:50:23.772379Z&quot;}" data-execution_count="26">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:32.276015Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:32.275819Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:32:35.702788Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:32:35.702232Z&quot;}" data-execution_count="26">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>split <span class="op">=</span> <span class="kw">lambda</span> t: re.split(<span class="vs">r"(?&lt;=[.!?])\s+"</span>, t)                   <span class="co"># sentences</span></span>
@@ -1252,7 +1266,7 @@ abstracts in both parts: 0</code></pre>
 </div>
 </div>
 <p>The class <code>gensim.models.Word2Vec</code> of gensim [6], introduced in notebook 03, is called with the settings of notebook 03: skip-gram (<code>sg=1</code>), vectors of <span class="math inline">\(d=100\)</span> numbers, a window of two neighbours on each side, five decoys, subsampling threshold <span class="math inline">\(10^{-4}\)</span>, words that occur at least five times, five passes, one thread, <code>seed=0</code> and a hash function <code>stable_hash</code> that does not change between Python sessions, which together make the run reproducible. The trained vectors are in <code>wv</code>, a table with one row of <span class="math inline">\(d\)</span> numbers for every word of the vocabulary.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:50:23.775742Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:50:23.775309Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.616826Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.616430Z&quot;}" data-execution_count="27">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:32:35.704827Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:32:35.704617Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.008964Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.008502Z&quot;}" data-execution_count="27">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb39"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> gensim.models <span class="im">import</span> Word2Vec</span>
@@ -1293,7 +1307,7 @@ abstracts in both parts: 0</code></pre>
 </div>
 </div>
 <p>The three content words of the example sentence show what the vectors have learned. The method <code>wv.most_similar(word, topn)</code> returns the <code>topn</code> words whose vectors have the largest cosine similarity with the vector of <code>word</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.618744Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.618509Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.636823Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.632825Z&quot;}" data-execution_count="28">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.010652Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.010460Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.022213Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.019447Z&quot;}" data-execution_count="28">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb49"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> w <span class="kw">in</span> [<span class="st">"drug"</span>, <span class="st">"inhibits"</span>, <span class="st">"protein"</span>]:</span>
@@ -1310,7 +1324,7 @@ abstracts in both parts: 0</code></pre>
 <section id="one-convolution-written-out" class="level2">
 <h2 class="anchored" data-anchor-id="one-convolution-written-out">3. One convolution written out</h2>
 <p>A sentence of <span class="math inline">\(T\)</span> words becomes the matrix whose row <span class="math inline">\(t\)</span> is the word vector <span class="math inline">\(\mathbf x_t\in\mathbb R^d\)</span>, a matrix of <span class="math inline">\(T\times d\)</span> numbers in which the order of the rows is the order of the words. We build it for <em>the drug inhibits the protein</em> with the gensim vectors and print the first six of the <span class="math inline">\(d\)</span> columns, with the words as row labels.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.640416Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.640208Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.653182Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.652693Z&quot;}" data-execution_count="29">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.029260Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.027146Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.039053Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.038568Z&quot;}" data-execution_count="29">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb51"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>X_fwd <span class="op">=</span> np.stack([wv[w] <span class="cf">for</span> w <span class="kw">in</span> tok(s_fwd)])                      <span class="co"># T x d, one row per word, in reading order</span></span>
@@ -1333,7 +1347,7 @@ y_t=\sum_{i=0}^{w-1}W_i^{\mathsf T}\mathbf x_{t+i}+b ,\qquad t=0,\dots,T-w,
 \tag{1}
 \]</span> so a sentence of <span class="math inline">\(T\)</span> words gives <span class="math inline">\(T-w+1\)</span> numbers. Weight vector <span class="math inline">\(W_i\)</span> meets only the word at offset <span class="math inline">\(i\)</span> in the window, which is how the kernel distinguishes <em>drug inhibits</em> from <em>inhibits drug</em>.</p>
 <p>We set the weights of a kernel of width 3 so that it responds to <em>drug inhibits the</em>. Its weight vector at offset <span class="math inline">\(i\)</span> is the word vector of the <span class="math inline">\(i\)</span>-th word of this phrase divided by its squared length, <span class="math inline">\(W_i=\mathbf v_i/\lVert\mathbf v_i\rVert^2\)</span>, so that each word of the phrase in its own slot contributes exactly 1 to the sum, and the bias is zero. Equation (1) is then a loop over the positions, computed with numpy.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.657524Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.657181Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.673153Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.671746Z&quot;}" data-execution_count="30">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.043414Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.043106Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.062950Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.061549Z&quot;}" data-execution_count="30">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb53"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>phrase <span class="op">=</span> [<span class="st">"drug"</span>, <span class="st">"inhibits"</span>, <span class="st">"the"</span>]</span>
@@ -1352,7 +1366,7 @@ t = 2  window inhibits the protein     y_t =  0.93</code></pre>
 </div>
 <p>The window <em>drug inhibits the</em> at <span class="math inline">\(t=1\)</span> gives exactly 3.00, one for each word in its own slot. The two other windows give 0.96 and 0.93, which are sums of the overlaps of a word with the weight vector built from another word, for instance of <em>the</em> at offset 0 with <span class="math inline">\(W_0\)</span>, built from <em>drug</em>. These overlaps are not zero because word vectors are not orthogonal, unlike the one-hot vectors of notebook 03.</p>
 <p>PyTorch provides the same operation as the layer <code>nn.Conv1d(in_channels, out_channels, kernel_size)</code>. It expects its input in the shape (batch, channels, length), with the <span class="math inline">\(d\)</span> numbers of a word vector as channels and the words along the length, and holds <code>out_channels</code> kernels, each with a weight tensor of shape (in_channels, kernel_size) and a bias. On a toy tensor with one text, four channels and seven positions, a layer with two kernels of width 3 returns two rows of <span class="math inline">\(7-3+1=5\)</span> numbers.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.676677Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.675773Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.703879Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.703260Z&quot;}" data-execution_count="31">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.066778Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.066465Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.090108Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.089671Z&quot;}" data-execution_count="31">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb55"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> torch.random.fork_rng():                                       <span class="co"># private random stream for the toy layer</span></span>
@@ -1367,7 +1381,7 @@ t = 2  window inhibits the protein     y_t =  0.93</code></pre>
 </div>
 </div>
 <p>To check equation (1) against PyTorch, we copy this kernel into a layer with <span class="math inline">\(d\)</span> input channels and one kernel of width 3, with <code>weight[0, :, i]</code> <span class="math inline">\(=W_i\)</span> and zero bias. Our matrix has the words along the rows, so <code>.T</code> turns it into channels first and <code>[None]</code> adds the batch dimension.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.707811Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.706791Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.738330Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.737676Z&quot;}" data-execution_count="32">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.095534Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.095334Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.123704Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.123268Z&quot;}" data-execution_count="32">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb57"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>conv1 <span class="op">=</span> nn.Conv1d(d, <span class="dv">1</span>, kernel_size<span class="op">=</span><span class="dv">3</span>)</span>
@@ -1386,7 +1400,7 @@ agree: True</code></pre>
 </div>
 </div>
 <p>The same kernel applied to <em>the protein inhibits the drug</em> sees the same five word vectors in another order. We compare its outputs with those of the first sentence, together with the mean of the word vectors, which notebook 04 used as a representation of an abstract.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.741735Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.741446Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.765282Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.764573Z&quot;}" data-execution_count="33">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.129843Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.129612Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.137394Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.136941Z&quot;}" data-execution_count="33">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb59"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a>y_rev <span class="op">=</span> conv_by_hand(X_rev, W_hand)</span>
@@ -1409,7 +1423,7 @@ same bag of words: True    same mean vector: True</code></pre>
 <h2 class="anchored" data-anchor-id="the-network">4. The network</h2>
 <p>The network turns an abstract into IDs, the IDs into frozen word vectors, the word vectors into kernel outputs, and the outputs into scores for the thirty fields. The vocabulary is that of the word2vec model, with ID 0 reserved for padding and the word at position <span class="math inline">\(k\)</span> of <code>wv.index_to_key</code> given the ID <span class="math inline">\(k+1\)</span>. A word without a vector, one that occurs fewer than five times in the training abstracts, is dropped from the text, so that the windows close over the gap. Every abstract is cut to its first 200 words before the unknown words are dropped, and shorter abstracts are filled with ID 0 up to the common length.</p>
 <p>The layer <code>nn.Embedding.from_pretrained(table, freeze=True, padding_idx=0)</code> turns a table of numbers into a lookup layer whose rows are not trained. On a table of five rows and three columns it returns rows 2, 0 and 4 for the IDs 2, 0 and 4.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.767845Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.767529Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.783908Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.783300Z&quot;}" data-execution_count="34">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.139205Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.139034Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.154683Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.154252Z&quot;}" data-execution_count="34">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb61"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a>toy_table <span class="op">=</span> torch.arange(<span class="dv">15</span>, dtype<span class="op">=</span>torch.float32).reshape(<span class="dv">5</span>, <span class="dv">3</span>)     <span class="co"># 5 words, 3 numbers each</span></span>
@@ -1432,7 +1446,7 @@ trainable: False</code></pre>
 </div>
 </div>
 <p>For the real table we put a row of zeros for the padding ID on top of the gensim vectors. We keep the word vectors fixed during training, so that the network learns only the kernels and the classifier, and every kernel can later be compared with the same word vectors it was trained on. The function <code>encode</code> maps an abstract to 200 IDs and its number of known words.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.785920Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.785720Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.842405Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.841816Z&quot;}" data-execution_count="35">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.156104Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.155841Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.189164Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.188777Z&quot;}" data-execution_count="35">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb63"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a>T_MAX <span class="op">=</span> <span class="dv">200</span></span>
@@ -1450,7 +1464,7 @@ trainable: False</code></pre>
 </div>
 </div>
 <p>The first training abstract goes through <code>encode</code>, and the printed numbers follow it from its count of words to the words left after the cut at 200, the unknown words that are dropped and the padding that fills the rest. Its first IDs, mapped back to words with <code>id2word</code>, give the start of the text without the dropped words.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.844582Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.844325Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:23.853940Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:23.853322Z&quot;}" data-execution_count="36">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.190766Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.190617Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:04.203906Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:04.203503Z&quot;}" data-execution_count="36">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb65"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a>words_ex <span class="op">=</span> tok(df.abstract.values[idx_tr[<span class="dv">0</span>]])</span>
@@ -1468,7 +1482,7 @@ first IDs:   [546, 2661, 20160, 13649, 50883, 2215, 772, 1, 33, 2] -&gt; ['span'
 </div>
 </div>
 <p>To keep training on a CPU short, we draw 300 training abstracts per field, 9,000 in total, with the pandas method <code>sample(300, random_state=0)</code> applied to each field of the training part. The test set is the full test part of the split of notebook 01. The fields become the integers 0 to 29 in the order of <code>FIELDS</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:23.855776Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:23.855530Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:26.100779Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:26.100354Z&quot;}" data-execution_count="37">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:04.205491Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:04.205231Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:06.132875Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:06.132514Z&quot;}" data-execution_count="37">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb67"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a>idx_cnn <span class="op">=</span> pd.Series(idx_tr).groupby(y[idx_tr]).<span class="bu">apply</span>(<span class="kw">lambda</span> s: s.sample(<span class="dv">300</span>, random_state<span class="op">=</span><span class="dv">0</span>)).values</span>
@@ -1486,7 +1500,7 @@ first IDs:   [546, 2661, 20160, 13649, 50883, 2215, 772, 1, 33, 2] -&gt; ['span'
 </div>
 </div>
 <p>The subset takes 300 abstracts from every field, all of them from the training part, and the dictionary <code>label</code> gives the integer of every field. <code>torch.bincount</code> counts the training labels, which should be 300 for every integer from 0 to 29.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:26.102579Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:26.102392Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:26.113662Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:26.113277Z&quot;}" data-execution_count="38">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:06.134308Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:06.134166Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:06.142960Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:06.142575Z&quot;}" data-execution_count="38">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb69"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"abstracts per field: from"</span>, pd.Series(y[idx_cnn]).value_counts().<span class="bu">min</span>(), <span class="st">"to"</span>, pd.Series(y[idx_cnn]).value_counts().<span class="bu">max</span>(),</span>
@@ -1510,7 +1524,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 \tag{3}
 \]</span> The function <span class="math inline">\(\mathrm{ReLU}(z)=\max(0,z)\)</span> keeps positive evidence only. The maximum in equation (3) makes the feature independent of where in the abstract the best window lies. The 32 features of both widths are concatenated into one vector <span class="math inline">\(\mathbf h\)</span>, and a linear layer turns it into 30 scores, <span class="math inline">\(\mathbf s=A\mathbf h+\mathbf c\)</span>, which the softmax and the cross-entropy loss of notebook 03 compare with the true field.</p>
 <p>In the class <code>ConvText</code>, <code>nn.ModuleList</code> holds one <code>nn.Conv1d</code> per width, so that PyTorch registers the parameters of both. Positions whose window would reach into the padding are set to zero after the ReLU, which never changes a maximum of non-negative numbers. The method <code>activations</code> returns the outputs <span class="math inline">\(y_t^{(f)}\)</span> of every kernel, which we read in Section 7.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:26.115338Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:26.115154Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:26.136796Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:26.136362Z&quot;}" data-execution_count="39">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:06.144207Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:06.144076Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:06.175503Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:06.174983Z&quot;}" data-execution_count="39">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb71"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> ConvText(nn.Module):</span>
@@ -1534,7 +1548,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </details>
 </div>
 <p>We create the network with two widths of 16 kernels each and thirty outputs. The kernels and the linear layer start from random numbers, so we first fix the seed of PyTorch with <code>torch.manual_seed(0)</code>, which makes the initial weights the same in every run. Printing the model lists its layers.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:26.138187Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:26.138035Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:26.154444Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:26.154026Z&quot;}" data-execution_count="40">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:06.176922Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:06.176799Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:06.192244Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:06.191787Z&quot;}" data-execution_count="40">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb72"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a>torch.manual_seed(<span class="dv">0</span>)</span>
@@ -1553,7 +1567,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </div>
 </div>
 <p>The trainable numbers are the entries of the kernels, their biases and the linear layer, and the frozen ones are the entries of the table of word vectors. The flag <code>requires_grad</code> of every parameter tensor separates the two counts.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:26.155914Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:26.155719Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:26.181075Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:26.180663Z&quot;}" data-execution_count="41">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:06.193367Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:06.193174Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:06.207764Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:06.207370Z&quot;}" data-execution_count="41">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb74"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a>n_train <span class="op">=</span> <span class="bu">sum</span>(p.numel() <span class="cf">for</span> p <span class="kw">in</span> model.parameters() <span class="cf">if</span> p.requires_grad)</span>
@@ -1571,7 +1585,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 <h2 class="anchored" data-anchor-id="training">5. Training</h2>
 <p>The optimiser Adam [8], available as <code>torch.optim.Adam</code>, updates the kernels and the linear layer from the gradients of the cross-entropy loss, <code>F.cross_entropy</code>, on batches of 64 abstracts in random order. After every pass over the 9,000 training abstracts we print the mean training loss and the accuracy on the test abstracts, the fraction whose highest score is the true field. The function <code>train</code> is written once, because Section 6 reuses it for networks with one width.</p>
 <p>The function <code>accuracy</code> switches the network to evaluation mode, turns off the gradients and passes the abstracts through the network 1,000 at a time, which keeps the memory small. It returns the accuracy as one number between 0 and 1.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:26.182342Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:26.182148Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:26.207252Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:26.206724Z&quot;}" data-execution_count="42">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:06.208934Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:06.208708Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:06.233577Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:06.233237Z&quot;}" data-execution_count="42">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb76"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> accuracy(model, X, L, Y):</span>
@@ -1582,7 +1596,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </details>
 </div>
 <p>The function <code>train</code> builds the Adam optimiser over the trainable parameters only, so the frozen word vectors are never touched. Each epoch draws a new random order of the training abstracts with <code>torch.randperm</code>, cuts it into batches of 64, and for every batch computes the loss, its gradients with <code>loss.backward()</code> and one update with <code>opt.step()</code>. It returns two lists with one entry per epoch, the mean training loss and the test accuracy.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:26.208949Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:26.208807Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:52:26.229575Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:52:26.229178Z&quot;}" data-execution_count="43">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:06.235083Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:06.234905Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:06.258388Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:06.257354Z&quot;}" data-execution_count="43">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb77"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> train(model, epochs<span class="op">=</span><span class="dv">10</span>, lr<span class="op">=</span><span class="fl">3e-3</span>, verbose<span class="op">=</span><span class="va">True</span>):</span>
@@ -1600,7 +1614,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </details>
 </div>
 <p>We train the network with both widths for ten epochs at the learning rate <code>lr=3e-3</code> and record its test accuracy after the last epoch.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:52:26.231007Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:52:26.230861Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:53:09.816486Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:53:09.813454Z&quot;}" data-execution_count="44">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:06.262047Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:06.261408Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:32.513595Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:32.513048Z&quot;}" data-execution_count="44">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb78"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a>losses, accs <span class="op">=</span> train(model)</span>
@@ -1638,7 +1652,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </div>
 </div>
 <p>We plot the training loss and the test accuracy after every pass with matplotlib, on two vertical axes.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:53:09.826697Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:53:09.825563Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:53:10.365731Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:53:10.365172Z&quot;}" data-execution_count="45">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:32.515750Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:32.515365Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:32.793057Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:32.792350Z&quot;}" data-execution_count="45">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb89"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb89-1"><a href="#cb89-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.2</span>))</span>
@@ -1660,7 +1674,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 <section id="comparison-with-bag-of-words-classifiers" class="level2">
 <h2 class="anchored" data-anchor-id="comparison-with-bag-of-words-classifiers">6. Comparison with bag-of-words classifiers</h2>
 <p>Notebook 01 reached a test accuracy of 0.75 with TF-IDF and logistic regression, trained on all 49,018 training abstracts, and notebook 04 measured the mean of word vectors by cross-validation on another subset. Neither number is comparable with our network, which saw 9,000 abstracts cut at 200 words. We therefore train both bag-of-words classifiers on the same 9,000 abstracts, cut at the same 200 words, and test them on the same test abstracts. The function <code>cut</code> returns, for a list of row numbers, the first 200 words of each abstract joined by spaces, which gives the training texts <code>txt_tr</code> and the test texts <code>txt_te</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:53:10.368096Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:53:10.367649Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:53:11.234926Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:53:11.234418Z&quot;}" data-execution_count="46">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:32.795165Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:32.794867Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:33.536274Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:33.535914Z&quot;}" data-execution_count="46">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb90"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a>cut <span class="op">=</span> <span class="kw">lambda</span> ix: [<span class="st">" "</span>.join(tok(t)[:T_MAX]) <span class="cf">for</span> t <span class="kw">in</span> df.abstract.values[ix]]       <span class="co"># the same first 200 words</span></span>
@@ -1672,7 +1686,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </div>
 </div>
 <p>The TF-IDF vectorizer and the logistic regression (<code>TfidfVectorizer</code>, <code>LogisticRegression</code> of scikit-learn) have the settings of notebook 01. The vectorizer learns its vocabulary and weights from the training texts, and the accuracy <code>acc_tfidf_sub</code> is the fraction of test texts assigned to their true field.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:53:11.237120Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:53:11.236698Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:53:20.419864Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:53:20.419315Z&quot;}" data-execution_count="47">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:33.538008Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:33.537859Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:40.661258Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:40.660710Z&quot;}" data-execution_count="47">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb92"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.feature_extraction.text <span class="im">import</span> TfidfVectorizer</span>
@@ -1683,7 +1697,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </details>
 </div>
 <p>The mean word vector of an abstract averages the same frozen gensim vectors that the network reads, over the words of its text that have a vector. The function <code>mean_vector</code> computes it, and the matrices <code>M_tr</code> and <code>M_te</code> hold one row of <span class="math inline">\(d\)</span> numbers per abstract.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:53:20.422332Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:53:20.421957Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:53:25.469063Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:53:25.468469Z&quot;}" data-execution_count="48">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:40.663371Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:40.663064Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:44.797391Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:44.796819Z&quot;}" data-execution_count="48">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb93"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb93-1"><a href="#cb93-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> mean_vector(text):</span>
@@ -1697,7 +1711,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </div>
 </div>
 <p>The mean vectors are standardised with <code>StandardScaler</code> before a logistic regression with <code>C=0.5</code>, as in notebook 04. The function <code>make_pipeline</code> chains the two, so that the scaling is learned from the training abstracts only.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:53:25.471417Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:53:25.471151Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:53:27.431786Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:53:27.429654Z&quot;}" data-execution_count="49">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:44.799403Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:44.799163Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:46.508034Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:46.507373Z&quot;}" data-execution_count="49">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb95"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb95-1"><a href="#cb95-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.preprocessing <span class="im">import</span> StandardScaler</span>
@@ -1707,7 +1721,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </details>
 </div>
 <p>We print the three test accuracies side by side and record those of the two baselines.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:53:27.435186Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:53:27.434860Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:53:27.454090Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:53:27.451181Z&quot;}" data-execution_count="50">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:46.511122Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:46.510841Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:34:46.526180Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:34:46.525425Z&quot;}" data-execution_count="50">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb96"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb96-1"><a href="#cb96-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"same 9,000 training abstracts, same </span><span class="sc">{</span><span class="bu">len</span>(idx_te)<span class="sc">}</span><span class="ss"> test abstracts"</span>)</span>
@@ -1725,7 +1739,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 </div>
 <p>TF-IDF with logistic regression reaches 0.703, the mean word vector 0.644 and the convolutional network 0.611, so the network is the weakest of the three. The field of an abstract is set mainly by which words it contains, and the order inside a window, which only the network keeps, adds little to this task. The network also describes an abstract by 32 numbers, each the strongest response of one kernel anywhere in the text, whereas TF-IDF has one weight per word of the vocabulary and the mean vector averages over all words. The gap between this TF-IDF result and the 0.75 of notebook 01, obtained on all 49,018 full training abstracts, measures what the smaller and shortened training set costs.</p>
 <p>To see what each width contributes, we train two more networks with the same function <code>train</code>, one with 32 kernels of width 3 only and one with 32 kernels of width 6 only, so that all three networks have 32 features.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:53:27.457373Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:53:27.457090Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:26.694410Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:26.693281Z&quot;}" data-execution_count="51">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:34:46.529086Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:34:46.528840Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:26.788090Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:26.787503Z&quot;}" data-execution_count="51">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb98"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb98-1"><a href="#cb98-1" aria-hidden="true" tabindex="-1"></a>acc_width <span class="op">=</span> {}</span>
@@ -1751,7 +1765,7 @@ h^{(f)}=\max_t\,y_t^{(f)} .
 <h2 class="anchored" data-anchor-id="reading-the-kernels">7. Reading the kernels</h2>
 <p>Step 4 of LSA in notebook 01 read a topic, a list of numbers like a trained kernel, by sorting its weights and printing the words with the largest ones. We read the kernels by sorting as well, from three sides. We run a kernel over every window of the training abstracts and print the windows with the largest outputs. Each weight vector <span class="math inline">\(W_i\)</span> lives in the same <span class="math inline">\(d\)</span>-dimensional space as the word vectors, so the words whose vectors have the largest cosine similarity with <span class="math inline">\(W_i\)</span> show what the kernel looks for at offset <span class="math inline">\(i\)</span>. Finally, we plot the outputs of a few kernels along one abstract. Reading kernels through their strongest windows follows Jacovi <em>et al.</em> [5].</p>
 <p>Feature <span class="math inline">\(f\)</span> enters the 30 scores through column <span class="math inline">\(f\)</span> of the matrix <span class="math inline">\(A\)</span> of the linear layer, so the length of this column measures how much the classifier relies on the kernel. We read the three kernels of each width with the longest columns.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:26.698374Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:26.697844Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:26.707891Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:26.706824Z&quot;}" data-execution_count="52">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:26.789910Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:26.789656Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:26.794406Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:26.794029Z&quot;}" data-execution_count="52">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb101"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> model.out.weight.detach()                                       <span class="co"># 30 x 32, column f belongs to feature f</span></span>
@@ -1766,7 +1780,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>We run the trained layers over all 9,000 training abstracts with <code>model.activations</code>, which returns the outputs <span class="math inline">\(y_t^{(f)}\)</span> of equation (2) for every abstract, kernel and position. They are stored in the list <code>acts_tr</code> of two arrays, one per width, each of shape (abstracts, kernels, positions), and <code>fields_tr</code> holds the field of every training abstract.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:26.711992Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:26.711189Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:28.867483Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:28.863001Z&quot;}" data-execution_count="53">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:26.796071Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:26.795887Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:27.968865Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:27.968433Z&quot;}" data-execution_count="53">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb103"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb103-1"><a href="#cb103-1" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> torch.no_grad():</span>
@@ -1780,7 +1794,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>To print a window we translate its IDs back into words. The function <code>window(i, t, w)</code> returns the <span class="math inline">\(w\)</span> words of training abstract <span class="math inline">\(i\)</span> that start at position <span class="math inline">\(t\)</span>, read through the list <code>id2word</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:28.884618Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:28.882567Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:28.914264Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:28.910374Z&quot;}" data-execution_count="54">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:27.970802Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:27.970557Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:27.974135Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:27.973682Z&quot;}" data-execution_count="54">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb105"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb105-1"><a href="#cb105-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> window(i, t, w):</span>
@@ -1792,7 +1806,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>For a chosen kernel the function <code>top_windows</code> sorts all these outputs with <code>torch.argsort</code>, walks down the sorted list and keeps the first ten distinct windows, printing each with its output, the field of its abstract, and how many of the 200 strongest positions of the kernel hold the same window. It also counts the fields of the abstracts behind the 200 strongest positions, and names the field to which the kernel gives the largest weight in <span class="math inline">\(A\)</span>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:28.929526Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:28.926837Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:28.969932Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:28.966945Z&quot;}" data-execution_count="55">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:27.975947Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:27.975624Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:27.998303Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:27.997876Z&quot;}" data-execution_count="55">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb107"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> top_windows(w, k, n<span class="op">=</span><span class="dv">10</span>, pool<span class="op">=</span><span class="dv">200</span>):</span>
@@ -1814,7 +1828,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </details>
 </div>
 <p>The second view compares the weight vectors of a kernel with the word vectors. Rare words have noisy vectors, so the search is limited to the 20,000 most frequent words of the vocabulary, the first 20,000 entries of <code>wv.index_to_key</code>. The matrix <code>U</code> holds their vectors divided by their lengths, so that its product with a vector of unit length gives the cosine similarities with all of them at once.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:28.980696Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:28.979610Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.016876Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.013913Z&quot;}" data-execution_count="56">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:27.999945Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:27.999699Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.017018Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.016570Z&quot;}" data-execution_count="56">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb108"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb108-1"><a href="#cb108-1" aria-hidden="true" tabindex="-1"></a>V_READ <span class="op">=</span> <span class="dv">20000</span></span>
@@ -1826,7 +1840,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>The function <code>nearest_words</code> reads the weight vectors of a kernel. For offset <span class="math inline">\(i\)</span> it computes the cosine similarity between <span class="math inline">\(W_i^{(f)}\)</span> and every row of <code>U</code> and lists the six most similar words. The result is a table with one column per offset, a template of the form <em>a word like these, then a word like those</em>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.026424Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.025308Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.042075Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.040060Z&quot;}" data-execution_count="57">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.018641Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.018360Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.029203Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.028763Z&quot;}" data-execution_count="57">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb110"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb110-1"><a href="#cb110-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> nearest_words(w, k, n<span class="op">=</span><span class="dv">6</span>):</span>
@@ -1839,7 +1853,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </details>
 </div>
 <p>The function <code>show_kernel</code> prints both views of one kernel. Its header line names the field to which the linear layer gives the kernel its largest weight and the three most common fields among its 200 strongest positions, and the two tables of <code>top_windows</code> and <code>nearest_words</code> follow.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.050049Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.049113Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.069277Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.067219Z&quot;}" data-execution_count="58">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.030540Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.030272Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.050447Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.050074Z&quot;}" data-execution_count="58">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb111"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb111-1"><a href="#cb111-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> show_kernel(w, k):</span>
@@ -1852,7 +1866,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 <section id="kernels-of-width-3" class="level3">
 <h3 class="anchored" data-anchor-id="kernels-of-width-3">Kernels of width 3</h3>
 <p>For each chosen kernel the first table lists its ten strongest distinct trigrams in the training abstracts and the second the nearest words of its three weight vectors.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.077241Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.076379Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.164568Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.162522Z&quot;}" data-execution_count="59">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.051766Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.051509Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.093206Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.090901Z&quot;}" data-execution_count="59">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb112"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb112-1"><a href="#cb112-1" aria-hidden="true" tabindex="-1"></a>show_kernel(<span class="dv">3</span>, chosen[<span class="dv">3</span>][<span class="dv">0</span>])</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1882,7 +1896,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>All ten windows contain <em>genome</em> or <em>genetic</em> in the middle slot, and eight of them end with <em>sequencing</em> or <em>annotation</em>. The first slot holds function words (<em>of</em>, <em>on</em>, <em>for</em>) and modifiers (<em>complete</em>, <em>whole</em>, <em>next-generation</em>, <em>community</em>), so the kernel is a template for <em>genome</em> followed by a word of the same kind as <em>sequencing</em>. Its weight vectors say the same for the last two offsets, whose nearest words are <em>genomes</em>, <em>genome</em>, <em>genetic</em>, <em>genomic</em> at offset 1 and <em>transcriptome</em>, <em>loci</em>, <em>whole-genome</em> at offset 2. The nearest words of <span class="math inline">\(W_0\)</span>, <em>french</em>, <em>serbian</em>, <em>german</em>, <em>book</em>, occur in none of the windows, so the first offset carries no readable preference. <em>Whole genome sequencing</em> fills 14 of the 200 strongest positions, 87 of these positions come from genomics, and the linear layer gives this feature its largest weight for genomics.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.172824Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.172066Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.251546Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.248691Z&quot;}" data-execution_count="60">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.098243Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.098013Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.167363Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.164374Z&quot;}" data-execution_count="60">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb114"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb114-1"><a href="#cb114-1" aria-hidden="true" tabindex="-1"></a>show_kernel(<span class="dv">3</span>, chosen[<span class="dv">3</span>][<span class="dv">1</span>])</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1912,7 +1926,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>Every window starts with <em>brain</em>, <em>cortical</em> or <em>cortex</em>, and the nearest words of <span class="math inline">\(W_0\)</span> are <em>cortical</em>, <em>cortex</em>, <em>hippocampus</em>, <em>brain</em>, <em>ventral</em> and <em>nerve</em>. The second and third words of the windows vary (<em>tissues were</em>, <em>injury after</em>, <em>thickness was</em>), and the nearest words of <span class="math inline">\(W_1\)</span> and <span class="math inline">\(W_2\)</span>, such as <em>echocardiography</em>, <em>films</em>, <em>enriched</em> and <em>stained</em>, do not match them. The kernel thus detects a single word of brain anatomy at offset 0, with little constraint on the two words that follow. Its strongest positions come from neurology and from neurons and cognition, and <em>brain injury tbi</em> fills 11 of them.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.256962Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.256460Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.319382Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.318528Z&quot;}" data-execution_count="61">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.170950Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.170658Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.204360Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.203701Z&quot;}" data-execution_count="61">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb116"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb116-1"><a href="#cb116-1" aria-hidden="true" tabindex="-1"></a>show_kernel(<span class="dv">3</span>, chosen[<span class="dv">3</span>][<span class="dv">2</span>])</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1946,7 +1960,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 <section id="kernels-of-width-6" class="level3">
 <h3 class="anchored" data-anchor-id="kernels-of-width-6">Kernels of width 6</h3>
 <p>The same two tables for the three chosen kernels of width 6, with windows of six words and six weight vectors.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.324709Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.324286Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.416263Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.413408Z&quot;}" data-execution_count="62">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.208438Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.207420Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.243499Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.242929Z&quot;}" data-execution_count="62">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb118"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb118-1"><a href="#cb118-1" aria-hidden="true" tabindex="-1"></a>show_kernel(<span class="dv">6</span>, chosen[<span class="dv">6</span>][<span class="dv">0</span>])</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1976,13 +1990,16 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>This kernel of width 6 responds to two unrelated vocabularies. Seven windows are cardiology terms (<em>coronary heart disease chd</em>, <em>congenital heart defects chd</em>, <em>heart failure hf</em>) and three are quantum physics (<em>of quantum entanglement induced by the</em>). <span class="math inline">\(W_0\)</span> is close only to cardiac words (<em>heart</em>, <em>ventricular</em>, <em>coronary</em>), <span class="math inline">\(W_1\)</span> to both (<em>heart</em>, <em>quantum</em>, <em>spin</em>, <em>cardiomyopathy</em>), and <span class="math inline">\(W_2\)</span> only to quantum words (<em>quantum</em>, <em>entanglement</em>, <em>qubit</em>). In the windows the cardiology term starts at offset 0 and the quantum term at offset 1, after <em>of</em>, so the two families use different slots of the same kernel. The three last offsets are close to general words (<em>risks</em>, <em>burden</em>, <em>currently</em>) and, at offset 5, again to quantum words (<em>state</em>, <em>qubit</em>, <em>circuits</em>). The windows also hold a term of three words followed by its abbreviation, <em>coronary heart disease chd</em> and <em>congenital heart defects chd</em>, a construction of four words that no window of width 3 can hold. Of the 200 strongest positions 132 come from cardiology and 50 from quantum physics.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.420830Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.420527Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.527326Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.526704Z&quot;}" data-execution_count="63">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.247453Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.246453Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.290011Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.289452Z&quot;}" data-execution_count="63">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb120"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb120-1"><a href="#cb120-1" aria-hidden="true" tabindex="-1"></a>show_kernel(<span class="dv">6</span>, chosen[<span class="dv">6</span>][<span class="dv">1</span>])</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>=== width 6, kernel 1: largest weight in A for biomolecules; fields of the 200 strongest positions: [('biomolecules', 45), ('microbiology', 28), ('cardiology', 20)]
+<pre><code>=== width 6, kernel 1: largest weight in A for biomolecules; fields of the 200 strongest positions: [('biomolecules', 45), ('microbiology', 28), ('cardiology', 20)]</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
                                                        window      y         field  in top 200
 1             protein features our recombinant protein assays  12.64  microbiology           1
 2             molecules given designated protein binding site  11.48  biomolecules           1
@@ -1994,10 +2011,8 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 8          molecular samples of microbial nitrogen metabolism  10.62  biomolecules           1
 9                    inhibitors validated in x-ray enzyme and  10.61  microbiology           1
 10  proteins that perform protein-ligand binding conformation  10.57  biomolecules           1
-</code></pre>
-</div>
-<div class="cell-output cell-output-stdout">
-<pre><code>     position 0    position 1     position 2  position 3     position 4    position 5
+
+     position 0    position 1     position 2  position 3     position 4    position 5
 1      proteins     databases             pa      enzyme         enzyme   metabolites
 2     molecular  organization            pro     peptide       proteins         rumen
 3       protein      programs             il     amyloid  intracellular    microbiome
@@ -2008,7 +2023,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>The windows are drawn from molecular biology (<em>recombinant protein assays</em>, <em>angiotensin converting enzyme ace</em>, <em>ribosomal rna rrna</em>, <em>de novo genome assembly</em>), and their fields are mixed, with biomolecules, microbiology and cardiology leading the 200 strongest positions. The nearest words of <span class="math inline">\(W_0\)</span> and <span class="math inline">\(W_4\)</span> are molecules (<em>peptides</em>, <em>enzyme</em>, <em>cytochrome</em>, <em>proteins</em>, <em>receptor</em>), and those of <span class="math inline">\(W_1\)</span> are words of data and annotation (<em>repertoire</em>, <em>annotation</em>, <em>database</em>). <span class="math inline">\(W_2\)</span> is close to <em>novo</em> and to short tokens (<em>pa</em>, <em>nt</em>, <em>il</em>, <em>de</em>), and both windows with <em>de novo</em> place <em>de</em> at offset 2 and <em>novo</em> at offset 3. Apart from this phrase, the molecular words occur at different offsets in different windows, so the kernel acts as a detector of molecular vocabulary spread over six slots more than as a template with a fixed order.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.535581Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.532294Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.633767Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.633200Z&quot;}" data-execution_count="64">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.293818Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.292894Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.331672Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.331089Z&quot;}" data-execution_count="64">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb123"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb123-1"><a href="#cb123-1" aria-hidden="true" tabindex="-1"></a>show_kernel(<span class="dv">6</span>, chosen[<span class="dv">6</span>][<span class="dv">2</span>])</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -2042,7 +2057,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 <section id="kernel-outputs-along-one-abstract" class="level3">
 <h3 class="anchored" data-anchor-id="kernel-outputs-along-one-abstract">Kernel outputs along one abstract</h3>
 <p>The third view follows the first two chosen kernels of each width along a single test abstract, drawn as a heat map with one row per kernel and one column per word of the first 40 known words. Each row is divided by the largest output of its kernel over all training windows, the value in the first line of its table, so that 1 marks a window as strong as the best one in the training abstracts. The list <code>show</code> holds the four kernels as pairs (width, kernel number), and the dictionary <code>top_train</code> their largest outputs over the training windows.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.638621Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.638297Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:29.667091Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:29.663533Z&quot;}" data-execution_count="65">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.334776Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.334511Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.350081Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.349509Z&quot;}" data-execution_count="65">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb125"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb125-1"><a href="#cb125-1" aria-hidden="true" tabindex="-1"></a>show <span class="op">=</span> [(<span class="dv">3</span>, k) <span class="cf">for</span> k <span class="kw">in</span> chosen[<span class="dv">3</span>][:<span class="dv">2</span>]] <span class="op">+</span> [(<span class="dv">6</span>, k) <span class="cf">for</span> k <span class="kw">in</span> chosen[<span class="dv">6</span>][:<span class="dv">2</span>]]</span>
@@ -2054,7 +2069,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>Most abstracts excite only a few kernels, so we select the test abstract in which the weakest of the four kernels responds most strongly within the first 40 words. The network reads the first 40 known words of every test abstract, the largest output of each kernel is divided by its training maximum, and the score of an abstract is the smallest of its four ratios, or <span class="math inline">\(-1\)</span> for an abstract with fewer than 40 known words. The selected abstract has the position <code>j_ex</code> in the test set and the row <code>i_ex</code> in <code>df</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:29.671821Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:29.671489Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:30.631857Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:30.630757Z&quot;}" data-execution_count="66">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.353821Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.352886Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.734535Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.733974Z&quot;}" data-execution_count="66">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb127"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb127-1"><a href="#cb127-1" aria-hidden="true" tabindex="-1"></a>N_SHOW <span class="op">=</span> <span class="dv">40</span></span>
@@ -2071,7 +2086,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>The matrix <code>H</code> has one row per kernel and one column per word, and holds the outputs of the kernel along the selected abstract divided by its training maximum. The output <span class="math inline">\(y_t\)</span> is placed at the first word <span class="math inline">\(t\)</span> of its window, so a bright cell of a width-6 kernel stands for the six words that start there, and the last columns of a row, where no full window starts, stay zero. The list <code>words_one</code> holds the 40 words that label the columns.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:30.636205Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:30.635406Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:30.644701Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:30.643830Z&quot;}" data-execution_count="67">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.736628Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.736360Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:28.740845Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:28.740488Z&quot;}" data-execution_count="67">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb129"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb129-1"><a href="#cb129-1" aria-hidden="true" tabindex="-1"></a>H <span class="op">=</span> np.zeros((<span class="bu">len</span>(show), N_SHOW))                                    <span class="co"># windows of width w end w - 1 words before the last word</span></span>
@@ -2085,7 +2100,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>The heat map is drawn with <code>imshow</code>, with the kernels along the vertical axis and the words of the abstract along the horizontal one.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:30.648499Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:30.648146Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:31.464023Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:31.463295Z&quot;}" data-execution_count="68">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:28.742353Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:28.742152Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:29.363906Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:29.363274Z&quot;}" data-execution_count="68">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb131"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb131-1"><a href="#cb131-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">14</span>, <span class="fl">5.2</span>))</span>
@@ -2101,7 +2116,7 @@ width 6: kernels [12, 1, 3], column lengths [2.05, 2.01, 1.88]</code></pre>
 </div>
 </div>
 <p>We print the field and the title of the abstract and, for each of the four kernels, its strongest window in the abstract with its output relative to the training maximum.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:54:31.466307Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:54:31.466101Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:54:31.470467Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:54:31.469982Z&quot;}" data-execution_count="69">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:35:29.365692Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:35:29.365503Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:35:29.369060Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:35:29.368668Z&quot;}" data-execution_count="69">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb132"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb132-1"><a href="#cb132-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"field:"</span>, NAMES[y[i_ex]], <span class="st">"  title:"</span>, df.title.values[i_ex])</span>

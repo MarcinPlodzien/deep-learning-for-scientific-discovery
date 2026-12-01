@@ -771,7 +771,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <section id="software-environment" class="level2">
 <h2 class="anchored" data-anchor-id="software-environment">Software environment</h2>
 <p>The function <code>ensure</code> imports a package and installs it with pip if the import fails, here gensim and PyTorch. On Colab both are usually present already, and on any machine only the missing ones are installed.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:24.658025Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:24.657858Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:26.483458Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:26.482904Z&quot;}" data-execution_count="1">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:39.041520Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:39.039771Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:40.424087Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:40.423506Z&quot;}" data-execution_count="1">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> importlib, subprocess, sys</span>
@@ -785,7 +785,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The standard-library modules for files, regular expressions, JSON, timing and web requests are imported together with numpy for arrays, pandas for tables and matplotlib for figures. Emptying the variable <code>CUDA_VISIBLE_DEVICES</code> keeps every library on the CPU. The generator <code>rng</code> draws random numbers from the fixed seed 0, so that every run gives the same samples and the same plots.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:26.485701Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:26.485445Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.131123Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.130584Z&quot;}" data-execution_count="2">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:40.426163Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:40.425943Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:40.954813Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:40.954331Z&quot;}" data-execution_count="2">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> os, re, json, time, collections, itertools, urllib.request, urllib.parse, urllib.error</span>
@@ -798,7 +798,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>Two helpers store the results. <code>record(key, value)</code> writes one number into the file <code>nb_results/numbers.json</code> and keeps the numbers already stored there, and <code>save_fig(name)</code> saves the current matplotlib figure as <code>nb_results/name.pdf</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.133601Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.133285Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.137180Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.136732Z&quot;}" data-execution_count="3">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:40.957075Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:40.956800Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:40.960449Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:40.959993Z&quot;}" data-execution_count="3">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Figures are saved here as PDF and key numbers in numbers.json.</span></span>
@@ -814,7 +814,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The figures use fixed colours, the list <code>cols</code> with one colour for each of the thirty fields and the dictionary <code>GCOL</code> with one colour for each of the five groups of fields.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.139296Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.138983Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.163167Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.162738Z&quot;}" data-execution_count="4">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:40.962265Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:40.962117Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:40.990898Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:40.989914Z&quot;}" data-execution_count="4">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># colours: thirty fields, and five groups of fields</span></span>
@@ -828,7 +828,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </div>
 </div>
 <p>PyTorch [10] is imported with its module of layers <code>torch.nn</code> (as <code>nn</code>) and its module of functions without parameters <code>torch.nn.functional</code> (as <code>F</code>), its random seed is fixed with <code>torch.manual_seed(0)</code>, so that every run draws the same random numbers and gives the same results, and it is limited to four threads of the CPU.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.164931Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.164743Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.180077Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.179666Z&quot;}" data-execution_count="5">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:40.994523Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:40.994202Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.018336Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.017233Z&quot;}" data-execution_count="5">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> torch, torch.nn <span class="im">as</span> nn, torch.nn.functional <span class="im">as</span> F</span>
@@ -842,7 +842,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <p>The abstracts come from three public databases. Physics, mathematics, machine learning, economics, biological physics and four fields of quantitative biology come from the arXiv preprint server, whose descriptive metadata, abstracts included, may be reused freely under the CC0 public-domain dedication (<a href="https://info.arxiv.org/help/api/tou.html">arXiv API terms of use</a>). Cardiology, oncology, infectious diseases and neurology come from PubMed, the database of biomedical literature of the US National Library of Medicine, which states that publishers or authors may hold the copyright of the abstracts (<a href="https://www.ncbi.nlm.nih.gov/home/about/policies/">NLM policies</a>). Ecology, botany, zoology, microbiology, the social sciences and the humanities come from the Directory of Open Access Journals (DOAJ), whose article metadata is released under CC0 (<a href="https://doaj.org/terms/">DOAJ terms</a>).</p>
 <p>The corpus was collected through the public web interfaces of the three databases. For every field and year the interface reported how many articles exist, and articles were taken from random positions in that list, so that every field covers the decade evenly. From arXiv only articles whose primary category is the field were kept, and from PubMed and DOAJ only English abstracts of at least sixty words. The result is stored in the course repository on GitHub as one table per field, with the columns identifier, field, year, date, title and abstract. The tables of the medical fields hold only the PubMed identifiers, because of the copyright, and the abstracts are fetched from PubMed when the code first runs. Every table is downloaded once and kept in the folder <code>data/abstracts</code>, from which later runs read it. Only if the repository cannot be reached does the code collect the abstracts again from the original interfaces, which takes long.</p>
 <p><code>GROUPS</code> maps each group to the short codes of its fields, <code>FIELDS</code> lists all thirty codes in the order of the groups, <code>GROUP_OF</code> gives the group of a field and <code>NAMES</code> its full name.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.181909Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.181511Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.203402Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.203010Z&quot;}" data-execution_count="6">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.021323Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.021176Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.031567Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.031141Z&quot;}" data-execution_count="6">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>GROUPS <span class="op">=</span> {</span>
@@ -866,7 +866,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>Each field comes from one of three sources. <code>ARXIV</code> lists the arXiv categories, <code>PUBMED</code> gives for each medical field its PubMed search term, a major subject heading of the Medical Subject Headings, and <code>DOAJ</code> gives for each of the other fields its subject in the Directory of Open Access Journals.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.205235Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.204836Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.225441Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.224827Z&quot;}" data-execution_count="7">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.032913Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.032801Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.053405Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.052951Z&quot;}" data-execution_count="7">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>ARXIV <span class="op">=</span> GROUPS[<span class="st">"physical sciences"</span>] <span class="op">+</span> GROUPS[<span class="st">"computing and economics"</span>] <span class="op">+</span> GROUPS[<span class="st">"life sciences"</span>][:<span class="dv">5</span>]</span>
@@ -879,28 +879,36 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The prepared tables lie in the course repository on GitHub, under the address <code>DATA_BASE</code>, and a local copy is kept in the folder <code>data/abstracts</code>. The function <code>get</code> downloads one address, <code>clean</code> replaces every run of white space by a single space, and <code>COLS</code> names the six columns of every table, the identifier, field, year, date, title and abstract.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.227613Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.227164Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.247006Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.246568Z&quot;}" data-execution_count="8">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.054513Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.054413Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.077460Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.076663Z&quot;}" data-execution_count="8">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>DATA_BASE <span class="op">=</span> <span class="st">"https://raw.githubusercontent.com/MarcinPlodzien/deep-learning-for-scientific-discovery/main/data/lecture-13/"</span></span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>LOCAL <span class="op">=</span> <span class="st">"data/abstracts"</span></span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>YEARS <span class="op">=</span> <span class="bu">range</span>(<span class="dv">2015</span>, <span class="dv">2026</span>)</span>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>UA <span class="op">=</span> {<span class="st">"User-Agent"</span>: <span class="st">"course-notebook"</span>}</span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>get <span class="op">=</span> <span class="kw">lambda</span> url: urllib.request.urlopen(urllib.request.Request(url, headers<span class="op">=</span>UA), timeout<span class="op">=</span><span class="dv">120</span>).read()</span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>clean <span class="op">=</span> <span class="kw">lambda</span> s: re.sub(<span class="vs">r"\s+"</span>, <span class="st">" "</span>, s <span class="kw">or</span> <span class="st">""</span>).strip()</span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>COLS <span class="op">=</span> [<span class="st">"id"</span>, <span class="st">"field"</span>, <span class="st">"year"</span>, <span class="st">"date"</span>, <span class="st">"title"</span>, <span class="st">"abstract"</span>]</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get(url, tries<span class="op">=</span><span class="dv">5</span>):</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Download a URL. On a network error, wait 2, 4, 8, 16 s and try again."""</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(tries):</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">try</span>:</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> urllib.request.urlopen(urllib.request.Request(url, headers<span class="op">=</span>UA), timeout<span class="op">=</span><span class="dv">120</span>).read()</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">except</span> <span class="pp">Exception</span>:</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> k <span class="op">==</span> tries <span class="op">-</span> <span class="dv">1</span>:</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>                <span class="cf">raise</span></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>            time.sleep(<span class="dv">2</span> <span class="op">**</span> (k <span class="op">+</span> <span class="dv">1</span>))</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>clean <span class="op">=</span> <span class="kw">lambda</span> s: re.sub(<span class="vs">r"\s+"</span>, <span class="st">" "</span>, s <span class="kw">or</span> <span class="st">""</span>).strip()</span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>COLS <span class="op">=</span> [<span class="st">"id"</span>, <span class="st">"field"</span>, <span class="st">"year"</span>, <span class="st">"date"</span>, <span class="st">"title"</span>, <span class="st">"abstract"</span>]</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 </div>
 <p>The prepared table of a medical field stores only the PubMed identifiers of its articles, because the abstracts may be protected by the copyright of their publishers. <code>pubmed_by_ids</code> fetches the articles for these identifiers from the <code>efetch</code> service of PubMed, two hundred per request, and returns a table with the columns <code>COLS</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.249088Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.248744Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.263939Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.263534Z&quot;}" data-execution_count="9">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.080441Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.080198Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.097512Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.096467Z&quot;}" data-execution_count="9">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> pubmed_by_ids(field, ids):</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Fetch PubMed abstracts for a list of identifiers (the prepared file stores only the identifiers)."""</span></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    base, rows <span class="op">=</span> <span class="st">"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"</span>, []</span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    pmids <span class="op">=</span> [<span class="bu">str</span>(i).replace(<span class="st">"pmid:"</span>, <span class="st">""</span>) <span class="cf">for</span> i <span class="kw">in</span> ids.<span class="bu">id</span>]<span class="op">;</span> year <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">zip</span>(pmids, ids.year))</span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">0</span>, <span class="bu">len</span>(pmids), <span class="dv">200</span>):</span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>        q <span class="op">=</span> urllib.parse.urlencode({<span class="st">"db"</span>: <span class="st">"pubmed"</span>, <span class="st">"id"</span>: <span class="st">","</span>.join(pmids[k:k <span class="op">+</span> <span class="dv">200</span>]), <span class="st">"retmode"</span>: <span class="st">"xml"</span>, <span class="st">"tool"</span>: <span class="st">"course-notebook"</span>})</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">0</span>, <span class="bu">len</span>(pmids), <span class="dv">100</span>):</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>        q <span class="op">=</span> urllib.parse.urlencode({<span class="st">"db"</span>: <span class="st">"pubmed"</span>, <span class="st">"id"</span>: <span class="st">","</span>.join(pmids[k:k <span class="op">+</span> <span class="dv">100</span>]), <span class="st">"retmode"</span>: <span class="st">"xml"</span>, <span class="st">"tool"</span>: <span class="st">"course-notebook"</span>})</span>
 <span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> art <span class="kw">in</span> ET.fromstring(get(base <span class="op">+</span> <span class="st">"efetch.fcgi?"</span> <span class="op">+</span> q)).<span class="bu">iter</span>(<span class="st">"PubmedArticle"</span>):</span>
 <span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>            p <span class="op">=</span> art.findtext(<span class="st">".//PMID"</span>)<span class="op">;</span> t <span class="op">=</span> art.find(<span class="st">".//ArticleTitle"</span>)</span>
 <span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>            abst <span class="op">=</span> clean(<span class="st">" "</span>.join(<span class="st">""</span>.join(a.itertext()) <span class="cf">for</span> a <span class="kw">in</span> art.findall(<span class="st">".//Abstract/AbstractText"</span>)))</span>
@@ -911,7 +919,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>load_field(f)</code> returns the table of the field <code>f</code>. It reads the local copy if one exists, otherwise the prepared table from the repository, and saves it locally. Only if the repository cannot be reached does it call <code>download_field</code>, the full download from the original sources.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.265963Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.265635Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.286622Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.286116Z&quot;}" data-execution_count="10">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.101243Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.100865Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.122748Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.121591Z&quot;}" data-execution_count="10">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> load_field(f):</span>
@@ -919,20 +927,26 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> os.path.exists(path):</span>
 <span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> pd.read_csv(path, dtype<span class="op">=</span>{<span class="st">"id"</span>: <span class="bu">str</span>})          <span class="co"># identifiers as text: 1509.05310 keeps its last zero</span></span>
 <span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    os.makedirs(LOCAL, exist_ok<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">try</span>:</span>
-<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> f <span class="kw">in</span> PUBMED:</span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> f <span class="kw">in</span> PUBMED:</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">try</span>:</span>
 <span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>            part <span class="op">=</span> pubmed_by_ids(f, pd.read_csv(DATA_BASE <span class="op">+</span> <span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">_2015_2025_ids.csv"</span>))</span>
-<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
-<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>            part <span class="op">=</span> pd.read_csv(DATA_BASE <span class="op">+</span> <span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">_2015_2025.csv"</span>, dtype<span class="op">=</span>{<span class="st">"id"</span>: <span class="bu">str</span>})</span>
-<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">except</span> <span class="pp">Exception</span> <span class="im">as</span> err:</span>
-<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">: prepared file not available (</span><span class="sc">{</span>err<span class="sc">}</span><span class="ss">); downloading from the source, which can take long"</span>)</span>
-<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>        part <span class="op">=</span> download_field(f)</span>
-<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>    part.to_csv(path, index<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> part</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">except</span> <span class="pp">Exception</span> <span class="im">as</span> err:</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">: PubMed did not answer (</span><span class="sc">{</span>err<span class="sc">}</span><span class="ss">). This field is skipped now; run the cell again later to add it."</span>)</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> pd.DataFrame(columns<span class="op">=</span>COLS)</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>        part.to_csv(path, index<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> part</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">try</span>:</span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">True</span>:</span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>            part <span class="op">=</span> pd.read_csv(DATA_BASE <span class="op">+</span> <span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">_2015_2025.csv"</span>, dtype<span class="op">=</span>{<span class="st">"id"</span>: <span class="bu">str</span>})</span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">except</span> <span class="pp">Exception</span> <span class="im">as</span> err:</span>
+<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>f<span class="sc">}</span><span class="ss">: prepared file not available (</span><span class="sc">{</span>err<span class="sc">}</span><span class="ss">); downloading from the source, which can take long"</span>)</span>
+<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>        part <span class="op">=</span> download_field(f)</span>
+<span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>    part.to_csv(path, index<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> part</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 </div>
 <p>The functions of the full download repeat the collection of the corpus from arXiv, PubMed and DOAJ. They run only when the prepared tables cannot be reached, and they can be run without reading them. <code>arxiv_page</code> requests one page of results from the arXiv API and waits three seconds, as the API asks, and <code>arxiv_months</code> counts the papers of every month of a year.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.288472Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.288229Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.303398Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.302902Z&quot;}" data-execution_count="11">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.127474Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.126597Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.142015Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.140595Z&quot;}" data-execution_count="11">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- full download from the sources (used only when the prepared files cannot be reached)</span></span>
@@ -958,7 +972,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>arxiv_year</code> draws up to <code>k</code> papers of one category and year. The API returns at most ten thousand results per query, so it picks a month with a probability proportional to its number of papers and reads fifty papers from a random position in that month, keeping only papers whose primary category is the field.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.305265Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.305021Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.326318Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.325811Z&quot;}" data-execution_count="12">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.146231Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.145922Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.168144Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.166912Z&quot;}" data-execution_count="12">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> arxiv_year(cat, year, k, seen, rng):</span>
@@ -987,7 +1001,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>pubmed_year</code> asks the <code>esearch</code> service for up to a thousand English articles of one year with an abstract, shuffles their identifiers and fetches them until <code>k</code> abstracts of at least sixty words are found.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.328490Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.328125Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.348720Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.348291Z&quot;}" data-execution_count="13">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.172333Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.171976Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.194043Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.192642Z&quot;}" data-execution_count="13">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> pubmed_year(field, term, year, k, seen, rng):</span>
@@ -1009,7 +1023,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>doaj_year</code> reads pages of one hundred articles of a subject and year from the DOAJ in random order. It keeps abstracts of at least sixty words in which ten common English words, such as <em>the</em>, <em>and</em> and <em>of</em>, make up at least twelve per cent of the words, a test that removes abstracts written in other languages.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.350980Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.350569Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.390266Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.389840Z&quot;}" data-execution_count="14">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.198503Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.198118Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.219071Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.217944Z&quot;}" data-execution_count="14">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> doaj_year(field, subject, year, k, seen, rng):</span>
@@ -1031,7 +1045,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p><code>download_field</code> collects up to two hundred abstracts per year from 2015 to 2025 for one field from its source, with a random generator of fixed seed and a set <code>seen</code> that prevents an article from being taken twice.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.392827Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.392581Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:27.423208Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:27.422751Z&quot;}" data-execution_count="15">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.223233Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.222881Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:41.243316Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:41.242283Z&quot;}" data-execution_count="15">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> download_field(f, per_year<span class="op">=</span><span class="dv">200</span>):</span>
@@ -1048,7 +1062,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </details>
 </div>
 <p>The thirty tables, one per field, are stacked into one pandas <code>DataFrame</code>, <code>df</code>, with one row per abstract. <code>pd.concat</code> puts them one under the other in the order of <code>FIELDS</code>, and <code>ignore_index=True</code> numbers the rows afresh from 0. The number of rows from each of the three sources shows that every table has arrived.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:27.425369Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:27.425043Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:28.429343Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:28.428889Z&quot;}" data-execution_count="16">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:41.246540Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:41.246403Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:42.036104Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:42.035495Z&quot;}" data-execution_count="16">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.concat([load_field(f) <span class="cf">for</span> f <span class="kw">in</span> FIELDS], ignore_index<span class="op">=</span><span class="va">True</span>)</span>
@@ -1062,7 +1076,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>Two kinds of rows would distort every count that follows. A row without an abstract has no text to analyse, and an article stored twice, for example a DOAJ article filed under both ecology and zoology, would count twice. <code>dropna(subset=["abstract"])</code> removes the first kind and <code>drop_duplicates("id")</code> the second, keeping the first copy of an article, which therefore stays in the field listed first in <code>FIELDS</code>. The prepared tables contain neither kind, so both counts are zero, and the two filters matter only for tables collected again from the sources.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:28.431199Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:28.431037Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:28.465469Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:28.464829Z&quot;}" data-execution_count="17">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:42.037934Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:42.037782Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:42.066057Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:42.065763Z&quot;}" data-execution_count="17">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>n_read <span class="op">=</span> <span class="bu">len</span>(df)</span>
@@ -1076,7 +1090,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>No abstract is removed for being short. The number of words of every abstract, counted with <code>str.split</code>, shows the range of lengths, and the three shortest abstracts show what lies at the lower end, such as a placeholder or a one-sentence abstract. They are kept, because a handful of such texts among sixty thousand abstracts barely changes any count.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:28.467495Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:28.467262Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:29.590713Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:29.589888Z&quot;}" data-execution_count="18">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:42.067407Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:42.067246Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:42.945919Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:42.945401Z&quot;}" data-execution_count="18">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>abstract_len <span class="op">=</span> df.abstract.<span class="bu">str</span>.split().<span class="bu">str</span>.<span class="bu">len</span>()</span>
@@ -1094,7 +1108,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>The year is converted to an integer and the text columns to plain Python strings, and the column types and the size of the final table are printed.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:29.593447Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:29.593160Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:29.612354Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:29.611434Z&quot;}" data-execution_count="19">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:42.947619Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:42.947490Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:42.957659Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:42.957216Z&quot;}" data-execution_count="19">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"year"</span>] <span class="op">=</span> df.year.astype(<span class="bu">int</span>)</span>
@@ -1108,7 +1122,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>Every row of <code>df</code> is one abstract, with six columns, the identifier, the field code, the year, the date, the title and the text. The prefix of the identifier names the source, an arXiv number such as <code>1501.00012</code>, <code>pmid:</code> for PubMed and <code>doaj:</code> for the DOAJ. <code>df.head()</code> prints the first five rows, with every text cut to forty characters.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:29.615621Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:29.615339Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:29.624153Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:29.623311Z&quot;}" data-execution_count="20">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:42.959328Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:42.959133Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:42.979331Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:42.978884Z&quot;}" data-execution_count="20">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(df.head().to_string(max_colwidth<span class="op">=</span><span class="dv">40</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1123,7 +1137,7 @@ rows per source: {'arXiv': 29562, 'PubMed': 8800, 'DOAJ': 22911}</code></pre>
 </div>
 </div>
 <p>The label of an abstract is its field. The method <code>value_counts</code> counts the abstracts of every field, which are printed in the order of <code>FIELDS</code> with their full names and groups.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:29.628292Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:29.627534Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:29.645573Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:29.644768Z&quot;}" data-execution_count="21">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:42.980819Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:42.980650Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:42.998444Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:42.998115Z&quot;}" data-execution_count="21">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>per_field <span class="op">=</span> df.field.value_counts().loc[FIELDS]</span>
@@ -1164,7 +1178,7 @@ philosophy                 social sciences and humanities       1687</code></pre
 </div>
 </div>
 <p>The first row of the table, a quantum-physics abstract, printed in full, shows what one sample looks like before any processing.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:29.648706Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:29.648373Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:29.664397Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:29.663232Z&quot;}" data-execution_count="22">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:42.999962Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:42.999819Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:43.023049Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:43.022636Z&quot;}" data-execution_count="22">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>first_row <span class="op">=</span> df.iloc[<span class="dv">0</span>]</span>
@@ -1183,7 +1197,7 @@ Probabilistic quantum state transformations can be characterized by the degree o
 <section id="from-words-to-integers-to-vectors" class="level2">
 <h2 class="anchored" data-anchor-id="from-words-to-integers-to-vectors">1. From words to integers to vectors</h2>
 <p>A network computes with numbers, so the first task is to turn text into numbers without losing which word is which. The pandas method <code>df.sample(22000, random_state=0)</code> draws 22,000 abstracts in a fixed random order, of which the first 20,000 form the training table <code>train_df</code> and the last 2,000 the test table <code>test_df</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:29.667608Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:29.667265Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:29.704130Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:29.702735Z&quot;}" data-execution_count="23">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:43.024397Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:43.024254Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:43.043389Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:43.043077Z&quot;}" data-execution_count="23">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>sub <span class="op">=</span> df.sample(<span class="dv">22000</span>, random_state<span class="op">=</span><span class="dv">0</span>)</span>
@@ -1195,7 +1209,7 @@ Probabilistic quantum state transformations can be characterized by the degree o
 </div>
 </div>
 <p>The draw is not stratified by field, so each field keeps only roughly its share of the corpus. The counts per field in the two tables show the spread, and the two tables share no abstract.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:29.708145Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:29.707700Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:29.746345Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:29.745005Z&quot;}" data-execution_count="24">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:43.044758Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:43.044566Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:43.061543Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:43.061291Z&quot;}" data-execution_count="24">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"training abstracts per field: from"</span>, train_df.field.value_counts().<span class="bu">min</span>(), <span class="st">"to"</span>, train_df.field.value_counts().<span class="bu">max</span>())</span>
@@ -1209,7 +1223,7 @@ abstracts in both tables: 0</code></pre>
 </div>
 </div>
 <p>We cut every abstract into sentences at a full stop, question mark or exclamation mark, and every sentence into lower-case words with a regular expression that keeps letters and hyphens, as in notebook 01. Real language models cut text into subword tokens (notebook 02), and whole words are used here only because they are easier to read. The list <code>sents</code> holds the training sentences, each a list of words, and <code>n_words</code> counts all their words.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:29.751895Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:29.750996Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:32.297429Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:32.296857Z&quot;}" data-execution_count="25">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:43.062854Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:43.062650Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:44.548041Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:44.547681Z&quot;}" data-execution_count="25">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>tok <span class="op">=</span> <span class="kw">lambda</span> t: re.findall(<span class="vs">r"[a-z][a-z\-]+"</span>, t.lower())          <span class="co"># lower-case words, as in notebook 01</span></span>
@@ -1226,7 +1240,7 @@ the first training sentence: ['de', 'broglie', 'quest', 'for', 'wave-like', 'app
 </div>
 </div>
 <p>The first sentence of the first training abstract, before and after the cut, shows what the tokenizer removes, the capital letters, the punctuation, the numbers and the one-letter words. A sentence that consists only of a number or a formula is left without any word.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:32.299615Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:32.299353Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:32.325183Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:32.324259Z&quot;}" data-execution_count="26">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:44.549658Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:44.549498Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:44.568411Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:44.567994Z&quot;}" data-execution_count="26">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>first_sentence <span class="op">=</span> split(train_df.abstract.iloc[<span class="dv">0</span>])[<span class="dv">0</span>]</span>
@@ -1241,7 +1255,7 @@ after:  ['de', 'broglie', 'quest', 'for', 'wave-like', 'approach', 'capable', 'o
 </div>
 </div>
 <p>The 6,000 most frequent words of the training abstracts form the vocabulary, a list in which every word has a fixed position, its ID. The class <code>collections.Counter</code> counts the words, and its method <code>most_common(n)</code> returns the <span class="math inline">\(n\)</span> most frequent ones in order of frequency. Two entries are reserved, <code>&lt;pad&gt;</code> (ID 0) for an empty position beyond the end of a sentence and <code>&lt;unk&gt;</code> (ID 1) for every word outside the vocabulary. The dictionary <code>idx</code> maps a word to its ID, and the vector length <span class="math inline">\(d=100\)</span> is the number of features every word will receive. We also compute the share of all words of the training abstracts that the vocabulary covers.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:32.327324Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:32.327011Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:33.286888Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:33.286314Z&quot;}" data-execution_count="27">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:44.569627Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:44.569465Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.238552Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.238132Z&quot;}" data-execution_count="27">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb39"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>counts <span class="op">=</span> collections.Counter(w <span class="cf">for</span> s <span class="kw">in</span> sents <span class="cf">for</span> w <span class="kw">in</span> s)</span>
@@ -1259,7 +1273,7 @@ the 5998 most frequent words cover 87% of all words</code></pre>
 </div>
 </div>
 <p>The function <code>encode</code> replaces every word by its ID, and words outside the vocabulary by 1. We encode all training sentences and the example sentence. The ID is an address in the list and carries no meaning, so word 512 is no closer to word 513 than to word 7.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:33.288953Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:33.288756Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:33.954109Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:33.953505Z&quot;}" data-execution_count="28">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.240134Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.240006Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.776433Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.775833Z&quot;}" data-execution_count="28">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb41"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>encode <span class="op">=</span> <span class="kw">lambda</span> words: np.array([idx.get(w, <span class="dv">1</span>) <span class="cf">for</span> w <span class="kw">in</span> words], dtype<span class="op">=</span>np.int64)</span>
@@ -1276,7 +1290,7 @@ first training sentence: [224, 1, 1, 8, 1, 75, 1828, 3, 2215, 2, 971, 3] ...</co
 </div>
 </div>
 <p>The ID <span class="math inline">\(k\)</span> of a word is the same information as its one-hot vector <span class="math inline">\(\mathbf e_k\in\mathbb R^V\)</span>, which has a single 1 at position <span class="math inline">\(k\)</span> and zeros elsewhere. The PyTorch function <code>F.one_hot(ids, num_classes=V)</code> builds these vectors. Two different one-hot vectors are orthogonal, so they identify a word without saying anything about its meaning, as the dot product of the vectors of <em>photon</em> and <em>laser</em> shows.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:33.956188Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:33.955983Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:33.961477Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:33.960843Z&quot;}" data-execution_count="29">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.778407Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.778233Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.782765Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.782394Z&quot;}" data-execution_count="29">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb43"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>k <span class="op">=</span> idx[<span class="st">"photon"</span>]</span>
@@ -1294,7 +1308,7 @@ dot product of the one-hot vectors of 'photon' and 'laser': 0.0</code></pre>
 \mathbf x=\sum_{i=1}^{n}\mathbf e_{t_i},
 \tag{1}
 \]</span> which is the bag of words of notebook 01 and the starting point of TF-IDF and LSA. The numpy function <code>np.bincount(ids, minlength=V)</code> computes equation (1) directly from the IDs, without building the one-hot vectors.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:33.963463Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:33.963256Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:33.991821Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:33.991106Z&quot;}" data-execution_count="30">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.784544Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.784359Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.803783Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.803029Z&quot;}" data-execution_count="30">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb45"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.bincount(encode(example), minlength<span class="op">=</span>V)                      <span class="co"># road A: the sum of the one-hot vectors, equation (1)</span></span>
@@ -1309,7 +1323,7 @@ dot product of the one-hot vectors of 'photon' and 'laser': 0.0</code></pre>
 \tag{2}
 \]</span> which picks row <span class="math inline">\(k\)</span> of the table, a dense vector <span class="math inline">\(\mathbf v_k\)</span> of <span class="math inline">\(d\)</span> numbers. PyTorch stores such a table as the layer <code>nn.Embedding(num_embeddings, embedding_dim)</code>, here with <code>num_embeddings</code> rows, one per word, and <code>embedding_dim</code> columns. Called on a tensor of IDs, the layer returns the corresponding rows, one per ID. Its table, <code>.weight</code>, starts with random numbers drawn from a standard normal distribution and is a trainable parameter, so gradients flow into it.</p>
 <p>We first build a table of five rows and three columns and look up the IDs 2, 0 and 4. The toy table is drawn from a private random stream, opened with <code>torch.random.fork_rng()</code> and seeded inside it, so that it does not shift the random numbers of the real models further down.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:33.994112Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:33.993891Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.019671Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.019093Z&quot;}" data-execution_count="31">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.806181Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.805951Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.827135Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.826286Z&quot;}" data-execution_count="31">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb47"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> torch.random.fork_rng():                                      <span class="co"># private random stream for the toy table</span></span>
@@ -1337,7 +1351,7 @@ lookup of the IDs [2, 0, 4] gives shape (3, 3)
 </div>
 </div>
 <p>The three printed rows are rows 2, 0 and 4 of the table. The lookup is equation (2) for each ID, which we check by multiplying the one-hot vectors of the three IDs, a <span class="math inline">\(3\times5\)</span> matrix, by the <span class="math inline">\(5\times3\)</span> table.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.021540Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.021287Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.035648Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.035108Z&quot;}" data-execution_count="32">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.830832Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.830515Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.843152Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.842294Z&quot;}" data-execution_count="32">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb49"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a>onehot_toy <span class="op">=</span> F.one_hot(ids_toy, num_classes<span class="op">=</span><span class="dv">5</span>).<span class="bu">float</span>()             <span class="co"># 3 x 5, one 1 per row</span></span>
@@ -1352,7 +1366,7 @@ one-hot vectors times the table equal the looked-up rows: True</code></pre>
 </div>
 </div>
 <p>The real table has <span class="math inline">\(V=6{,}000\)</span> rows and <span class="math inline">\(d=100\)</span> columns. We look up the seven IDs of the example sentence and print the first four numbers of every row.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.037611Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.037349Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.063335Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.062806Z&quot;}" data-execution_count="33">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.845877Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.845757Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.865562Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.864624Z&quot;}" data-execution_count="33">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb51"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>E <span class="op">=</span> nn.Embedding(V, d)                                             <span class="co"># road B: a random table, V rows and d columns</span></span>
@@ -1385,7 +1399,7 @@ s_j=\mathbf u_j\cdot\mathbf h,\qquad p_j=\frac{e^{s_j}}{\sum_{l=1}^{V}e^{s_l}},\
 \tag{4}
 \]</span> averaged over all examples cut from the text. The network is thus a classifier with <span class="math inline">\(V\)</span> classes, where the MNIST classifier of Lecture 2 had ten.</p>
 <p>We compute equations (3) and (4) directly for four words, a CBOW example in which <em>emitted</em> is the true word and <em>absorbed</em>, <em>patients</em> and <em>policy</em> are three others, with the scores 2, 1, 0 and <span class="math inline">\(-2\)</span>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.065094Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.064730Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.074904Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.074500Z&quot;}" data-execution_count="34">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.867827Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.867543Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.885316Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.884826Z&quot;}" data-execution_count="34">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb53"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>words4 <span class="op">=</span> [<span class="st">"emitted"</span>, <span class="st">"absorbed"</span>, <span class="st">"patients"</span>, <span class="st">"policy"</span>]</span>
@@ -1405,7 +1419,7 @@ loss -ln p_emitted = 0.4197</code></pre>
 </div>
 </div>
 <p>PyTorch computes the softmax with <code>F.softmax(scores, dim)</code> and equation (4) with <code>F.cross_entropy(scores, labels)</code>. The second function expects a batch, given as a tensor of scores of shape (number of examples, number of classes) and a tensor of the true class indices. It applies the softmax itself and therefore receives the raw scores. We pass a batch of one example with the label 0, the position of <em>emitted</em>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.076576Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.076238Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.096524Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.095964Z&quot;}" data-execution_count="35">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.886662Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.886447Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.904773Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.904405Z&quot;}" data-execution_count="35">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb55"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a>L_torch <span class="op">=</span> F.cross_entropy(s4.unsqueeze(<span class="dv">0</span>), torch.tensor([<span class="dv">0</span>]))      <span class="co"># scores of shape (1, 4), label index 0</span></span>
@@ -1421,7 +1435,7 @@ F.softmax gives the same probabilities: True</code></pre>
 \frac{\partial\mathcal L}{\partial s_j}=p_j-y_j .
 \tag{5}
 \]</span> A step against this gradient raises the score of the true word and lowers all others in proportion to their probabilities, and the gradient flows back through <span class="math inline">\(U\)</span> into the rows of <span class="math inline">\(E\)</span> that formed <span class="math inline">\(\mathbf h\)</span>. After training <span class="math inline">\(U\)</span> is discarded and <span class="math inline">\(E\)</span> is kept. PyTorch obtains the gradient by automatic differentiation. A tensor marked with <code>requires_grad_()</code> records the operations applied to it, <code>.backward()</code> computes the derivatives of the loss, and the result is stored in <code>.grad</code>, which we compare with <span class="math inline">\(p_j-y_j\)</span>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.098382Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.098144Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.112343Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.111838Z&quot;}" data-execution_count="36">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.905965Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.905861Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.920852Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.920317Z&quot;}" data-execution_count="36">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb57"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>s <span class="op">=</span> s4.clone().requires_grad_()                                    <span class="co"># scores that record operations</span></span>
@@ -1436,7 +1450,7 @@ p - y:          [-0.34  0.24  0.09  0.01]</code></pre>
 </div>
 </div>
 <p>The same steps run for the full vocabulary, with random tables <span class="math inline">\(E\)</span> and <span class="math inline">\(U\)</span> of the real size. The CBOW example of our sentence has the neighbours <em>photon</em>, <em>was</em>, <em>by</em>, <em>the</em> of the centre word <em>emitted</em> (Part 3 builds such examples), so <span class="math inline">\(\mathbf h\)</span> is the average of their four rows. Subtracting the largest score before exponentiating leaves the softmax unchanged and avoids overflow.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.114400Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.114047Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.156823Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.154376Z&quot;}" data-execution_count="37">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.922122Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.922002Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.955522Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.955154Z&quot;}" data-execution_count="37">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb59"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a>r <span class="op">=</span> np.random.default_rng(<span class="dv">1</span>)</span>
@@ -1453,7 +1467,7 @@ probabilities from 0.000138 to 0.000208, sum 1.000</code></pre>
 </div>
 </div>
 <p>The true word is <em>emitted</em>, with the one-hot label <code>y</code>. Its probability under the random tables and the loss <span class="math inline">\(-\ln p\)</span> of equation (4) are compared with <span class="math inline">\(\ln V\)</span>, the loss of a model that gives every word the same probability <span class="math inline">\(1/V\)</span>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.160445Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.160217Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.167816Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.165186Z&quot;}" data-execution_count="38">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.965866Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.965588Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:45.971200Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:45.970807Z&quot;}" data-execution_count="38">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb61"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a>true <span class="op">=</span> idx[<span class="st">"emitted"</span>]<span class="op">;</span> y <span class="op">=</span> np.zeros(V)<span class="op">;</span> y[true] <span class="op">=</span> <span class="dv">1</span></span>
@@ -1464,7 +1478,7 @@ probabilities from 0.000138 to 0.000208, sum 1.000</code></pre>
 </div>
 </div>
 <p>The gradient of the loss with respect to the scores is the vector <code>g</code> of equation (5), negative for the true word and positive for all others.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.171161Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.170943Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.194821Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.192240Z&quot;}" data-execution_count="39">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:45.976737Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:45.976574Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:46.004501Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:46.004165Z&quot;}" data-execution_count="39">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb63"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> prob <span class="op">-</span> y                                                       <span class="co"># equation (5)</span></span>
@@ -1480,7 +1494,7 @@ probabilities from 0.000138 to 0.000208, sum 1.000</code></pre>
 <h2 class="anchored" data-anchor-id="the-training-examples-of-skip-gram-and-cbow">3. The training examples of skip-gram and CBOW</h2>
 <p>Word2vec needs no labels, because the text supplies its own. A window slides over every sentence, with up to <span class="math inline">\(m=2\)</span> neighbours on each side of the word in the centre. CBOW makes one example of every position, with the neighbours as input and the centre word as label, a blank to be filled in, as in <em>the photon was ___ by the laser</em>. Skip-gram, the mirror image, makes one example of every pair (centre word, neighbour), with the centre word as input and the neighbour as label. After one position the window moves on by one word, so that the next CBOW example has the centre <em>by</em> and the neighbours <em>was</em>, <em>emitted</em>, <em>the</em>, <em>laser</em>.</p>
 <p>The function <code>windows</code> pads every sentence with <span class="math inline">\(m\)</span> zeros (the ID of <code>&lt;pad&gt;</code>) at both ends and returns two arrays. The first holds the IDs of the centre words, one per position, and the second their neighbours, of shape (positions, <span class="math inline">\(2m\)</span>), with 0 where a neighbour falls outside the sentence. We apply it to the example sentence.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.197437Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.197208Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.211089Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.210575Z&quot;}" data-execution_count="40">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:46.008225Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:46.008061Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:46.023086Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:46.022686Z&quot;}" data-execution_count="40">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb65"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="dv">2</span>                                                              <span class="co"># neighbours on each side of the centre</span></span>
@@ -1498,7 +1512,7 @@ probabilities from 0.000138 to 0.000208, sum 1.000</code></pre>
 </details>
 </div>
 <p>The helper <code>names</code> turns a row of IDs back into words and skips the padding. For every position of the example sentence we print the CBOW example, the neighbours and the centre word they must predict, and the skip-gram pairs of the same position.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.215387Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.215154Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.234046Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.233540Z&quot;}" data-execution_count="41">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:46.026908Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:46.026623Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:46.054301Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:46.053888Z&quot;}" data-execution_count="41">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb66"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a>names <span class="op">=</span> <span class="kw">lambda</span> row: [vocab[i] <span class="cf">for</span> i <span class="kw">in</span> np.atleast_1d(row) <span class="cf">if</span> i <span class="op">&gt;</span> <span class="dv">0</span>]</span>
@@ -1523,7 +1537,7 @@ CBOW: ['by', 'the']                            -&gt; laser      skip-gram: [('la
 P_{\rm keep}=\min\big(1,\sqrt{t/f}\,\big),
 \tag{6}
 \]</span> with <span class="math inline">\(t=10^{-4}\)</span> here, and words outside the vocabulary are dropped before the window slides. The array <code>freq_share</code> holds the share <span class="math inline">\(f\)</span> of every word of the vocabulary and <code>keep</code> its probability (6).</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.237734Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.237362Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:34.258238Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:34.257637Z&quot;}" data-execution_count="42">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:46.056302Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:46.056115Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:46.081323Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:46.080854Z&quot;}" data-execution_count="42">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb68"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a>freq <span class="op">=</span> np.array([counts[w] <span class="cf">for</span> w <span class="kw">in</span> vocab], <span class="bu">float</span>)<span class="op">;</span> freq[:<span class="dv">2</span>] <span class="op">=</span> <span class="dv">0</span>   <span class="co"># no counts for &lt;pad&gt; and &lt;unk&gt;</span></span>
@@ -1536,7 +1550,7 @@ P_{\rm keep}=\min\big(1,\sqrt{t/f}\,\big),
 </div>
 </div>
 <p>With a random generator, <code>windows</code> subsamples every sentence before cutting the windows. The CBOW examples are the rows of <code>ctx</code> with their centres <code>centre</code>, and the skip-gram pairs are obtained by repeating every centre <span class="math inline">\(2m\)</span> times with <code>np.repeat</code>, flattening the neighbours with <code>ravel</code> and dropping the pairs whose neighbour is padding.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:34.262607Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:34.262324Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:37.876513Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:37.875907Z&quot;}" data-execution_count="43">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:46.083108Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:46.082962Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.268401Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.267946Z&quot;}" data-execution_count="43">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb70"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a>centre, ctx <span class="op">=</span> windows(ids, np.random.default_rng(<span class="dv">0</span>))</span>
@@ -1559,7 +1573,7 @@ the first three skip-gram pairs: [('for', 'capable'), ('for', 'representing'), (
 \mathcal L=-\ln\sigma(\mathbf u_c\cdot\mathbf h)-\sum_{j=1}^{k}\ln\sigma(-\mathbf u_{n_j}\cdot\mathbf h).
 \tag{7}
 \]</span> The first term is small when the real pair scores high, and each term of the sum is small when a decoy scores low, so only <span class="math inline">\(k+1\)</span> dot products are needed. We evaluate equation (7) for one example with vectors of three numbers and <span class="math inline">\(k=2\)</span> decoys, first written out and then with <code>F.logsigmoid</code>. This function computes <span class="math inline">\(\ln\sigma(z)\)</span> without the rounding errors of taking the logarithm of a number close to zero.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:37.878555Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:37.878303Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:37.882855Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:37.882396Z&quot;}" data-execution_count="44">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.269852Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.269647Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.272986Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.272671Z&quot;}" data-execution_count="44">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb72"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a>h_toy <span class="op">=</span> torch.tensor([<span class="fl">0.5</span>, <span class="op">-</span><span class="fl">0.2</span>, <span class="fl">0.1</span>])                             <span class="co"># h = v_w of the centre word</span></span>
@@ -1573,7 +1587,7 @@ the first three skip-gram pairs: [('for', 'capable'), ('for', 'representing'), (
 </div>
 </div>
 <p>The loss (7) follows from the three scores, once with the logistic function <code>sigma</code> written out and once with <code>F.logsigmoid</code>. The probabilities <span class="math inline">\(\sigma\)</span> of the scores say how strongly the model believes each word to be a real neighbour.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:37.884782Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:37.884590Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:37.909392Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:37.908727Z&quot;}" data-execution_count="45">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.274340Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.274214Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.307302Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.306832Z&quot;}" data-execution_count="45">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb74"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a>sigma <span class="op">=</span> <span class="kw">lambda</span> z: <span class="dv">1</span> <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> torch.exp(<span class="op">-</span>z))</span>
@@ -1591,7 +1605,7 @@ loss written out 1.8325, with F.logsigmoid 1.8325</code></pre>
 P_{\rm noise}(n)=\frac{f_n^{3/4}}{\sum_{l}f_l^{3/4}},
 \tag{8}
 \]</span> a choice of Ref. [2] that gives rare words a larger share than their frequency. We compare the two distributions for a few words, including the rarest word of the vocabulary.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:37.911720Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:37.911438Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:37.925246Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:37.924603Z&quot;}" data-execution_count="46">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.308689Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.308546Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.330247Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.329814Z&quot;}" data-execution_count="46">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb76"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a>noise <span class="op">=</span> torch.tensor(freq_share <span class="op">**</span> <span class="fl">0.75</span> <span class="op">/</span> (freq_share <span class="op">**</span> <span class="fl">0.75</span>).<span class="bu">sum</span>(), dtype<span class="op">=</span>torch.<span class="bu">float</span>)   <span class="co"># equation (8)</span></span>
@@ -1609,7 +1623,7 @@ P_{\rm noise}(n)=\frac{f_n^{3/4}}{\sum_{l}f_l^{3/4}},
 </div>
 </div>
 <p>The function <code>torch.multinomial(weights, n, replacement=True)</code> draws <span class="math inline">\(n\)</span> indices with probabilities proportional to <code>weights</code>. With a <code>torch.Generator</code> of its own seed it leaves the global random stream untouched, and we draw ten decoys this way.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:37.927580Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:37.927260Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:37.942337Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:37.941835Z&quot;}" data-execution_count="47">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.331890Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.331704Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.345046Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.344725Z&quot;}" data-execution_count="47">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb78"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a>gen <span class="op">=</span> torch.Generator().manual_seed(<span class="dv">0</span>)</span>
@@ -1621,7 +1635,7 @@ P_{\rm noise}(n)=\frac{f_n^{3/4}}{\sum_{l}f_l^{3/4}},
 </div>
 </div>
 <p>To see the saving, we evaluate the loss and its gradient with the full softmax and with negative sampling on the same batch of <span class="math inline">\(B=1{,}024\)</span> skip-gram pairs, with <span class="math inline">\(k=5\)</span> decoys, and print the shape of the matrix of scores that each of them computes. The full softmax comes first, with random input and output tables <code>v_in</code> and <code>u_out</code> and the first <span class="math inline">\(B\)</span> skip-gram pairs.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:37.944602Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:37.944085Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:38.007401Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:38.006839Z&quot;}" data-execution_count="48">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.346350Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.346184Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.393760Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.393217Z&quot;}" data-execution_count="48">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb80"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb80-1"><a href="#cb80-1" aria-hidden="true" tabindex="-1"></a>B, k <span class="op">=</span> <span class="dv">1024</span>, <span class="dv">5</span></span>
@@ -1636,7 +1650,7 @@ P_{\rm noise}(n)=\frac{f_n^{3/4}}{\sum_{l}f_l^{3/4}},
 </div>
 </div>
 <p>Negative sampling computes, for each of the <span class="math inline">\(B\)</span> pairs, one score with the real neighbour and <span class="math inline">\(k\)</span> scores with decoys drawn from the distribution (8), and evaluates the loss (7) with its gradient. The decoys are random, so we draw them twenty times, collect the twenty losses of the batch in <code>ns_loss</code> and print their mean and standard deviation.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:38.009593Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:38.009320Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:38.121162Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:38.120232Z&quot;}" data-execution_count="49">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.395623Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.395358Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.466108Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.465763Z&quot;}" data-execution_count="49">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb82"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb82-1"><a href="#cb82-1" aria-hidden="true" tabindex="-1"></a>ns_loss <span class="op">=</span> []</span>
@@ -1659,7 +1673,7 @@ negative-sampling loss of the batch over 20 draws of decoys: mean 24.2, standard
 <section id="emergence-of-word-vectors" class="level2">
 <h2 class="anchored" data-anchor-id="emergence-of-word-vectors">5. Emergence of word vectors</h2>
 <p>Skip-gram on the abstracts, in the next part, learns a hundred numbers for each of 6,000 words in thousands of steps, too many to follow by eye. To see how the similarity of two words arises, we first train skip-gram with negative sampling on eight sentences, with vectors of <span class="math inline">\(d=2\)</span> numbers that can be drawn in a plane. Four sentences are medical and four are from physics. The spellings <em>tumor</em> and <em>tumour</em> occur in the same frames but never in the same sentence, and the same holds for <em>laser</em> and <em>atom</em>. Every sentence is split at the spaces, and the vocabulary is the sorted list of the different words, with the dictionary <code>toy_ix</code> from word to ID.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:38.125208Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:38.124905Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:38.130598Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:38.129961Z&quot;}" data-execution_count="50">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.467591Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.467387Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.470678Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.470276Z&quot;}" data-execution_count="50">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb84"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a>toy_sents <span class="op">=</span> [<span class="st">"the tumor grew in the patient"</span>, <span class="st">"the tumour grew in the patient"</span>,</span>
@@ -1676,7 +1690,7 @@ negative-sampling loss of the batch over 20 draws of decoys: mean 24.2, standard
 </div>
 </div>
 <p>The training examples are the skip-gram pairs (centre word, neighbour) of Part 3 with a window of <span class="math inline">\(m=2\)</span>, here without padding and without subsampling. The function <code>toy_nbrs</code> lists the different neighbours of a word. We print the neighbours of the four words that we follow and check whether <em>tumor</em> and <em>tumour</em> ever occur in the same window.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:38.133296Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:38.132764Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:38.148903Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:38.148258Z&quot;}" data-execution_count="51">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.472073Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.471865Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.487435Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.487117Z&quot;}" data-execution_count="51">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb86"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a>toy_pairs <span class="op">=</span> [(toy_ix[t[i]], toy_ix[t[j]]) <span class="cf">for</span> t <span class="kw">in</span> toy_tokens <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="bu">len</span>(t))</span>
@@ -1698,7 +1712,7 @@ tumor and tumour in one window: False</code></pre>
 </div>
 </div>
 <p>The input table <span class="math inline">\(E\)</span> (rows <span class="math inline">\(\mathbf v_w\)</span>) and the output table <span class="math inline">\(U\)</span> (rows <span class="math inline">\(\mathbf u_c\)</span>) start with numbers drawn from a normal distribution with standard deviation 0.5. The numpy generator <code>np.random.default_rng(0)</code> gives the toy its own random stream, <code>rng_toy</code>, so that the results of the other parts do not depend on it, and its method <code>normal(mean, std, shape)</code> draws the tables. We print the initial vectors of the four words and their cosine similarities.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:38.152082Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:38.151433Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:38.172511Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:38.171803Z&quot;}" data-execution_count="52">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.488889Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.488598Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:48.510062Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:48.509785Z&quot;}" data-execution_count="52">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb88"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a>rng_toy <span class="op">=</span> np.random.default_rng(<span class="dv">0</span>)                                   <span class="co"># own random stream of the toy</span></span>
@@ -1727,7 +1741,7 @@ cos(tumor, tumour) = -0.71, cos(laser, atom) = +0.43</code></pre>
 \tag{10}
 \]</span> The first term of equation (9) pulls <span class="math inline">\(\mathbf v_w\)</span> towards the output vector of the real neighbour, the more strongly the lower the pair scores, and the sum pushes it away from the output vectors of the decoys. We use <span class="math inline">\(\eta=0.05\)</span> and <span class="math inline">\(k=3\)</span> decoys drawn uniformly from the fourteen words.</p>
 <p>One epoch visits the 128 pairs in the random order given by <code>rng_toy.permutation</code>, and <code>rng_toy.integers(0, Vt, k)</code> draws the IDs of the decoys of each pair. The array <code>traj</code> stores the input table after every epoch, 301 tables for 300 epochs including the initial one.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:38.175316Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:38.174862Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:39.956726Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:39.956023Z&quot;}" data-execution_count="53">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:48.511506Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:48.511330Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:49.859487Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:49.858890Z&quot;}" data-execution_count="53">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb90"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a>sig <span class="op">=</span> <span class="kw">lambda</span> z: <span class="dv">1</span> <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> np.exp(<span class="op">-</span>z))                                 <span class="co"># logistic function</span></span>
@@ -1751,7 +1765,7 @@ cos(tumor, tumour) = -0.71, cos(laser, atom) = +0.43</code></pre>
 </div>
 </div>
 <p>The figure draws the path of the four input vectors in the plane over the 300 epochs. A faded circle marks the initial vector and a bold circle with the name of the word the final one.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:39.958860Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:39.958659Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:40.315191Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:40.314358Z&quot;}" data-execution_count="54">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:49.861373Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:49.861194Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.136956Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.136481Z&quot;}" data-execution_count="54">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb92"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a>TOY_COL <span class="op">=</span> {<span class="st">"tumor"</span>: <span class="st">"#C62828"</span>, <span class="st">"tumour"</span>: <span class="st">"#D35A05"</span>, <span class="st">"laser"</span>: <span class="st">"#005CA7"</span>, <span class="st">"atom"</span>: <span class="st">"#6A1B9A"</span>}</span>
@@ -1774,7 +1788,7 @@ cos(tumor, tumour) = -0.71, cos(laser, atom) = +0.43</code></pre>
 </div>
 </div>
 <p>The table gives the cosine similarities of three pairs of words at four epochs, computed from the stored tables, and the final vectors of the four words.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:40.317454Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:40.317123Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:40.327232Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:40.326821Z&quot;}" data-execution_count="55">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.138728Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.138450Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.145591Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.145285Z&quot;}" data-execution_count="55">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb93"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb93-1"><a href="#cb93-1" aria-hidden="true" tabindex="-1"></a>EPOCHS <span class="op">=</span> [<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">50</span>, <span class="dv">300</span>]</span>
@@ -1804,7 +1818,7 @@ final vectors: {'tumor': (-0.95, -0.36), 'tumour': (-0.86, -0.37), 'laser': (0.5
 \mathbf u_j\leftarrow\mathbf u_j+\eta\,\big(y_j-p(j\,|\,w)\big)\,\mathbf v_w .
 \tag{11}
 \]</span> The centre vector is pulled towards the real neighbour as in equation (9), and it is pushed away from every word of the vocabulary, each with the weight of its predicted probability, in place of <span class="math inline">\(k\)</span> random decoys. A new generator <code>np.random.default_rng(0)</code> draws the same initial tables as above, and the training uses the same pairs, learning rate and number of epochs. The vector <code>p</code> holds the softmax of the fourteen scores <code>U_full @ E_full[c]</code>, from which the largest score is subtracted to avoid overflow, and <code>np.outer</code> forms the update of all output vectors at once.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:40.329235Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:40.328841Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:40.356500Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:40.355985Z&quot;}" data-execution_count="56">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.146870Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.146645Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.176338Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.176025Z&quot;}" data-execution_count="56">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb95"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb95-1"><a href="#cb95-1" aria-hidden="true" tabindex="-1"></a>rng_full <span class="op">=</span> np.random.default_rng(<span class="dv">0</span>)                                  <span class="co"># same seed, same initial tables</span></span>
@@ -1816,7 +1830,7 @@ final vectors: {'tumor': (-0.95, -0.36), 'tumour': (-0.86, -0.37), 'laser': (0.5
 </div>
 </div>
 <p>The training loop applies equation (11) to every pair of an epoch, in the order drawn by <code>rng_full.permutation</code>, and stores the input table after every epoch in <code>traj_full</code>, of the same shape as <code>traj</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:40.358570Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:40.358219Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.264749Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.264070Z&quot;}" data-execution_count="57">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.177528Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.177398Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.860468Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.859966Z&quot;}" data-execution_count="57">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb97"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb97-1"><a href="#cb97-1" aria-hidden="true" tabindex="-1"></a>traj_full <span class="op">=</span> [E_full.copy()]</span>
@@ -1835,7 +1849,7 @@ final vectors: {'tumor': (-0.95, -0.36), 'tumour': (-0.86, -0.37), 'laser': (0.5
 </div>
 </div>
 <p>The table gives the cosine similarities of the same three pairs at the same epochs for the full softmax, and the final vectors of the four words.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.267029Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.266485Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.286208Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.285475Z&quot;}" data-execution_count="58">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.862052Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.861896Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.878118Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.877826Z&quot;}" data-execution_count="58">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb99"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb99-1"><a href="#cb99-1" aria-hidden="true" tabindex="-1"></a>cos_full <span class="op">=</span> pd.DataFrame({<span class="ss">f"</span><span class="sc">{</span>a<span class="sc">}</span><span class="ss">-</span><span class="sc">{</span>b<span class="sc">}</span><span class="ss">"</span>: [toy_cos(traj_full[e], a, b) <span class="cf">for</span> e <span class="kw">in</span> EPOCHS] <span class="cf">for</span> a, b <span class="kw">in</span> PAIRS3},</span>
@@ -1864,7 +1878,7 @@ final vectors: {'tumor': (-0.67, -0.48), 'tumour': (-0.62, -0.43), 'laser': (0.9
 <h2 class="anchored" data-anchor-id="training-skip-gram">6. Training skip-gram</h2>
 <p>Skip-gram learns a vector for every word by asking it to predict the words around it, so that words with the same neighbours end up with similar vectors. The data are the 4.8 million (centre, neighbour) pairs of Part 3, cut from 20,000 training abstracts with a window of <span class="math inline">\(m=2\)</span> and a vocabulary of <span class="math inline">\(V=6{,}000\)</span> words. The model is two embedding tables of shape <span class="math inline">\(V\times d=6{,}000\times100\)</span>, the input table <span class="math inline">\(E\)</span> with rows <span class="math inline">\(\mathbf v_k\)</span> and the output table <span class="math inline">\(U\)</span> with rows <span class="math inline">\(\mathbf u_k\)</span>, with no hidden layer and no nonlinearity apart from the logistic function in the loss. For a batch of <span class="math inline">\(B\)</span> pairs, the centre IDs select <span class="math inline">\(B\)</span> rows <span class="math inline">\(\mathbf h=\mathbf v_w\)</span> of <span class="math inline">\(E\)</span>, and the neighbour IDs and the <span class="math inline">\(B\times k\)</span> decoy IDs select rows of <span class="math inline">\(U\)</span>. The resulting <span class="math inline">\(B\times(k+1)\)</span> dot products enter the negative-sampling loss (7), averaged over the batch.</p>
 <p>The class <code>SkipGram</code> is a subclass of <code>nn.Module</code>, the PyTorch base class of every network. Its constructor creates the two <code>nn.Embedding</code> tables, which <code>nn.Module</code> registers as parameters, and its method <code>forward</code> returns the loss of a batch. The vector <span class="math inline">\(\mathbf h\)</span> is computed in a separate method <code>h</code>, so that CBOW can later replace only this method.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.288166Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.287865Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.314525Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.314058Z&quot;}" data-execution_count="59">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.879469Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.879250Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.910951Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.910124Z&quot;}" data-execution_count="59">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb101"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> SkipGram(nn.Module):</span>
@@ -1882,7 +1896,7 @@ final vectors: {'tumor': (-0.67, -0.48), 'tumour': (-0.62, -0.43), 'laser': (0.9
 </details>
 </div>
 <p>As in the original program [6], the input table starts with small random numbers, set by <code>nn.init.uniform_</code> to the interval <span class="math inline">\(\pm0.5/d\)</span>, and the output table with zeros, set by <code>nn.init.zeros_</code>. Before training every score is therefore zero, every probability is <span class="math inline">\(\sigma(0)=1/2\)</span>, and the loss of every example is <span class="math inline">\((k+1)\ln 2\approx4.16\)</span>. The method <code>named_parameters()</code> lists the trainable tensors of a model.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.316398Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.316204Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.352489Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.351943Z&quot;}" data-execution_count="60">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.914449Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.914106Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.944857Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.944429Z&quot;}" data-execution_count="60">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb102"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a>sg <span class="op">=</span> SkipGram(V, d)</span>
@@ -1898,7 +1912,7 @@ trainable numbers: 1200000</code></pre>
 </div>
 </div>
 <p>The function <code>show_example</code> evaluates the model on one example without recording gradients, inside <code>torch.no_grad()</code>, and prints <span class="math inline">\(\mathbf h\)</span>, the score and probability of the real word, the scores of the decoys and the loss. We draw five decoys for the centre word <em>emitted</em> with its real neighbour <em>photon</em> and keep them, so that the same example can be shown again after training.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.354628Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.354223Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.359117Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.358641Z&quot;}" data-execution_count="61">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.946347Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.946182Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.949407Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.949063Z&quot;}" data-execution_count="61">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb104"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb104-1"><a href="#cb104-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> show_example(model, x, c, neg):</span>
@@ -1913,7 +1927,7 @@ trainable numbers: 1200000</code></pre>
 </details>
 </div>
 <p>We draw the five decoys <code>ex_neg</code> from the distribution (8) and evaluate the untrained model on the pair (<em>emitted</em>, <em>photon</em>), where every score is still zero.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.361159Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.360839Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.382000Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.381485Z&quot;}" data-execution_count="62">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.950627Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.950433Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.970700Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.970463Z&quot;}" data-execution_count="62">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb105"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb105-1"><a href="#cb105-1" aria-hidden="true" tabindex="-1"></a>ex_neg <span class="op">=</span> torch.multinomial(noise, <span class="dv">5</span>, replacement<span class="op">=</span><span class="va">True</span>).tolist()</span>
@@ -1926,7 +1940,7 @@ trainable numbers: 1200000</code></pre>
 </div>
 </div>
 <p>The nearest neighbours of a word are the words whose rows of <span class="math inline">\(E\)</span> have the largest cosine similarity with its row. The function <code>neighbours</code> divides every row by its length and sorts the dot products with the row of the word. We print the nearest neighbours of three words before training.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.384017Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.383677Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.396320Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.395846Z&quot;}" data-execution_count="63">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.971808Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.971675Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:50.985422Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:50.984951Z&quot;}" data-execution_count="63">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb107"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> neighbours(model, w, n<span class="op">=</span><span class="dv">6</span>):</span>
@@ -1936,7 +1950,7 @@ trainable numbers: 1200000</code></pre>
 </details>
 </div>
 <p>The list <code>WORDS</code> holds six words from different fields, and the first three of them are tested before training, when the table holds only its small random initial numbers.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.398316Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.397947Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.432777Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.432191Z&quot;}" data-execution_count="64">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:50.986639Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:50.986422Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:51.016809Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:51.014364Z&quot;}" data-execution_count="64">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb108"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb108-1"><a href="#cb108-1" aria-hidden="true" tabindex="-1"></a>WORDS <span class="op">=</span> [<span class="st">"quantum"</span>, <span class="st">"cell"</span>, <span class="st">"galaxy"</span>, <span class="st">"patients"</span>, <span class="st">"photon"</span>, <span class="st">"enzyme"</span>]</span>
@@ -1952,7 +1966,7 @@ trainable numbers: 1200000</code></pre>
 </div>
 </div>
 <p>Training makes one pass over all pairs in random order, in batches of <span class="math inline">\(B=1{,}024\)</span>, with five fresh decoys per pair. We use the optimiser Adam [7], <code>torch.optim.Adam(model.parameters(), lr)</code> with the learning rate <code>lr</code><span class="math inline">\(=0.003\)</span>, which converges in one pass with little tuning. Word2vec itself uses plain stochastic gradient descent. Every step clears the old gradients with <code>opt.zero_grad()</code>, computes the new ones with <code>loss.backward()</code> and updates the parameters with <code>opt.step()</code>. Only the rows of <span class="math inline">\(E\)</span> and <span class="math inline">\(U\)</span> that occur in the batch receive a nonzero gradient. The function <code>train</code> returns the loss of every batch.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.438985Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.437585Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:33:41.446910Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:33:41.445569Z&quot;}" data-execution_count="65">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:51.020209Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:51.020053Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:19:51.027830Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:19:51.025365Z&quot;}" data-execution_count="65">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb110"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb110-1"><a href="#cb110-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> train(model, X, Y, B<span class="op">=</span><span class="dv">1024</span>, lr<span class="op">=</span><span class="fl">0.003</span>, k<span class="op">=</span><span class="dv">5</span>):</span>
@@ -1968,7 +1982,7 @@ trainable numbers: 1200000</code></pre>
 </details>
 </div>
 <p>We train skip-gram on the 4.8 million pairs and report the loss of the first batch and the mean loss of the last 200 batches.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:33:41.451596Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:33:41.451157Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:26.677108Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:26.676550Z&quot;}" data-execution_count="66">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:19:51.031105Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:19:51.030924Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:10.278027Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:10.277506Z&quot;}" data-execution_count="66">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb111"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb111-1"><a href="#cb111-1" aria-hidden="true" tabindex="-1"></a>loss_sg <span class="op">=</span> train(sg, sg_w, sg_c)</span>
@@ -1980,7 +1994,7 @@ trainable numbers: 1200000</code></pre>
 </div>
 </div>
 <p>We look again at the nearest neighbours, now for six words from different fields.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:26.679537Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:26.679144Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:26.706380Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:26.705494Z&quot;}" data-execution_count="67">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:10.279954Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:10.279593Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:10.300919Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:10.300515Z&quot;}" data-execution_count="67">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb113"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb113-1"><a href="#cb113-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"nearest neighbours after training"</span>)</span>
@@ -1998,7 +2012,7 @@ trainable numbers: 1200000</code></pre>
 </div>
 </div>
 <p>The example <em>emitted</em> with <em>photon</em> and the same five decoys shows what training did to one pair, and the first six numbers of the row of <em>emitted</em> show what it did to one word vector.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:26.710888Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:26.710490Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:26.729000Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:26.728481Z&quot;}" data-execution_count="68">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:10.307200Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:10.307003Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:10.313634Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:10.313262Z&quot;}" data-execution_count="68">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb115"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb115-1"><a href="#cb115-1" aria-hidden="true" tabindex="-1"></a>show_example(sg, idx[<span class="st">"emitted"</span>], idx[<span class="st">"photon"</span>], ex_neg)</span>
@@ -2023,7 +2037,7 @@ row of 'emitted' after training:  [-0.127 -0.404 -0.001  0.087  0.26   0.003]</c
 \tag{12}
 \]</span> with <span class="math inline">\(C\)</span> the set of neighbours, is a <span class="math inline">\(B\times d\)</span> array. It enters the same loss (7), with the word at the position as the real word and <span class="math inline">\(k\)</span> decoys. The tables, initialisation, optimiser and single pass are those of skip-gram. The gradient moves <span class="math inline">\(\mathbf u_w\)</span> towards <span class="math inline">\(\mathbf h\)</span> and the decoy vectors away from it, and each neighbour vector <span class="math inline">\(\mathbf v_c\)</span> receives the fraction <span class="math inline">\(1/|C|\)</span> of the gradient with respect to <span class="math inline">\(\mathbf h\)</span>. The input vector of the centre word itself does not change in this step and is trained at the positions where the word is a neighbour. The average treats the neighbours as a bag, so their order inside the window is lost.</p>
 <p>The class <code>CBOW</code> inherits everything from <code>SkipGram</code> and replaces only the method <code>h</code>. A mask that is 1 for a real neighbour and 0 for padding makes the average run over the existing neighbours only. We check equation (12) on our sentence, whose blank <em>photon was ___ by the</em> has all four neighbours.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:26.731969Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:26.731723Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:26.749825Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:26.747379Z&quot;}" data-execution_count="69">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:10.316420Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:10.316143Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:10.337507Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:10.336977Z&quot;}" data-execution_count="69">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb117"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb117-1"><a href="#cb117-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> CBOW(SkipGram):</span>
@@ -2033,7 +2047,7 @@ row of 'emitted' after training:  [-0.127 -0.404 -0.001  0.087  0.26   0.003]</c
 </details>
 </div>
 <p>We create the model <code>cb</code> with fresh random tables. The neighbours of <em>emitted</em> are the row <code>ctx_e</code> of the context array of the example sentence from Part 3, and the vector <span class="math inline">\(\mathbf h\)</span> computed by the model is compared with the mean of their four rows.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:26.753486Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:26.753245Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:26.805654Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:26.804999Z&quot;}" data-execution_count="70">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:10.339453Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:10.339126Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:10.372508Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:10.371993Z&quot;}" data-execution_count="70">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb118"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb118-1"><a href="#cb118-1" aria-hidden="true" tabindex="-1"></a>cb <span class="op">=</span> CBOW(V, d)</span>
@@ -2049,7 +2063,7 @@ h equals the mean of the four rows: True</code></pre>
 </div>
 </div>
 <p>According to the authors of word2vec, CBOW trains faster, while skip-gram is better for infrequent words [6]. We compare the numbers of training examples of the two models, which set the cost of a pass, and test the second statement with a plural test at the end of this section. Before training we print two CBOW examples with the same five decoys as before, the blank of our sentence and a blank in a sentence of the kind found in physics abstracts, <em>photons are the elementary ___ excitations of the electromagnetic field</em>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:26.811167Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:26.810867Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:26.820137Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:26.819388Z&quot;}" data-execution_count="71">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:10.374933Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:10.374704Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:10.384057Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:10.383612Z&quot;}" data-execution_count="71">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb120"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb120-1"><a href="#cb120-1" aria-hidden="true" tabindex="-1"></a>real <span class="op">=</span> encode(<span class="st">"photons are the elementary quantum excitations of the electromagnetic field"</span>.split())</span>
@@ -2068,7 +2082,7 @@ input ['the', 'elementary', 'excitations', 'of'], h = (+0.000, +0.002, +0.001, -
 </div>
 </div>
 <p>The training function of skip-gram works unchanged, with the context arrays as input and the centre words as labels. Positions without any neighbour (single-word sentences after subsampling) are left out.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:26.822574Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:26.822264Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:41.006253Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:41.005492Z&quot;}" data-execution_count="72">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:10.388855Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:10.388537Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:17.014713Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:17.014225Z&quot;}" data-execution_count="72">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb122"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb122-1"><a href="#cb122-1" aria-hidden="true" tabindex="-1"></a>ok <span class="op">=</span> (ctx <span class="op">&gt;</span> <span class="dv">0</span>).<span class="bu">any</span>(<span class="dv">1</span>)                                                  <span class="co"># positions with at least one neighbour</span></span>
@@ -2083,7 +2097,7 @@ loss from 4.16 to 2.30</code></pre>
 </div>
 </div>
 <p>After training we show the two examples again and the nearest neighbours in the CBOW table.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:41.009454Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:41.008905Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:41.073183Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:41.072507Z&quot;}" data-execution_count="73">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:17.016416Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:17.016187Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:17.047192Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:17.045233Z&quot;}" data-execution_count="73">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb124"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb124-1"><a href="#cb124-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"after training"</span>)</span>
@@ -2111,7 +2125,7 @@ nearest neighbours, CBOW
 </div>
 </div>
 <p>The figure shows the loss of both models during the single pass, smoothed with a running mean over 50 batches (<code>np.convolve</code>), against the fraction of the training examples seen. The dotted line is the loss of the untrained models, <span class="math inline">\(6\ln2\)</span>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:41.080828Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:41.080459Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:41.396566Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:41.395923Z&quot;}" data-execution_count="74">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:17.050760Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:17.050437Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:17.314252Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:17.313790Z&quot;}" data-execution_count="74">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb126"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb126-1"><a href="#cb126-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">5.5</span>, <span class="fl">4.4</span>))</span>
@@ -2127,7 +2141,7 @@ nearest neighbours, CBOW
 </div>
 </div>
 <p>The losses of the two models measure different tasks and cannot rank the vectors. A test of the vectors themselves counts, for the words of three frequency ranges, how often the plural of a word (<em>cells</em> for <em>cell</em>) is among its ten nearest neighbours. Only words longer than three letters whose form with an added <em>s</em> is also in the vocabulary are tested.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:41.398684Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:41.398267Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:41.401713Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:41.401276Z&quot;}" data-execution_count="75">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:17.315896Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:17.315695Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:17.318525Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:17.318066Z&quot;}" data-execution_count="75">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb127"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb127-1"><a href="#cb127-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plural_test(model, lo, hi):</span>
@@ -2137,7 +2151,7 @@ nearest neighbours, CBOW
 </details>
 </div>
 <p>We apply the test to skip-gram and CBOW in three ranges of frequency rank, the most frequent thousand words, the next two thousand and the rarest three thousand, and record the fractions over the whole vocabulary.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:41.403511Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:41.403166Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:34:57.528262Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:34:57.526640Z&quot;}" data-execution_count="76">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:17.320054Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:17.319916Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:22.053149Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:22.051531Z&quot;}" data-execution_count="76">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb128"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb128-1"><a href="#cb128-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"plural among the ten nearest neighbours            skip-gram   CBOW"</span>)</span>
@@ -2165,7 +2179,7 @@ nearest neighbours, CBOW
 <h2 class="anchored" data-anchor-id="word-order-and-masked-word-prediction">8. Word order and masked-word prediction</h2>
 <p>CBOW fills in a blank from an average, and BERT [4] fills in blanks too, with a deep transformer that reads the whole sentence in order and gives every word a new vector in every sentence. Between the two lies a small network of the kind of Ref. [3], which keeps the order of the neighbours. We train two models on the same task, to predict a hidden word from its <span class="math inline">\(2m=4\)</span> neighbours, and compare them by how often the true word is their first guess on test abstracts.</p>
 <p>The text is not subsampled here, since the task is to fill in blanks of real sentences. Every position whose word is in the vocabulary is an example. We take the first one million positions of the training sentences and all positions of the 2,000 test abstracts.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:34:57.532852Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:34:57.532500Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:35:03.294210Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:35:03.288427Z&quot;}" data-execution_count="77">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:22.057669Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:22.056703Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:23.723307Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:23.722928Z&quot;}" data-execution_count="77">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb133"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb133-1"><a href="#cb133-1" aria-hidden="true" tabindex="-1"></a>tc, tx <span class="op">=</span> windows(ids)<span class="op">;</span> sel <span class="op">=</span> tc <span class="op">&gt;</span> <span class="dv">1</span>                                   <span class="co"># the hidden word must be in the vocabulary</span></span>
@@ -2180,7 +2194,7 @@ nearest neighbours, CBOW
 </div>
 <p>Both models use the full softmax (3) and the cross-entropy loss (4), which is affordable for 6,000 words. The bag of neighbours is CBOW with a softmax. It averages the four neighbour vectors to <span class="math inline">\(\mathbf h\)</span> as in equation (12) and applies one linear layer, <code>nn.Linear(d, V)</code>, which computes <span class="math inline">\(V\)</span> scores <span class="math inline">\(\mathbf s=W\mathbf h+\mathbf b\)</span> with a weight matrix <span class="math inline">\(W\)</span> of shape <span class="math inline">\(V\times d\)</span> and a bias vector <span class="math inline">\(\mathbf b\)</span>. The ordered model places the four neighbour vectors side by side in their positions with <code>flatten(1)</code>, which turns an array of shape <span class="math inline">\((B,4,d)\)</span> into <span class="math inline">\((B,4d)\)</span>. A vector at the first position is then multiplied by other weights than the same vector at the third. A hidden layer <code>nn.Linear(4d, 256)</code> with the nonlinearity ReLU, <span class="math inline">\(\max(0,z)\)</span>, and a linear layer <code>nn.Linear(256, V)</code> give the <span class="math inline">\(V\)</span> scores.</p>
 <p>The class <code>Bag</code> holds the table and the linear layer. Its mask is 1 for a real neighbour and 0 for padding, so that the average runs over the existing neighbours only, as in CBOW.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:35:03.324690Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:35:03.320885Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:35:03.393040Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:35:03.382319Z&quot;}" data-execution_count="78">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:23.724920Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:23.724722Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:23.727882Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:23.727617Z&quot;}" data-execution_count="78">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb135"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb135-1"><a href="#cb135-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Bag(nn.Module):</span>
@@ -2192,7 +2206,7 @@ nearest neighbours, CBOW
 </details>
 </div>
 <p>The class <code>Ordered</code> places the four neighbour vectors side by side, a vector of <span class="math inline">\(4d\)</span> numbers, and passes it through the hidden layer of 256 units with ReLU and the output layer of <span class="math inline">\(V\)</span> scores.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:35:03.435693Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:35:03.430164Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:35:03.508271Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:35:03.497641Z&quot;}" data-execution_count="79">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:23.729324Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:23.729069Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:23.754511Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:23.753611Z&quot;}" data-execution_count="79">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb136"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb136-1"><a href="#cb136-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Ordered(nn.Module):</span>
@@ -2203,7 +2217,7 @@ nearest neighbours, CBOW
 </details>
 </div>
 <p>The dictionary <code>masked</code> holds one model of each class with fresh random weights. The blank of our sentence, a batch of one row of four IDs, shows the shapes along the ordered model and the number of trainable numbers of both.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:35:03.548277Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:35:03.537566Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:35:03.843206Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:35:03.840163Z&quot;}" data-execution_count="80">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:23.757875Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:23.757577Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:23.791248Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:23.790840Z&quot;}" data-execution_count="80">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb137"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb137-1"><a href="#cb137-1" aria-hidden="true" tabindex="-1"></a>masked <span class="op">=</span> {<span class="st">"bag of neighbours"</span>: Bag(V, d), <span class="st">"ordered neighbours"</span>: Ordered(V, d)}</span>
@@ -2220,7 +2234,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 </div>
 </div>
 <p>The function <code>train_ce</code> makes one pass over the one million positions with Adam, <code>lr</code><span class="math inline">\(=0.002\)</span> and batches of 1,024, minimising <code>F.cross_entropy</code> of the scores and the hidden words. On the test positions we take the five highest scores with <code>topk(5)</code> and count how often the hidden word is the first of them and how often it is among the five. The tables, the linear layers and their biases are all trained.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:35:03.853062Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:35:03.851395Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:35:03.867545Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:35:03.865223Z&quot;}" data-execution_count="81">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:23.792622Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:23.792507Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:20:23.795164Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:20:23.794862Z&quot;}" data-execution_count="81">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb139"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb139-1"><a href="#cb139-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> train_ce(model, X, Y, B<span class="op">=</span><span class="dv">1024</span>, lr<span class="op">=</span><span class="fl">0.002</span>):</span>
@@ -2232,7 +2246,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 </details>
 </div>
 <p>Each model is trained once with <code>train_ce</code> and then scored on all test positions. The dictionary <code>acc</code> holds, for each model, the fraction of positions where the hidden word is the first guess and the fraction where it is among the first five, and the last line gives the fraction reached by always guessing <em>the</em>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:35:03.875768Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:35:03.873899Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:37:48.027575Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:37:48.026970Z&quot;}" data-execution_count="82">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:20:23.796255Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:20:23.796127Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:21:55.475010Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:21:55.474560Z&quot;}" data-execution_count="82">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb140"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb140-1"><a href="#cb140-1" aria-hidden="true" tabindex="-1"></a>acc <span class="op">=</span> {}</span>
@@ -2253,7 +2267,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 </div>
 </div>
 <p>The three best guesses of both models for our two blanks and for six blanks drawn at random from the test abstracts, with hidden words outside the 100 most frequent, show what kind of word each model proposes. The function <code>guesses</code> returns the three words with the highest scores of each model for one row of neighbours, and <code>show_blank</code> prints the blank between its neighbours, the hidden word and the guesses.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:37:48.029457Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:37:48.029191Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:37:48.033885Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:37:48.033344Z&quot;}" data-execution_count="83">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:21:55.476746Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:21:55.476552Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:21:55.480136Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:21:55.479837Z&quot;}" data-execution_count="83">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb143"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb143-1"><a href="#cb143-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> guesses(context):</span>
@@ -2266,7 +2280,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 </details>
 </div>
 <p>We first print the guesses for the two blanks of Part 7, <em>emitted</em> in the photon sentence and <em>quantum</em> in the sentence on photons as excitations of the field.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:37:48.035801Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:37:48.035556Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:37:48.060488Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:37:48.059809Z&quot;}" data-execution_count="84">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:21:55.482430Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:21:55.482267Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:21:55.509768Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:21:55.509386Z&quot;}" data-execution_count="84">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb144"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb144-1"><a href="#cb144-1" aria-hidden="true" tabindex="-1"></a>show_blank(ex_ctx[e_pos], <span class="st">"emitted"</span>)<span class="op">;</span> show_blank(r_ctx[r_pos], <span class="st">"quantum"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -2283,7 +2297,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 </div>
 </div>
 <p>The six random blanks are drawn with a generator of their own seed, <code>np.random.default_rng(3)</code>, among the test positions whose hidden word has an ID of at least 100.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:37:48.062422Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:37:48.062235Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:37:48.088516Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:37:48.087949Z&quot;}" data-execution_count="85">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:21:55.511320Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:21:55.511100Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:21:55.537800Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:21:55.537267Z&quot;}" data-execution_count="85">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb146"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb146-1"><a href="#cb146-1" aria-hidden="true" tabindex="-1"></a>r <span class="op">=</span> np.random.default_rng(<span class="dv">3</span>)</span>
@@ -2318,7 +2332,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 </div>
 </div>
 <p>The bar chart compares the two models, with the fraction of test positions whose hidden word is the first guess and the fraction where it is among the first five.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:37:48.090199Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:37:48.090021Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:37:48.247543Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:37:48.246991Z&quot;}" data-execution_count="86">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:21:55.539624Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:21:55.539416Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:21:55.707703Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:21:55.707215Z&quot;}" data-execution_count="86">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb148"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb148-1"><a href="#cb148-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">5</span>, <span class="fl">4.2</span>))</span>
@@ -2342,7 +2356,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 <h2 class="anchored" data-anchor-id="word2vec-in-gensim">9. Word2vec in gensim</h2>
 <p>The gensim library [9] implements both versions of word2vec in compiled code. The class <code>gensim.models.Word2Vec(sentences, ...)</code> takes a list of sentences, each a list of words, builds the vocabulary and trains in the same call. Its main parameters are <code>sg</code> (1 for skip-gram, 0 for CBOW), <code>vector_size</code> (the length <span class="math inline">\(d\)</span>), <code>window</code> (the number <span class="math inline">\(m\)</span> of neighbours on each side), <code>negative</code> (the number <span class="math inline">\(k\)</span> of decoys), <code>sample</code> (the threshold <span class="math inline">\(t\)</span> of subsampling), <code>min_count</code> (the smallest count of a word that receives a vector) and <code>epochs</code> (the number of passes). The trained vectors are in the attribute <code>wv</code>, where <code>wv["photon"]</code> is the row of a word and <code>wv.most_similar(word, topn)</code> returns its nearest neighbours by cosine similarity. Gensim draws the initial vector of a word from a seed computed by the hash function <code>hashfxn</code>. We pass a hash that does not change between Python sessions, together with <code>seed=0</code> and <code>workers=1</code>, so that the run is reproducible.</p>
 <p>We first train skip-gram on five short sentences, with vectors of ten numbers and a hundred passes. Subsampling is switched off with <code>sample=0</code>, since in such a small text every word would count as frequent.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:37:48.249886Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:37:48.249485Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:37:48.253428Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:37:48.253010Z&quot;}" data-execution_count="87">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:21:55.709454Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:21:55.709221Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:21:55.712830Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:21:55.712445Z&quot;}" data-execution_count="87">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb149"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb149-1"><a href="#cb149-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> gensim.models <span class="im">import</span> Word2Vec</span>
@@ -2357,7 +2371,7 @@ ordered neighbours   scores of shape (1, 6000), 2244656 trainable numbers</code>
 </div>
 </div>
 <p>The call to <code>Word2Vec</code> builds the vocabulary of the five sentences and trains the vectors in one go. The model <code>g_toy</code> stores the vocabulary in <code>g_toy.wv.index_to_key</code> and the vectors in <code>g_toy.wv</code>, and its nearest neighbours of <em>photon</em> and <em>patient</em> show what a hundred passes over five sentences can learn.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:37:48.255510Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:37:48.255125Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:37:48.329166Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:37:48.328706Z&quot;}" data-execution_count="88">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:21:55.714497Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:21:55.714046Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:21:55.782636Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:21:55.782239Z&quot;}" data-execution_count="88">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb151"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb151-1"><a href="#cb151-1" aria-hidden="true" tabindex="-1"></a>g_toy <span class="op">=</span> Word2Vec(toy, vector_size<span class="op">=</span><span class="dv">10</span>, window<span class="op">=</span><span class="dv">2</span>, min_count<span class="op">=</span><span class="dv">1</span>, sg<span class="op">=</span><span class="dv">1</span>, negative<span class="op">=</span><span class="dv">5</span>, sample<span class="op">=</span><span class="dv">0</span>, epochs<span class="op">=</span><span class="dv">100</span>,</span>
@@ -2376,7 +2390,7 @@ nearest to 'patient': [('photon', 1.0), ('electron', 0.98), ('atom', 0.86)]</cod
 </div>
 <p>Gensim lists the fifteen words of the toy text by frequency, with <em>the</em> first, and gives each a vector of ten numbers. The nearest word to <em>photon</em> is <em>patient</em>, with a cosine similarity that rounds to 1.00, followed by <em>electron</em> and <em>atom</em>, and the nearest word to <em>patient</em> is <em>photon</em>. All five sentences have the same frame, *the ___ was ___ by the ___<em>, and word2vec sees only the neighbours within the window of two words. </em>Photon* and <em>patient</em> both occur twice in the first slot, so that four of the six (centre, neighbour) pairs of each word, two with <em>the</em> and two with <em>was</em>, are the same, and only the verb after <em>was</em> differs. The words that carry the subject most clearly, <em>laser</em>, <em>atom</em>, <em>doctor</em> and <em>nurse</em>, are five positions away from <em>photon</em> and <em>patient</em>, outside the window, and the shared pairs dominate the vectors of the two words. On the abstracts, where words of one subject occur close to each other in thousands of sentences, the same method separates the fields.</p>
 <p>On the abstracts we train both versions on the same sentences as our PyTorch models, with the same window, vector length, number of decoys and subsampling, on one processor thread. Gensim uses plain stochastic gradient descent with a step that decreases during training, which needs several passes, so we run five. The module <code>gensim.downloader</code>, not needed here, downloads published vectors such as the GloVe vectors of notebook 02 with <code>gensim.downloader.load(name)</code>.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:37:48.331160Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:37:48.330674Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:38:53.632827Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:38:53.630389Z&quot;}" data-execution_count="89">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:21:55.784420Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:21:55.784246Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:22:58.943888Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:22:58.942544Z&quot;}" data-execution_count="89">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb153"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb153-1"><a href="#cb153-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> sg_flag, name <span class="kw">in</span> [(<span class="dv">1</span>, <span class="st">"skip-gram"</span>), (<span class="dv">0</span>, <span class="st">"CBOW"</span>)]:</span>
@@ -2425,7 +2439,7 @@ J=\sum_{i,j:\,X_{ij}&gt;0} f(X_{ij})\,\big(\mathbf w_i\cdot\tilde{\mathbf w}_j+b
 f(x)=\min\big(1,(x/x_{\max})^{3/4}\big),\qquad x_{\max}=100,
 \tag{14}
 \]</span> as in Ref. [5]. We first count the pairs of our example sentence, within two words of each other, in both orders.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:38:53.636542Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:38:53.636288Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:38:53.656721Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:38:53.653381Z&quot;}" data-execution_count="90">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:22:58.946529Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:22:58.945938Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:22:58.959455Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:22:58.959128Z&quot;}" data-execution_count="90">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb159"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb159-1"><a href="#cb159-1" aria-hidden="true" tabindex="-1"></a>sent <span class="op">=</span> example                                                     <span class="co"># the photon was emitted by the laser</span></span>
@@ -2447,7 +2461,7 @@ laser    1.0     0.0  0.0      0.0  0.5    0.0</code></pre>
 </div>
 </div>
 <p>The table is symmetric. Neighbours at distance 1, such as <em>the photon</em> and <em>by the</em>, add 1, pairs at distance 2, such as <em>the</em> and <em>was</em>, add 1/2, and words three or more positions apart, such as <em>photon</em> and <em>by</em>, are not counted with this window. The diagonal entry of <em>the</em> is zero, since its two occurrences are five words apart. The weight (14) on a few counts shows how GloVe treats rare and frequent pairs.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:38:53.660467Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:38:53.660225Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:38:53.668818Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:38:53.666374Z&quot;}" data-execution_count="91">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:22:58.961353Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:22:58.961174Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:22:58.978761Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:22:58.978356Z&quot;}" data-execution_count="91">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb161"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb161-1"><a href="#cb161-1" aria-hidden="true" tabindex="-1"></a>f_glove <span class="op">=</span> <span class="kw">lambda</span> x: np.minimum(<span class="dv">1</span>, (x <span class="op">/</span> <span class="dv">100</span>) <span class="op">**</span> <span class="fl">0.75</span>)               <span class="co"># equation (14), x_max = 100</span></span>
@@ -2464,7 +2478,7 @@ count 1000.0   ln X =  6.91   weight f = 1.000</code></pre>
 </div>
 </div>
 <p>The weight lowers the influence of the many rare pairs, whose counts are noisy, and caps the weight of the most frequent pairs, such as (<em>of</em>, <em>the</em>), at 1. For the corpus we count, with a window of ten words, the pairs of the 2,000 most frequent words (IDs 2 to 2001). All training sentences are joined into one stream of IDs, <code>stream</code>, with the number of the sentence of every word in <code>sid</code>. For every distance <span class="math inline">\(\delta=1,\dots,10\)</span> the pairs (word, word <span class="math inline">\(\delta\)</span> positions later) that lie in the same sentence are added to a flat array of length <span class="math inline">\(2{,}002^2\)</span> with <code>np.bincount</code>, weighted by <span class="math inline">\(1/\delta\)</span>. Adding the transpose counts both orders.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:38:53.673391Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:38:53.673168Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:38:53.795952Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:38:53.795247Z&quot;}" data-execution_count="92">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:22:58.983027Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:22:58.982831Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:22:59.085324Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:22:59.084536Z&quot;}" data-execution_count="92">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb163"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb163-1"><a href="#cb163-1" aria-hidden="true" tabindex="-1"></a>Vg, win, dg <span class="op">=</span> <span class="dv">2002</span>, <span class="dv">10</span>, <span class="dv">50</span>                                           <span class="co"># IDs 2..2001: the 2,000 most frequent words</span></span>
@@ -2476,7 +2490,7 @@ count 1000.0   ln X =  6.91   weight f = 1.000</code></pre>
 </div>
 </div>
 <p>The loop over the distances fills the flat array <code>X</code>, which is then reshaped to the matrix <span class="math inline">\(X\)</span> of <span class="math inline">\(2{,}002\times2{,}002\)</span> counts and symmetrised. The arrays <code>i</code>, <code>j</code> and <code>x</code> hold the positions and values of its nonzero entries, the only terms of the sum (13).</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:38:53.798365Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:38:53.798070Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:38:54.728665Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:38:54.727900Z&quot;}" data-execution_count="93">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:22:59.087296Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:22:59.087122Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:22:59.994144Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:22:59.993490Z&quot;}" data-execution_count="93">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb165"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb165-1"><a href="#cb165-1" aria-hidden="true" tabindex="-1"></a>X <span class="op">=</span> np.zeros(Vg <span class="op">*</span> Vg)</span>
@@ -2489,7 +2503,7 @@ count 1000.0   ln X =  6.91   weight f = 1.000</code></pre>
 </details>
 </div>
 <p>Three entries of the matrix show what it counts, two pairs of words that often appear together and one pair from different fields.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:38:54.731195Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:38:54.730855Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:38:54.734901Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:38:54.734477Z&quot;}" data-execution_count="94">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:22:59.996258Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:22:59.996026Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:22:59.999938Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:22:59.999387Z&quot;}" data-execution_count="94">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb166"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb166-1"><a href="#cb166-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"X of shape </span><span class="sc">{</span>X<span class="sc">.</span>shape<span class="sc">}</span><span class="ss">; </span><span class="sc">{</span><span class="bu">len</span>(x)<span class="sc">}</span><span class="ss"> nonzero counts out of </span><span class="sc">{</span>(Vg <span class="op">-</span> <span class="dv">2</span>) <span class="op">**</span> <span class="dv">2</span><span class="sc">}</span><span class="ss">"</span>)</span>
@@ -2504,7 +2518,7 @@ count 1000.0   ln X =  6.91   weight f = 1.000</code></pre>
 </div>
 </div>
 <p>The parameters are two tables <span class="math inline">\(W\)</span> and <span class="math inline">\(\tilde W\)</span> of shape <span class="math inline">\(2{,}002\times50\)</span>, which are plain tensors with <code>requires_grad_()</code> here since we index them directly, and two bias vectors. Ref. [5] fits with AdaGrad [8], an optimiser that divides the step of every parameter by the root of the sum of its past squared gradients. The rows of rare words, which receive few gradients, therefore keep larger steps. PyTorch provides it as <code>torch.optim.Adagrad(parameters, lr)</code>, and we use the learning rate 0.05. The arrays <code>logx</code> and <code>fx</code> hold <span class="math inline">\(\ln X_{ij}\)</span> and <span class="math inline">\(f(X_{ij})\)</span> of the nonzero entries.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:38:54.736882Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:38:54.736634Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:38:54.790451Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:38:54.789926Z&quot;}" data-execution_count="95">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:23:00.001698Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:23:00.001494Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:23:00.048532Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:23:00.048091Z&quot;}" data-execution_count="95">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb168"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb168-1"><a href="#cb168-1" aria-hidden="true" tabindex="-1"></a>i, j <span class="op">=</span> torch.tensor(i), torch.tensor(j)</span>
@@ -2520,7 +2534,7 @@ count 1000.0   ln X =  6.91   weight f = 1.000</code></pre>
 </div>
 </div>
 <p>Training makes twenty passes over the nonzero entries in random order, in batches of 65,536 entries. Each batch evaluates the sum (13) over its entries, and AdaGrad updates the rows and biases of the words that occur in it.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:38:54.792804Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:38:54.792247Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:39:17.979507Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:39:17.978312Z&quot;}" data-execution_count="96">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:23:00.050292Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:23:00.050086Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:23:17.924772Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:23:17.924175Z&quot;}" data-execution_count="96">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb170"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb170-1"><a href="#cb170-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> epoch <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">21</span>):                                           <span class="co"># stochastic passes over the nonzero counts</span></span>
@@ -2548,7 +2562,7 @@ count 1000.0   ln X =  6.91   weight f = 1.000</code></pre>
 </div>
 </div>
 <p>As in Ref. [5], the word vector kept for word <span class="math inline">\(i\)</span> is <span class="math inline">\(\mathbf w_i+\tilde{\mathbf w}_i\)</span>, normalised to unit length before the nearest neighbours are computed.</p>
-<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-11-30T16:39:17.983301Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-11-30T16:39:17.982923Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-11-30T16:39:17.992647Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-11-30T16:39:17.991582Z&quot;}" data-execution_count="97">
+<div class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-01T09:23:17.927134Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T09:23:17.926692Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T09:23:17.931900Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T09:23:17.931423Z&quot;}" data-execution_count="97">
 <details open="">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb176"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb176-1"><a href="#cb176-1" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> (Wg <span class="op">+</span> Wt).detach().numpy()<span class="op">;</span> G <span class="op">/=</span> np.linalg.norm(G, axis<span class="op">=</span><span class="dv">1</span>, keepdims<span class="op">=</span><span class="va">True</span>)</span>
