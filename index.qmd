@@ -48,6 +48,7 @@ The course is for doctoral students of physics, mathematics, chemistry, biology 
 | 11 | [Guest Lecture](lectures/lecture-11.qmd) | |
 | 12 | [Guest Lecture](lectures/lecture-12.qmd) | |
 | 13 | [From Text to Vectors: Counting, Word Vectors and Recurrent Networks](lectures/lecture-13.qmd) | a corpus of 61,000 abstracts, statistics of language, bag of words, TF-IDF, naive Bayes, LSA, tokens and BPE, word2vec in PyTorch and gensim, word vectors, convolution over words |
+| 14 | [Attention and Transformers](lectures/lecture-14.qmd) | word vectors and their limits, recurrent networks and LSTM, attention, queries, keys and values, positions and the causal mask, the transformer block, large language models, tools and agents, model collapse; proteins, Polish poetry, time series |
 
 ## Main reading
 

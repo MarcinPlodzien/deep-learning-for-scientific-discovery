@@ -13,6 +13,10 @@ project:
     - "notebooks/lecture-09/data/*.csv"
     - "assets/data/*.npz"
     - "assets/data/*.csv"
+    - "assets/data/*.json"
+    - "assets/data/*.pt"
+    - "assets/data/*.txt"
+    - "assets/data/*.gz"
 
 execute:
   enabled: false        # notebooks are shown with their stored outputs
@@ -60,6 +64,8 @@ website:
             href: lectures/lecture-12.qmd
           - text: "13 · From Text to Vectors: Counting, Word Vectors and Recurrent Networks"
             href: lectures/lecture-13.qmd
+          - text: "14 · Attention and Transformers"
+            href: lectures/lecture-14.qmd
       - text: "Course flyer"
         href: assets/course-flyer.pdf
       - text: "About"
@@ -177,6 +183,15 @@ website:
           - notebooks/lecture-13/training-word-vectors.ipynb
           - notebooks/lecture-13/preview-words-to-knowledge.ipynb
           - notebooks/lecture-13/convolution-over-words.ipynb
+      - section: "14 · Attention and Transformers"
+        href: lectures/lecture-14.qmd
+        contents:
+          - notebooks/lecture-14/write-a-language-model.ipynb
+          - notebooks/lecture-14/attention-and-training.ipynb
+          - notebooks/lecture-14/protein-language-model.ipynb
+          - notebooks/lecture-14/polish-poetry-embeddings.ipynb
+          - notebooks/lecture-14/time-series-as-tokens.ipynb
+          - notebooks/lecture-14/build-a-transformer-block.ipynb
       - text: "About"
         href: about.qmd
   page-footer:

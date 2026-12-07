@@ -1,0 +1,70 @@
+{
+ "criterion": "Smith-Waterman, BLOSUM62, gap open 11, extension 1 (parasail (2, 6, 1)); identity >= 50% over an alignment covering >= 50% of the shorter sequence; single linkage",
+ "clusters": 443,
+ "UniRef50 clusters": 742,
+ "clusters per class": {
+  "globin": 22,
+  "protein kinase": 112,
+  "GPCR": 95,
+  "ion channel": 102,
+  "histone": 11,
+  "ribosomal": 101
+ },
+ "largest cluster per class": {
+  "globin": 55,
+  "protein kinase": 9,
+  "GPCR": 11,
+  "ion channel": 6,
+  "histone": 52,
+  "ribosomal": 7
+ },
+ "same-class pairs in different UniRef50 clusters": {
+  ">= 50%": 4874,
+  ">= 70%": 2296,
+  ">= 90%": 340
+ },
+ "example pair": {
+  "accessions": [
+   "B3EWC9",
+   "P01926"
+  ],
+  "names": [
+   "Hemoglobin subunit alpha",
+   "Hemoglobin subunit alpha (Alpha-globin) "
+  ],
+  "organisms": [
+   "Otospermophilus beecheyi (California ground squirrel) (Spermophilus beecheyi)",
+   "Chlorocebus aethiops (Green monkey) (Cercopithecus aethiops)"
+  ],
+  "UniRef50": [
+   "UniRef50_P06637",
+   "UniRef50_P69905"
+  ],
+  "cluster50": [
+   1,
+   1
+  ],
+  "global identity": 0.887
+ },
+ "test proteins with a same-class training relative at identity >=": {
+  "random": {
+   "30%": 0.91,
+   "50%": 0.601,
+   "70%": 0.403,
+   "90%": 0.224
+  },
+  "UniRef50": {
+   "30%": 0.896,
+   "50%": 0.54,
+   "70%": 0.332,
+   "90%": 0.127
+  },
+  "cluster50": {
+   "30%": 0.824,
+   "50%": 0.0,
+   "70%": 0.0,
+   "90%": 0.0
+  }
+ },
+ "wall time (s)": 94.8
+}

@@ -1,0 +1,54 @@
+---
+title: "14 · Attention and Transformers"
+code-tools: false
+toc: false
+---
+
+A word vector gives every word one fixed vector, whatever the sentence around it. This lecture follows how a network learns to read context. A recurrent network carries a state from word to word, and an LSTM keeps information over longer distances. Attention lets every token look at all the others and take a weighted average of their vectors, with weights computed from queries and keys. Position vectors and a causal mask turn attention into a transformer, a stack of identical blocks trained to predict the next token.
+
+Large language models are such transformers, trained on most of the public text. They become assistants after further training, call tools such as SymPy and the proof assistant Lean, and run as agents. The lecture closes with their limits: a fluent answer is not always a true one, and models trained on generated text lose the rare parts of the data.
+
+## Slides
+
+[Download the slides (PDF)](../slides/lecture-14.pdf){.btn .btn-outline-primary}
+[Appendix slides (PDF)](../slides/lecture-14-appendix.pdf){.btn .btn-outline-primary}
+
+<iframe src="../slides/lecture-14.pdf" width="100%" height="620" style="border:1px solid #dde6ef; border-radius:6px;"></iframe>
+
+## Notebooks
+
+::: {.nb-item}
+[Write a language model](../notebooks/lecture-14/write-a-language-model.ipynb)
+
+A byte-pair-encoding tokenizer and an LSTM language model trained on scientific abstracts, which generates abstracts, completes phrases and recognises fields, then the same model on protein sequences and a comparison with a small transformer.
+:::
+
+::: {.nb-item}
+[Attention and the training of a language model](../notebooks/lecture-14/attention-and-training.ipynb)
+
+Attention as a weighted average with Boltzmann weights, queries, keys and values, the causal mask, and a small transformer of the GPT type trained character by character on *Pan Tadeusz*.
+:::
+
+::: {.nb-item}
+[A protein language model](../notebooks/lecture-14/protein-language-model.ipynb)
+
+Amino acids as tokens, the protein language model ESM-2 and its training by filling blanks, the sickle-cell substitution in haemoglobin, and embeddings of whole proteins compared with hand-made features for six protein families.
+:::
+
+::: {.nb-item}
+[Embeddings of Polish poetry](../notebooks/lecture-14/polish-poetry-embeddings.ipynb)
+
+A pretrained encoder of the BERT family used to map Polish poems to vectors, classifiers that recognise the poet, and a comparison with surface and classical text features.
+:::
+
+::: {.nb-item}
+[Time series as tokens](../notebooks/lecture-14/time-series-as-tokens.ipynb)
+
+Measurements cut into bins and read as tokens by a language model, zero-shot forecasts of measured records, and a comparison with standard forecasts and fitted networks.
+:::
+
+::: {.nb-item}
+[Building a transformer block](../notebooks/lecture-14/build-a-transformer-block.ipynb)
+
+Token vectors, weighted averages, position vectors, the causal mask, several heads, residual connections and layer normalisation, put together into a small transformer trained on Darwin's *On the Origin of Species*.
+:::
