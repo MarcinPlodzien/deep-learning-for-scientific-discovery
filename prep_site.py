@@ -120,7 +120,7 @@ NOTEBOOKS = [
     (14, "notebook_L14-06-build_a_transformer_block.ipynb", "build-a-transformer-block", "Building a transformer block"),
 ]
 
-# Lecture notes are published only for chapters that Marcin has approved (L7 2026-10-29; L5, L6, L9, L10 2026-11-09; L13 2026-12-01).
+# Lecture notes are published only for chapters that Marcin has approved (L7 2026-10-29; L5, L6, L9, L10 2026-11-09; L13 2026-12-01; L14 2026-12-08).
 # files published next to the notebooks: (lecture, source relative to the lecture folder, web path)
 EXTRA_FILES = [
     (3, "Notebooks/results/model_E.pt", "weights/lecture-03/model_E.pt"),
@@ -132,6 +132,7 @@ EXTRA_FILES = [
     (10, "lecture_notes/lecture_10_notes.pdf", "notes/lecture-10.pdf"),
     (13, "lecture_notes/lecture_13_notes.pdf", "notes/lecture-13.pdf"),
     (14, "DLSD_Lecture_14_appendix.pdf", "slides/lecture-14-appendix.pdf"),
+    (14, "lecture_notes/lecture_14_notes.pdf", "notes/lecture-14.pdf"),
     (9, "Notebooks/lecture09_data.py", "notebooks/lecture-09/lecture09_data.py"),
     (9, "Notebooks/data/galaxy10_measurements.csv", "notebooks/lecture-09/data/galaxy10_measurements.csv"),
 ]

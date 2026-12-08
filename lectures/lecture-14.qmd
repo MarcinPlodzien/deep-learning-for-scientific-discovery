@@ -12,6 +12,7 @@ Large language models are such transformers, trained on most of the public text.
 
 [Download the slides (PDF)](../slides/lecture-14.pdf){.btn .btn-outline-primary}
 [Appendix slides (PDF)](../slides/lecture-14-appendix.pdf){.btn .btn-outline-primary}
+[Lecture notes (PDF)](../notes/lecture-14.pdf){.btn .btn-outline-primary}
 
 <iframe src="../slides/lecture-14.pdf" width="100%" height="620" style="border:1px solid #dde6ef; border-radius:6px;"></iframe>
 
