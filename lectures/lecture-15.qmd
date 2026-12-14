@@ -1,0 +1,49 @@
+---
+title: "15 · Energy Landscapes, Associative Memory and JEPA"
+code-tools: false
+toc: false
+---
+
+One of the oldest ideas of neural computing describes a network by an energy over its states, so that a stored memory is a valley and recall is a walk downhill. The lecture starts from Ising spins and the Hopfield network, shows how an image becomes a vector of spins and how the Hebbian rule turns stored images into couplings, and restores damaged faces and digits. Modern Hopfield networks store many more patterns, and their update is the attention of a transformer.
+
+Temperature turns the energy into a probability, sampled one spin at a time by Gibbs sampling. A Boltzmann machine learns this probability from data, and hidden units summed out of the energy create interactions of every order, which makes the restricted Boltzmann machine a universal approximator of probability distributions. The second half measures the energy between two variables: a joint-embedding predictive architecture (JEPA) predicts the representation of a hidden part of the data, avoids collapse with VICReg, becomes a world model that plans the swing of a pendulum, and finds the slow reaction coordinate of a molecule in a double well.
+
+## Slides
+
+[Download the slides (PDF)](../slides/lecture-15.pdf){.btn .btn-outline-primary}
+[Appendix slides (PDF)](../slides/lecture-15-appendix.pdf){.btn .btn-outline-primary}
+[Lecture notes (PDF)](../notes/lecture-15.pdf){.btn .btn-outline-primary}
+
+<iframe src="../slides/lecture-15.pdf" width="100%" height="620" style="border:1px solid #dde6ef; border-radius:6px;"></iframe>
+
+## Notebooks
+
+::: {.nb-item}
+[Associative memory in an energy landscape](../notebooks/lecture-15/associative-memory.ipynb)
+
+Spins, couplings and the Ising energy, handwritten digits as spin configurations, the Hopfield network with the Hebbian rule restoring damaged digits, its capacity for random patterns, and modern Hopfield networks that store many more patterns.
+:::
+
+::: {.nb-item}
+[Learning an energy from data](../notebooks/lecture-15/learning-an-energy.ipynb)
+
+Maximum likelihood and its two phases on nine-pixel pictures, a pairwise spin model that cannot learn data tied together in triples, the restricted Boltzmann machine whose hidden units can, contrastive divergence on handwritten digits and Ising configurations, and a neural energy in the plane sampled by Langevin dynamics.
+:::
+
+::: {.nb-item}
+[Energy in representation space](../notebooks/lecture-15/energy-in-representation-space.ipynb)
+
+The energy of two variables, the collapse of a joint embedding and its cures, and a small joint-embedding predictive architecture trained on Ising configurations, with linear probes of the magnetisation and the energy, label efficiency and the principal directions of the embedding.
+:::
+
+::: {.nb-item}
+[A world model in representation space](../notebooks/lecture-15/world-model.ipynb)
+
+Images of a driven pendulum, an encoder and an action-conditioned predictor trained in representation space, probes of the angle and the velocity, imagined trajectories, and planning a swing by minimising a cost.
+:::
+
+::: {.nb-item}
+[Slow variables of a molecule in a double well](../notebooks/lecture-15/slow-variables-double-well.ipynb)
+
+A particle in a double well as a molecule with two shapes, its thermal motion, Boltzmann distribution and hopping rate, and a predictive embedding whose long prediction lag finds the reaction coordinate and the free energy along it.
+:::
