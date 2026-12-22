@@ -35,17 +35,17 @@ Read the description first. It explains the goal, the data, what we expect and t
 6. One final test with accuracy, its standard error, the recall of every class and two confusion matrices in percent.
 7. Your own small experiment, described in Task 6.
 8. A discussion with one mistake explained, one limitation and one idea for a further test.
-9. A short report in the LaTeX template.
+9. A short report of three to five pages.
 
 A high score of the network is not required. An unexpected result that is well explained is as good as an expected one.
 
 ## The report
 
-The report has three to five pages and the form of a short scientific article. Every number and figure in it comes from your notebook. A figure shows both architectures, and equations state the loss function and the algorithm that minimises it. The template lists the required content of each section.
+The report has three to five pages and the form of a short scientific article. Every number and figure in it comes from your notebook. A figure shows both architectures, and equations state the loss function and the algorithm that minimises it. The template and the example show a **suggested format**. You may adapt the sections to your project.
 
 [LaTeX template (ZIP)](report_template.zip){.btn .btn-primary} [Preview (PDF)](report_template.pdf){.btn .btn-outline-primary} [Student guide (PDF)](student_guide.pdf){.btn .btn-outline-primary}
 
-The [example report](P04_example_report.pdf) shows a finished one. The lists in italics state the required content of each section. Your own report does not contain them. The ZIP file can be opened directly in Overleaf with *New project*, *Upload project*.
+The [example report](P04_example_report.pdf) shows a finished one. The lists in italics state the recommended content of each section. Your own report does not contain them. The ZIP file can be opened directly in Overleaf with *New project*, *Upload project*.
 
 ## Upload and file names
 
