@@ -106,7 +106,11 @@ A high score of the network is not required. An unexpected result that is well e
 
 ## The report
 
-The report has three to five pages and the form of a short scientific article. Every number and figure in it comes from your notebook. A figure shows both architectures, and equations state the loss function and the algorithm that minimises it. The template and the example show a **suggested format**. You may adapt the sections to your project.
+The report has three to five pages and the form of a short scientific article. Every number and figure in it comes from your notebook. A figure shows both architectures, and equations state the loss function and the algorithm that minimises it.
+
+::: {{.callout-important}}
+**The format is a suggestion.** The template and the example report show one good way to write the report. You may organise it in your own way, provided that it is clear, complete and well written.
+:::
 
 [LaTeX template (ZIP)](report_template.zip){{.btn .btn-primary}} [Preview (PDF)](report_template.pdf){{.btn .btn-outline-primary}} [Student guide (PDF)](student_guide.pdf){{.btn .btn-outline-primary}}
 
