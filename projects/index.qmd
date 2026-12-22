@@ -45,7 +45,7 @@ The report has three to five pages and the form of a short scientific article. E
 
 [LaTeX template (ZIP)](report_template.zip){.btn .btn-primary} [Preview (PDF)](report_template.pdf){.btn .btn-outline-primary} [Student guide (PDF)](student_guide.pdf){.btn .btn-outline-primary}
 
-The [example report](P04_example_report.pdf) shows a finished one. The ZIP file can be opened directly in Overleaf with *New project*, *Upload project*.
+The [example report](P04_example_report.pdf) shows a finished one. The lists in italics state the required content of each section. Your own report does not contain them. The ZIP file can be opened directly in Overleaf with *New project*, *Upload project*.
 
 ## Upload and file names
 

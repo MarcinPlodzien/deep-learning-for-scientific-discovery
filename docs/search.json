@@ -375,7 +375,7 @@
     "href": "projects/index.html#the-report",
     "title": "Credit projects",
     "section": "The report",
-    "text": "The report\nThe report has three to five pages and the form of a short scientific article. Every number and figure in it comes from your notebook. A figure shows both architectures, and equations state the loss function and the algorithm that minimises it. The template lists the required content of each section.\nLaTeX template (ZIP) Preview (PDF) Student guide (PDF)\nThe example report shows a finished one. The ZIP file can be opened directly in Overleaf with New project, Upload project."
+    "text": "The report\nThe report has three to five pages and the form of a short scientific article. Every number and figure in it comes from your notebook. A figure shows both architectures, and equations state the loss function and the algorithm that minimises it. The template lists the required content of each section.\nLaTeX template (ZIP) Preview (PDF) Student guide (PDF)\nThe example report shows a finished one. The lists in italics state the required content of each section. Your own report does not contain them. The ZIP file can be opened directly in Overleaf with New project, Upload project."
   },
   {
     "objectID": "projects/index.html#upload-and-file-names",
