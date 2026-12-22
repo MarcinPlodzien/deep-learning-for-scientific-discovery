@@ -5,6 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 echo "[1/2] Preparing slides and notebooks..."
 python3 prep_site.py
+python3 prep_projects.py
 echo "[2/2] Rendering site into ./docs ..."
 quarto render
 python3 prep_site.py clean-search

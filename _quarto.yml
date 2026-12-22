@@ -5,9 +5,13 @@ project:
     - "*.qmd"
     - "lectures/*.qmd"
     - "notebooks/**/*.ipynb"
+    - "projects/*.qmd"
+    - "projects/*.ipynb"
   resources:
     - "slides/*.pdf"
     - "notes/*.pdf"
+    - "projects/*.pdf"
+    - "projects/*.zip"
     - "assets/course-flyer.pdf"
     - "notebooks/lecture-09/*.py"
     - "notebooks/lecture-09/data/*.csv"
@@ -68,6 +72,10 @@ website:
             href: lectures/lecture-14.qmd
           - text: "15 · Energy Landscapes, Associative Memory and JEPA"
             href: lectures/lecture-15.qmd
+      - text: "Credit projects"
+        href: projects/index.qmd
+      - text: "Oral exam questions"
+        href: exam-questions.qmd
       - text: "Course flyer"
         href: assets/course-flyer.pdf
       - text: "About"
@@ -202,6 +210,35 @@ website:
           - notebooks/lecture-15/energy-in-representation-space.ipynb
           - notebooks/lecture-15/world-model.ipynb
           - notebooks/lecture-15/slow-variables-double-well.ipynb
+      - section: "Credit projects"
+        href: projects/index.qmd
+        contents:
+          - text: "1 · Exoplanets, description"
+            href: projects/P01_description.ipynb
+          - text: "1 · Exoplanets, starter"
+            href: projects/P01_starter.ipynb
+          - text: "2 · Mars surface, description"
+            href: projects/P02_description.ipynb
+          - text: "2 · Mars surface, starter"
+            href: projects/P02_starter.ipynb
+          - text: "3 · Land from space, description"
+            href: projects/P03_description.ipynb
+          - text: "3 · Land from space, starter"
+            href: projects/P03_starter.ipynb
+          - text: "4 · Particle jets, description"
+            href: projects/P04_description.ipynb
+          - text: "4 · Particle jets, solved example"
+            href: projects/P04_example_solution.ipynb
+          - text: "5 · Cancer tissue, description"
+            href: projects/P05_description.ipynb
+          - text: "5 · Cancer tissue, starter"
+            href: projects/P05_starter.ipynb
+          - text: "6 · Scientific abstracts, description"
+            href: projects/P06_description.ipynb
+          - text: "6 · Scientific abstracts, starter"
+            href: projects/P06_starter.ipynb
+      - text: "Oral exam questions"
+        href: exam-questions.qmd
       - text: "About"
         href: about.qmd
   page-footer:

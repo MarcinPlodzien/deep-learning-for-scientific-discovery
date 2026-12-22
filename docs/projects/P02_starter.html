@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.2.280">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Deep Learning for Scientific Discovery - Landforms on the surface of Mars</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1.6em;
+  vertical-align: middle;
+}
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../projects/P03_description.html" rel="next">
+<link href="../projects/P02_description.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark.min.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+</head>
+
+<body class="nav-sidebar floating nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark ">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Deep Learning for Scientific Discovery</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../index.html" aria-current="page">
+ <span class="menu-text">Start here</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-lectures" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Lectures</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-lectures">    
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-01.html">
+ <span class="dropdown-text">1 · AI, Machine Learning and Scientific Discovery: Paradigms and Applications</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-02.html">
+ <span class="dropdown-text">2 · Supervised Learning: the Recipe of Deep Learning</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-03.html">
+ <span class="dropdown-text">3 · Supervised Learning on Images: Convolutional Neural Networks</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-04.html">
+ <span class="dropdown-text">4 · Supervised Learning on Scientific Images: CNNs, Transfer Learning, Ising Model</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-05.html">
+ <span class="dropdown-text">5 · Unsupervised Learning I: Dimensionality Reduction, Clustering, Autoencoders</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-06.html">
+ <span class="dropdown-text">6 · Unsupervised Learning II: Probability and Variational Autoencoders</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-07.html">
+ <span class="dropdown-text">7 · Time Series: Linear Models, Neural Networks and Neural ODEs</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-08.html">
+ <span class="dropdown-text">8 · Guest Lecture</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-09.html">
+ <span class="dropdown-text">9 · Decision Trees and Random Forests</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-10.html">
+ <span class="dropdown-text">10 · Reinforcement Learning: Values, Bellman Equations and Policy Gradients</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-11.html">
+ <span class="dropdown-text">11 · Guest Lecture</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-12.html">
+ <span class="dropdown-text">12 · Guest Lecture</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-13.html">
+ <span class="dropdown-text">13 · From Text to Vectors: Counting, Word Vectors and Recurrent Networks</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-14.html">
+ <span class="dropdown-text">14 · Attention and Transformers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../lectures/lecture-15.html">
+ <span class="dropdown-text">15 · Energy Landscapes, Associative Memory and JEPA</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../projects/index.html">
+ <span class="menu-text">Credit projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../exam-questions.html">
+ <span class="menu-text">Oral exam questions</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../assets/course-flyer.pdf">
+ <span class="menu-text">Course flyer</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html">
+ <span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery"><i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+ <span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://chaos.if.uj.edu.pl/marcinplodzien/"><i class="bi bi-house" role="img" aria-label="Homepage">
+</i> 
+ <span class="menu-text"></span></a>
+  </li>  
+</ul>
+              <div class="quarto-toggle-container">
+                  <a href="" class="quarto-color-scheme-toggle nav-link" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+              </div>
+              <div id="quarto-search" class="" title="Search"></div>
+          </div> <!-- /navcollapse -->
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+    <div class="container-fluid d-flex justify-content-between">
+      <h1 class="quarto-secondary-nav-title">Landforms on the surface of Mars</h1>
+      <button type="button" class="quarto-btn-toggle btn" aria-label="Show secondary navigation">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../assets/qusml_logo.svg" alt="" class="sidebar-logo py-0 d-lg-inline d-none">
+      </a>
+      </div>
+      <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">Start here</a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-01.html" class="sidebar-item-text sidebar-link">1 · AI, Machine Learning and Scientific Discovery: Paradigms and Applications</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-01/lab-001-python-matplotlib-pandas.html" class="sidebar-item-text sidebar-link">Lab 001: Python, Matplotlib and Pandas</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-01/lab-002-numpy.html" class="sidebar-item-text sidebar-link">Lab 002: NumPy</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-01/lab-003-pytorch.html" class="sidebar-item-text sidebar-link">Lab 003: PyTorch tensors, devices and layers</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-02.html" class="sidebar-item-text sidebar-link">2 · Supervised Learning: the Recipe of Deep Learning</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-02/lab-004-automatic-differentiation.html" class="sidebar-item-text sidebar-link">Lab 004: Automatic differentiation</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-02/lab-005-n-pendulum.html" class="sidebar-item-text sidebar-link">Lab 005: The N-link pendulum with SymPy and automatic differentiation</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-02/universal-approximation-steps.html" class="sidebar-item-text sidebar-link">Universal approximation from step functions</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-02/lab-006-uat-and-minimisers.html" class="sidebar-item-text sidebar-link">Lab 006: Universal approximation and the choice of minimiser</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-02/lab-007-building-and-training.html" class="sidebar-item-text sidebar-link">Lab 007: Building and training neural networks</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-02/lab-008-analysing-networks.html" class="sidebar-item-text sidebar-link">Lab 008: Analysing a neural network</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-02/lab-009-mnist.html" class="sidebar-item-text sidebar-link">Lab 009: MNIST, regression versus cross-entropy</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-03.html" class="sidebar-item-text sidebar-link">3 · Supervised Learning on Images: Convolutional Neural Networks</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-03/lab-013a-cnn-pytorch.html" class="sidebar-item-text sidebar-link">Lab 013a: CNNs on MNIST and CIFAR-10 in PyTorch</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-03/lab-013b-cnn-jax.html" class="sidebar-item-text sidebar-link">Lab 013b: CNNs on MNIST and CIFAR-10 in JAX</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-03/limits-of-deep-networks.html" class="sidebar-item-text sidebar-link">Limits of deep networks</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-03/cam-cifar10.html" class="sidebar-item-text sidebar-link">Class activation maps of a CIFAR-10 CNN</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-04.html" class="sidebar-item-text sidebar-link">4 · Supervised Learning on Scientific Images: CNNs, Transfer Learning, Ising Model</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-04/bloodmnist-cnn-regularisation-cam.html" class="sidebar-item-text sidebar-link">Blood cells: CNNs, regularisation and class activation maps</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-04/convolution-and-ising.html" class="sidebar-item-text sidebar-link">Convolution and the 2D Ising model</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-04/lab-010-ising-monte-carlo.html" class="sidebar-item-text sidebar-link">Lab 010: Monte Carlo samples of the 2D Ising model</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-04/lab-011-cnn-tc.html" class="sidebar-item-text sidebar-link">Lab 011: Tc of the 2D Ising model from the confidence of a CNN</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-04/lab-012-onsager.html" class="sidebar-item-text sidebar-link">Lab 012: Onsager’s exact solution of the 2D Ising model</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-04/lab-014a-transfer-pytorch.html" class="sidebar-item-text sidebar-link">Lab 014a: Transfer learning in PyTorch</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-04/lab-014b-transfer-jax.html" class="sidebar-item-text sidebar-link">Lab 014b: Transfer learning in JAX</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-05.html" class="sidebar-item-text sidebar-link">5 · Unsupervised Learning I: Dimensionality Reduction, Clustering, Autoencoders</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-05/unsupervised-learning.html" class="sidebar-item-text sidebar-link">Unsupervised learning: PCA, t-SNE, clustering, autoencoders and anomalies</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-06.html" class="sidebar-item-text sidebar-link">6 · Unsupervised Learning II: Probability and Variational Autoencoders</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-06/generative-models.html" class="sidebar-item-text sidebar-link">Generative models: probability, autoencoder and VAE</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-06/conditional-generation.html" class="sidebar-item-text sidebar-link">Conditional generation of digits and blood cells</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-06/latent-space.html" class="sidebar-item-text sidebar-link">Latent space of a VAE for a curve and a bar</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-06/beta-vae.html" class="sidebar-item-text sidebar-link">Disentangled latent features with the beta-VAE</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-06/ising-cvae.html" class="sidebar-item-text sidebar-link">Ising configurations from a conditional VAE</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-06/galaxy-beta-vae.html" class="sidebar-item-text sidebar-link">Galaxies with a beta-VAE: latent factors and counterfactuals</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-06/lab-015-trajectories.html" class="sidebar-item-text sidebar-link">Lab 015: Physical parameters from trajectories</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-07.html" class="sidebar-item-text sidebar-link">7 · Time Series: Linear Models, Neural Networks and Neural ODEs</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/signals-and-predictability.html" class="sidebar-item-text sidebar-link">Signals and their predictability</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/linear-models-and-nvar.html" class="sidebar-item-text sidebar-link">Linear models and NVAR</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/mlp-forecaster.html" class="sidebar-item-text sidebar-link">Multilayer perceptron forecaster</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/rnn-forecaster.html" class="sidebar-item-text sidebar-link">Recurrent network forecaster</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/lstm-forecaster.html" class="sidebar-item-text sidebar-link">LSTM forecaster</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/comparison-of-models.html" class="sidebar-item-text sidebar-link">Comparison of forecasting models</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/koopman-operator.html" class="sidebar-item-text sidebar-link">Koopman operator</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/neural-ode.html" class="sidebar-item-text sidebar-link">Neural ordinary differential equations</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/pendulum-unknown-friction.html" class="sidebar-item-text sidebar-link">Pendulum with unknown friction</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/physics-informed-networks.html" class="sidebar-item-text sidebar-link">Physics-informed neural networks</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/central-england-temperature.html" class="sidebar-item-text sidebar-link">Forecasting the weather in central England</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/sunspots.html" class="sidebar-item-text sidebar-link">Forecasting the sunspot number</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/exercise-sp500.html" class="sidebar-item-text sidebar-link">Exercise: forecasting the S&amp;P 500 index</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-07/exercise-enso.html" class="sidebar-item-text sidebar-link">Exercise: forecasting El Niño</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lectures/lecture-08.html" class="sidebar-item-text sidebar-link">8 · Guest Lecture</a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-09.html" class="sidebar-item-text sidebar-link">9 · Decision Trees and Random Forests</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/tree-foundations.html" class="sidebar-item-text sidebar-link">Decision trees with scikit-learn</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/galaxy-classification-tree.html" class="sidebar-item-text sidebar-link">Galaxies: a classification tree</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/galaxy-forests-networks.html" class="sidebar-item-text sidebar-link">Galaxies: random forests and a neural network</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/diabetes-regression-tree.html" class="sidebar-item-text sidebar-link">Regression tree for diabetes progression</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/diabetes-progression-classes.html" class="sidebar-item-text sidebar-link">Classifying progression above a reference score</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/iris-classification-tree.html" class="sidebar-item-text sidebar-link">Impurity measures and a tree for the Iris flowers</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/iris-diabetes-forests.html" class="sidebar-item-text sidebar-link">Random forests for classes and numbers</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/trees-forests-neural-networks.html" class="sidebar-item-text sidebar-link">Trees, forests and small neural networks compared</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/concentration-response-tree.html" class="sidebar-item-text sidebar-link">Predicting a concentration response</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/breast-cancer-tree.html" class="sidebar-item-text sidebar-link">Breast-cancer cell nuclei</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-09/mnist-trees.html" class="sidebar-item-text sidebar-link">Three methods for handwritten digits</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-10.html" class="sidebar-item-text sidebar-link">10 · Reinforcement Learning: Values, Bellman Equations and Policy Gradients</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-10/gridworld-bellman.html" class="sidebar-item-text sidebar-link">Value functions and Bellman equations on a gridworld</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-10/policy-gradient-cartpole.html" class="sidebar-item-text sidebar-link">Policy gradient on the cart-pole</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-10/dqn-lunar-lander.html" class="sidebar-item-text sidebar-link">Deep Q-learning on the Lunar Lander</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lectures/lecture-11.html" class="sidebar-item-text sidebar-link">11 · Guest Lecture</a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lectures/lecture-12.html" class="sidebar-item-text sidebar-link">12 · Guest Lecture</a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-13.html" class="sidebar-item-text sidebar-link">13 · From Text to Vectors: Counting, Word Vectors and Recurrent Networks</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-13/counting-words.html" class="sidebar-item-text sidebar-link">Counting words: statistics of language, bag of words, TF-IDF and LSA</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-13/tokens-and-word-vectors.html" class="sidebar-item-text sidebar-link">Tokens and word vectors</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-13/training-word-vectors.html" class="sidebar-item-text sidebar-link">Training word vectors in PyTorch</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-13/preview-words-to-knowledge.html" class="sidebar-item-text sidebar-link">Preview: from words to knowledge</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-13/convolution-over-words.html" class="sidebar-item-text sidebar-link">Convolution over words</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-14.html" class="sidebar-item-text sidebar-link">14 · Attention and Transformers</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-14/write-a-language-model.html" class="sidebar-item-text sidebar-link">Write a language model</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-14/attention-and-training.html" class="sidebar-item-text sidebar-link">Attention and the training of a language model</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-14/protein-language-model.html" class="sidebar-item-text sidebar-link">A protein language model</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-14/polish-poetry-embeddings.html" class="sidebar-item-text sidebar-link">Embeddings of Polish poetry</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-14/time-series-as-tokens.html" class="sidebar-item-text sidebar-link">Time series as tokens</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-14/build-a-transformer-block.html" class="sidebar-item-text sidebar-link">Building a transformer block</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../lectures/lecture-15.html" class="sidebar-item-text sidebar-link">15 · Energy Landscapes, Associative Memory and JEPA</a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-expanded="false">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-12" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-15/associative-memory.html" class="sidebar-item-text sidebar-link">Associative memory in an energy landscape</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-15/learning-an-energy.html" class="sidebar-item-text sidebar-link">Learning an energy from data</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-15/energy-in-representation-space.html" class="sidebar-item-text sidebar-link">Energy in representation space</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-15/world-model.html" class="sidebar-item-text sidebar-link">A world model in representation space</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/lecture-15/slow-variables-double-well.html" class="sidebar-item-text sidebar-link">Slow variables of a molecule in a double well</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../projects/index.html" class="sidebar-item-text sidebar-link">Credit projects</a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-expanded="true">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-13" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P01_description.html" class="sidebar-item-text sidebar-link">1 · Exoplanets, description</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P01_starter.html" class="sidebar-item-text sidebar-link">1 · Exoplanets, starter</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P02_description.html" class="sidebar-item-text sidebar-link">2 · Mars surface, description</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P02_starter.html" class="sidebar-item-text sidebar-link active">2 · Mars surface, starter</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P03_description.html" class="sidebar-item-text sidebar-link">3 · Land from space, description</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P03_starter.html" class="sidebar-item-text sidebar-link">3 · Land from space, starter</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P04_description.html" class="sidebar-item-text sidebar-link">4 · Particle jets, description</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P04_example_solution.html" class="sidebar-item-text sidebar-link">4 · Particle jets, solved example</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P05_description.html" class="sidebar-item-text sidebar-link">5 · Cancer tissue, description</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P05_starter.html" class="sidebar-item-text sidebar-link">5 · Cancer tissue, starter</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P06_description.html" class="sidebar-item-text sidebar-link">6 · Scientific abstracts, description</a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../projects/P06_starter.html" class="sidebar-item-text sidebar-link">6 · Scientific abstracts, starter</a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../exam-questions.html" class="sidebar-item-text sidebar-link">Oral exam questions</a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../about.html" class="sidebar-item-text sidebar-link">About</a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#goal-of-the-project" id="toc-goal-of-the-project" class="nav-link active" data-scroll-target="#goal-of-the-project">Goal of the project</a></li>
+  <li><a href="#your-investigation" id="toc-your-investigation" class="nav-link" data-scroll-target="#your-investigation">Your investigation</a></li>
+  <li><a href="#what-we-expect-in-the-project" id="toc-what-we-expect-in-the-project" class="nav-link" data-scroll-target="#what-we-expect-in-the-project">What we expect in the project</a></li>
+  <li><a href="#what-you-hand-in" id="toc-what-you-hand-in" class="nav-link" data-scroll-target="#what-you-hand-in">What you hand in</a></li>
+  <li><a href="#working-with-the-notebook" id="toc-working-with-the-notebook" class="nav-link" data-scroll-target="#working-with-the-notebook">Working with the notebook</a></li>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The data</a></li>
+  <li><a href="#three-sets-of-data" id="toc-three-sets-of-data" class="nav-link" data-scroll-target="#three-sets-of-data">Three sets of data</a></li>
+  <li><a href="#maps-of-high-dimensional-data" id="toc-maps-of-high-dimensional-data" class="nav-link" data-scroll-target="#maps-of-high-dimensional-data">Maps of high-dimensional data</a>
+  <ul class="collapse">
+  <li><a href="#three-groups-in-ten-dimensions" id="toc-three-groups-in-ten-dimensions" class="nav-link" data-scroll-target="#three-groups-in-ten-dimensions">Three groups in ten dimensions</a></li>
+  </ul></li>
+  <li><a href="#the-two-networks" id="toc-the-two-networks" class="nav-link" data-scroll-target="#the-two-networks">The two networks</a>
+  <ul class="collapse">
+  <li><a href="#a-filter-that-finds-an-edge" id="toc-a-filter-that-finds-an-edge" class="nav-link" data-scroll-target="#a-filter-that-finds-an-edge">A filter that finds an edge</a></li>
+  <li><a href="#pictures-of-a-network" id="toc-pictures-of-a-network" class="nav-link" data-scroll-target="#pictures-of-a-network">Pictures of a network</a></li>
+  <li><a href="#loss-and-training" id="toc-loss-and-training" class="nav-link" data-scroll-target="#loss-and-training">Loss and training</a></li>
+  <li><a href="#scores" id="toc-scores" class="nav-link" data-scroll-target="#scores">Scores</a></li>
+  <li><a href="#a-rare-class-that-is-missed" id="toc-a-rare-class-that-is-missed" class="nav-link" data-scroll-target="#a-rare-class-that-is-missed">A rare class that is missed</a></li>
+  <li><a href="#confusion-matrix-in-percent" id="toc-confusion-matrix-in-percent" class="nav-link" data-scroll-target="#confusion-matrix-in-percent">Confusion matrix in percent</a></li>
+  </ul></li>
+  <li><a href="#search-for-good-settings-with-optuna" id="toc-search-for-good-settings-with-optuna" class="nav-link" data-scroll-target="#search-for-good-settings-with-optuna">Search for good settings with Optuna</a>
+  <ul class="collapse">
+  <li><a href="#the-three-parts-of-an-optuna-search" id="toc-the-three-parts-of-an-optuna-search" class="nav-link" data-scroll-target="#the-three-parts-of-an-optuna-search">The three parts of an Optuna search</a></li>
+  <li><a href="#a-small-network-tuned-with-optuna" id="toc-a-small-network-tuned-with-optuna" class="nav-link" data-scroll-target="#a-small-network-tuned-with-optuna">A small network tuned with Optuna</a></li>
+  <li><a href="#hints-for-the-search" id="toc-hints-for-the-search" class="nav-link" data-scroll-target="#hints-for-the-search">Hints for the search</a></li>
+  </ul></li>
+  <li><a href="#tasks" id="toc-tasks" class="nav-link" data-scroll-target="#tasks">Tasks</a>
+  <ul class="collapse">
+  <li><a href="#task-1.-a-first-look-at-the-data" id="toc-task-1.-a-first-look-at-the-data" class="nav-link" data-scroll-target="#task-1.-a-first-look-at-the-data">Task 1. A first look at the data</a></li>
+  <li><a href="#task-2.-three-maps-and-a-prediction" id="toc-task-2.-three-maps-and-a-prediction" class="nav-link" data-scroll-target="#task-2.-three-maps-and-a-prediction">Task 2. Three maps and a prediction</a></li>
+  <li><a href="#task-3.-two-networks" id="toc-task-3.-two-networks" class="nav-link" data-scroll-target="#task-3.-two-networks">Task 3. Two networks</a></li>
+  <li><a href="#task-4.-search-for-better-settings" id="toc-task-4.-search-for-better-settings" class="nav-link" data-scroll-target="#task-4.-search-for-better-settings">Task 4. Search for better settings</a></li>
+  <li><a href="#task-5.-final-comparison-on-the-test-set" id="toc-task-5.-final-comparison-on-the-test-set" class="nav-link" data-scroll-target="#task-5.-final-comparison-on-the-test-set">Task 5. Final comparison on the test set</a></li>
+  <li><a href="#task-6.-weights-for-the-rare-classes" id="toc-task-6.-weights-for-the-rare-classes" class="nav-link" data-scroll-target="#task-6.-weights-for-the-rare-classes">Task 6. Weights for the rare classes</a></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
+  <li><a href="#acknowledgements-and-reproducibility" id="toc-acknowledgements-and-reproducibility" class="nav-link" data-scroll-target="#acknowledgements-and-reproducibility">Acknowledgements and reproducibility</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><div><i class="bi bi-github"></i></div><div class="action-links"><p><a href="https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P02_starter.ipynb" class="toc-action">View source</a></p></div></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<div class="quarto-title-block"><div><h1 class="title d-none d-lg-block">Landforms on the surface of Mars</h1><button type="button" class="btn code-tools-button dropdown-toggle" id="quarto-code-tools-menu" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi"></i> Code</button><ul class="dropdown-menu dropdown-menu-end" aria-labelelledby="quarto-code-tools-menu"><li><a id="quarto-show-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Show All Code</a></li><li><a id="quarto-hide-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Hide All Code</a></li></ul></div></div>
+<p class="subtitle lead">Credit project 02, starter notebook</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+<p><a href="https://colab.research.google.com/github/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P02_starter.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a></p>
+<p>Individual project 02, Deep Learning for Scientific Discovery, Jagiellonian University, 2026/27.</p>
+<p><strong>Author</strong><br>
+[Your name]</p>
+<section id="goal-of-the-project" class="level2">
+<h2 class="anchored" data-anchor-id="goal-of-the-project">Goal of the project</h2>
+<p>The HiRISE camera on the Mars Reconnaissance Orbiter photographs Mars from orbit in great detail. The collection is far too large to be examined by eye, so planetary scientists train networks to find interesting landforms. Some of them, such as the spiders near the south pole, are formed by carbon dioxide ice and have no counterpart on Earth.</p>
+<p>The project asks <strong>which Martian landforms a convolutional network can recognise, and what happens to the rare ones</strong>. The classes have very different sizes. A network can reach a good overall score and still fail completely on a rare class.</p>
+</section>
+<section id="your-investigation" class="level2">
+<h2 class="anchored" data-anchor-id="your-investigation">Your investigation</h2>
+<table class="table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study</strong></td>
+<td>How the seven landforms look, how many pictures each has, and how light and season change the pictures.</td>
+</tr>
+<tr class="even">
+<td><strong>Do</strong></td>
+<td>Draw maps of the data with PCA, t-SNE and UMAP. Design and train two different architectures, a small and a deeper convolutional network. Tune both with Optuna and compare them once on the test set.</td>
+</tr>
+<tr class="odd">
+<td><strong>Obtain</strong></td>
+<td>A figure of both architectures, their training and validation curves, the recall of every landform, the balanced accuracy and two confusion matrices in percent.</td>
+</tr>
+<tr class="even">
+<td><strong>Investigate</strong></td>
+<td>Why the spiders are difficult, and whether a larger weight in the loss helps the rare landforms or harms the common ones.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-we-expect-in-the-project" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-expect-in-the-project">What we expect in the project</h2>
+<p>The finished notebook should contain the following points.</p>
+<ol type="1">
+<li><strong>The question in your own words.</strong> Two or three sentences on what you want to find out and why it matters.</li>
+<li><strong>A description of the data.</strong> What one example is, how many examples each class has, and one figure with two observations.</li>
+<li><strong>Three maps.</strong> PCA, t-SNE and UMAP coloured by class, the effect of the number of neighbours, and a written prediction of the most frequent mistake.</li>
+<li><strong>Two architectures and their training curves.</strong> Small CNN and Deeper CNN, each described by its layers, its activation function and its number of weights, and <strong>a figure of both architectures</strong> drawn with a tool. The figure also belongs in the report. The training and validation loss of both against the epoch, with a comment on overfitting, and your explanation of the training: which loss function is minimised and with which algorithm.</li>
+<li><strong>A search with Optuna.</strong> At least 15 trials per network, a table with the scores before and after, and a comment on whether the search helped.</li>
+<li><strong>One final test.</strong> Accuracy with its standard error, balanced accuracy, recall of every class and two confusion matrices <strong>in percent</strong>, where each row adds up to 100. Compare the result with your prediction.</li>
+<li><strong>Your own small experiment.</strong> The deeper network trained with class weights, and a comparison of the recall of every class with and without them.</li>
+<li><strong>A discussion.</strong> An answer to the project question with your numbers, one mistake explained, one limitation and one idea for a further test.</li>
+<li><strong>A short report.</strong> Three to five pages in PDF, written in the LaTeX template of the course. It presents the question, the data, the methods, the results and the conclusions as a scientific article. The loss function and the algorithm that minimises it are written out as equations. Every number and figure in it comes from the notebook.</li>
+</ol>
+<p>Write a few sentences before and after each calculation, so that a reader who does not know the project can follow it. Every figure needs labelled axes, or a title when it shows a map or a picture, and a caption.</p>
+<p>To pass, all points have to be present and you have to be able to explain them. A high score of the network is not required. An unexpected result that is well explained is as good as an expected one. The notebook takes roughly 8 to 12 hours, and the report additional time.</p>
+<p>At the oral examination you will show one figure, explain one decision you made and answer questions about the notebook.</p>
+</section>
+<section id="what-you-hand-in" class="level2">
+<h2 class="anchored" data-anchor-id="what-you-hand-in">What you hand in</h2>
+<p>Everyone uploads <strong>one ZIP file</strong> on the <a href="https://www.dropbox.com/request/kcxwubloocla3i3844at">Dropbox upload page</a>. The page asks for a password, which you receive from the lecturer. Bobby the Builder with Project 02 sends <code>PROJECT_02_BUILDER_BOBBY.zip</code>, which contains</p>
+<table class="table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>File</th>
+<th>Name inside the ZIP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>the notebook, with all cells run in order and the outputs saved</td>
+<td><code>PROJECT_02_BUILDER_BOBBY.ipynb</code></td>
+</tr>
+<tr class="even">
+<td>the report</td>
+<td><code>PROJECT_02_BUILDER_BOBBY.pdf</code></td>
+</tr>
+<tr class="odd">
+<td>a folder with the sources of the report (<code>.tex</code>, <code>.bib</code> and figures)</td>
+<td><code>PROJECT_02_BUILDER_BOBBY_report</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Use capital letters and the order project number, surname, first name, separated by underscores.</li>
+<li>Write no Polish letters and no spaces. Łukasz Żak writes <code>ZAK_LUKASZ</code>.</li>
+<li>For a corrected version add <code>_v2</code> to the name of the ZIP file, for example <code>PROJECT_02_BUILDER_BOBBY_v2.zip</code>.</li>
+<li>Do not include the data file.</li>
+<li>Put your name at the top of the notebook and of the report.</li>
+</ul>
+</section>
+<section id="working-with-the-notebook" class="level2">
+<h2 class="anchored" data-anchor-id="working-with-the-notebook">Working with the notebook</h2>
+<p>The first part is complete. It introduces the data, the maps, the networks and the search for good settings, each with a tiny example. Run it, read it and change the examples to see what happens. The second part has six tasks. A task has a description, a code cell marked TODO and a cell with checks, which prints what is still missing until the task is finished.</p>
+<p>The data are in the file <code>P02_data.npz</code>. If the file is not next to the notebook, for example on Google Colab, it is downloaded automatically. A normal processor is sufficient.</p>
+<p>Replace every text in square brackets with your own words. At the end, restart the kernel, run all cells and save the outputs. The numbers and figures of your report come from this notebook.</p>
+</section>
+<section id="the-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-data">The data</h2>
+<p>One example is a grey picture of 64 by 64 pixels that shows one landform. It has one of seven labels.</p>
+<table class="table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Class</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>crater</td>
+<td>round hole left by an impact</td>
+</tr>
+<tr class="even">
+<td>dark dune</td>
+<td>sand dune without frost</td>
+</tr>
+<tr class="odd">
+<td>bright dune</td>
+<td>sand dune covered by frost</td>
+</tr>
+<tr class="even">
+<td>slope streak</td>
+<td>dark trace of dust that slid down a slope</td>
+</tr>
+<tr class="odd">
+<td>impact ejecta</td>
+<td>material thrown out by an impact</td>
+</tr>
+<tr class="even">
+<td>swiss cheese</td>
+<td>pits in the ice near the south pole</td>
+</tr>
+<tr class="odd">
+<td>spider</td>
+<td>central pit with radial channels, formed when carbon dioxide ice turns into gas</td>
+</tr>
+</tbody>
+</table>
+<p>The array <code>source</code> gives the name of the large HiRISE image from which a picture was cut.</p>
+<p>The data were published by G. Doran, E. Dunkel, S. Lu and K. Wagstaff (2020), <a href="https://doi.org/10.5281/zenodo.4002935">Mars orbital image (HiRISE) labeled data set, version 3.2</a>, under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a> licence. We removed the class “other” and the rotated copies, and reduced the pictures from 227 to 64 pixels. The remaining 2,013 pictures are all different.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> copy, io, sys, warnings</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sklearn, torch</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> torch <span class="im">import</span> nn</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> IPython.display <span class="im">import</span> display</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> umap, optuna, torchinfo, visualtorch          <span class="co"># libraries that are often missing</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> <span class="pp">ImportError</span>:</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    <span class="op">%</span>pip install <span class="op">-</span>q umap<span class="op">-</span>learn optuna torchinfo visualtorch</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> umap, optuna, torchinfo, visualtorch</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.decomposition <span class="im">import</span> PCA</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.manifold <span class="im">import</span> TSNE</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.preprocessing <span class="im">import</span> StandardScaler</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.metrics <span class="im">import</span> (accuracy_score, balanced_accuracy_score, confusion_matrix,</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>                             recall_score, ConfusionMatrixDisplay)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>warnings.filterwarnings(<span class="st">"ignore"</span>, message<span class="op">=</span><span class="st">".*n_jobs.*|.*force_all_finite.*|.*ensure_all_finite.*|.*compatibility_layout.*"</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>optuna.logging.set_verbosity(optuna.logging.WARNING)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>SEED <span class="op">=</span> <span class="dv">42</span>                                     <span class="co"># fixes the random choices of a run</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>colours <span class="op">=</span> [plt.cm.tab10(i) <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">10</span>)]</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>plt.rcParams.update({<span class="st">"figure.dpi"</span>: <span class="dv">90</span>, <span class="st">"font.size"</span>: <span class="dv">12</span>, <span class="st">"axes.titlesize"</span>: <span class="dv">13</span>,</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>                     <span class="st">"axes.spines.right"</span>: <span class="va">False</span>, <span class="st">"axes.spines.top"</span>: <span class="va">False</span>})</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> ready(<span class="op">*</span>names):</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""True when the variables of a task exist. Until then it prints which ones are missing."""</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>    missing <span class="op">=</span> [name <span class="cf">for</span> name <span class="kw">in</span> names <span class="cf">if</span> <span class="bu">globals</span>().get(name) <span class="kw">is</span> <span class="va">None</span>]</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> missing:</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">"Still to be completed:"</span>, <span class="st">", "</span>.join(missing))</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="kw">not</span> missing</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Python"</span>, sys.version.split()[<span class="dv">0</span>], <span class="st">"| NumPy"</span>, np.__version__, <span class="st">"| PyTorch"</span>, torch.__version__)</span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"scikit-learn"</span>, sklearn.__version__, <span class="st">"| UMAP"</span>, umap.__version__, <span class="st">"| Optuna"</span>, optuna.__version__)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<p>The next cell reads the pictures.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> PIL <span class="im">import</span> Image</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>FILE <span class="op">=</span> <span class="st">"P02_data.npz"</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="kw">not</span> Path(FILE).exists():                   <span class="co"># for example on Google Colab</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> urllib.request</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>    urllib.request.urlretrieve(<span class="st">"https://raw.githubusercontent.com/MarcinPlodzien/"</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>                               <span class="st">"deep-learning-for-scientific-discovery/main/projects/"</span> <span class="op">+</span> FILE, FILE)</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>data <span class="op">=</span> np.load(FILE)</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>classes <span class="op">=</span> [<span class="st">"crater"</span>, <span class="st">"dark dune"</span>, <span class="st">"slope streak"</span>, <span class="st">"bright dune"</span>, <span class="st">"impact ejecta"</span>, <span class="st">"swiss cheese"</span>, <span class="st">"spider"</span>]</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>start <span class="op">=</span> data[<span class="st">"offset"</span>]                        <span class="co"># each image is stored as a small JPEG file</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>images <span class="op">=</span> np.stack([np.asarray(Image.<span class="bu">open</span>(io.BytesIO(data[<span class="st">"jpeg"</span>][a:b].tobytes())))</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>                   <span class="cf">for</span> a, b <span class="kw">in</span> <span class="bu">zip</span>(start[:<span class="op">-</span><span class="dv">1</span>], start[<span class="dv">1</span>:])])</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>images <span class="op">=</span> images.reshape(<span class="bu">len</span>(images), <span class="dv">64</span>, <span class="dv">64</span>, <span class="op">-</span><span class="dv">1</span>)       <span class="co"># picture, row, column, colour channel</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> np.array([classes.index(name) <span class="cf">for</span> name <span class="kw">in</span> data[<span class="st">"label"</span>]])</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>train, val, test <span class="op">=</span> (np.flatnonzero(data[<span class="st">"set"</span>] <span class="op">==</span> s) <span class="cf">for</span> s <span class="kw">in</span> (<span class="st">"train"</span>, <span class="st">"validation"</span>, <span class="st">"test"</span>))</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"images"</span>, images.shape, <span class="st">"| values from"</span>, images.<span class="bu">min</span>(), <span class="st">"to"</span>, images.<span class="bu">max</span>())</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"training"</span>, <span class="bu">len</span>(train), <span class="st">"| validation"</span>, <span class="bu">len</span>(val), <span class="st">"| test"</span>, <span class="bu">len</span>(test))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<p>The figure shows three training examples of every class.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(SEED)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">3</span>, <span class="bu">len</span>(classes), figsize<span class="op">=</span>(<span class="fl">1.35</span> <span class="op">*</span> <span class="bu">len</span>(classes), <span class="fl">4.4</span>), layout<span class="op">=</span><span class="st">"constrained"</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> k, name <span class="kw">in</span> <span class="bu">enumerate</span>(classes):</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> ax, i <span class="kw">in</span> <span class="bu">zip</span>(axes[:, k], rng.choice(train[y[train] <span class="op">==</span> k], <span class="dv">3</span>, replace<span class="op">=</span><span class="va">False</span>)):</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>        ax.imshow(images[i], cmap<span class="op">=</span><span class="st">"gray"</span>, vmin<span class="op">=</span><span class="dv">0</span>, vmax<span class="op">=</span><span class="dv">255</span>)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>        ax.axis(<span class="st">"off"</span>)</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>    axes[<span class="dv">0</span>, k].set_title(name.replace(<span class="st">" "</span>, <span class="st">"</span><span class="ch">\n</span><span class="st">"</span>), fontsize<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="three-sets-of-data" class="level2">
+<h2 class="anchored" data-anchor-id="three-sets-of-data">Three sets of data</h2>
+<p>A network has to be judged on data it has never seen. The training set is used to adjust the weights. The validation set is used to choose between networks and settings. The test set is used once, at the end, to report the result. Looking at the test set earlier would make the final number too optimistic, because we would choose what happens to work on it.</p>
+<p>The split was made by the authors of the data. All pictures cut from one HiRISE image are in the same set, so the test pictures come from places the network has not seen. This is a hard and realistic test. Light, season and camera angle differ between the images.</p>
+<p>Networks learn best when the inputs are small numbers around zero. We subtract the mean brightness of every channel and divide by its standard deviation. Both are computed from the training pictures only, so no information from the test pictures enters the training.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>mean <span class="op">=</span> images[train].mean(axis<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">2</span>)) <span class="op">/</span> <span class="dv">255</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>spread <span class="op">=</span> images[train].std(axis<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">2</span>)) <span class="op">/</span> <span class="dv">255</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>inputs <span class="op">=</span> torch.tensor(((images <span class="op">/</span> <span class="dv">255</span> <span class="op">-</span> mean) <span class="op">/</span> spread).transpose(<span class="dv">0</span>, <span class="dv">3</span>, <span class="dv">1</span>, <span class="dv">2</span>), dtype<span class="op">=</span>torch.float32)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>targets <span class="op">=</span> torch.tensor(y)</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"inputs"</span>, <span class="bu">tuple</span>(inputs.shape), <span class="st">"in the order picture, channel, row, column"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="maps-of-high-dimensional-data" class="level2">
+<h2 class="anchored" data-anchor-id="maps-of-high-dimensional-data">Maps of high-dimensional data</h2>
+<p>Each picture is a point in a space with one dimension per pixel and colour, which means thousands of dimensions. We cannot draw such a space, so we look for a map with two coordinates per point that keeps part of its structure. Three methods are common, and each keeps something different.</p>
+<p>Principal component analysis (PCA) finds the directions along which the data vary most. With the centred data in the rows of the matrix <span class="math inline">\(X\)</span>, the first direction is</p>
+<p><span class="math display">\[ w_1=\underset{\lVert w\rVert=1}{\arg\max}\;\lVert Xw\rVert^2, \tag{1} \]</span></p>
+<p>and the second one is the best direction perpendicular to <span class="math inline">\(w_1\)</span>. The map is a flat projection, so large distances keep their meaning, but groups that lie behind each other overlap.</p>
+<p>t-distributed stochastic neighbour embedding (t-SNE) keeps neighbours together. It turns the distances in the original space into probabilities <span class="math inline">\(p_{ij}\)</span> that points <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> are neighbours, defines similar probabilities <span class="math inline">\(q_{ij}\)</span> on the map, and moves the points on the map to make the two agree by minimising</p>
+<p><span class="math display">\[ \mathrm{KL}(P\,\Vert\,Q)=\sum_{i\neq j}p_{ij}\log\frac{p_{ij}}{q_{ij}}. \tag{2} \]</span></p>
+<p>The setting <code>perplexity</code> is roughly the number of neighbours each point pays attention to.</p>
+<p>Uniform manifold approximation and projection (UMAP) also preserves neighbours. It builds a graph that links each point to its <code>n_neighbors</code> nearest points and then draws this graph in the plane.</p>
+<p>On a t-SNE or UMAP map we can trust that close points are usually similar. The distance between two separate groups, the size of a group and the axes themselves have no direct meaning. The labels are never used to compute a map. We only use them to colour the points.</p>
+<section id="three-groups-in-ten-dimensions" class="level3">
+<h3 class="anchored" data-anchor-id="three-groups-in-ten-dimensions">Three groups in ten dimensions</h3>
+<p>The example creates three groups of points in ten dimensions and draws the three maps. Change <code>gap</code> to 1 and run the cell again to see how the maps react when the groups overlap.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>gap <span class="op">=</span> <span class="fl">4.0</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(SEED)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>toy_label <span class="op">=</span> np.repeat([<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">2</span>], <span class="dv">80</span>)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>toy <span class="op">=</span> rng.normal(size<span class="op">=</span>(<span class="dv">240</span>, <span class="dv">10</span>))</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>toy[np.arange(<span class="dv">240</span>), toy_label] <span class="op">+=</span> gap                      <span class="co"># each group is shifted along its own axis</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>toy_maps <span class="op">=</span> {<span class="st">"PCA"</span>: PCA(n_components<span class="op">=</span><span class="dv">2</span>).fit_transform(toy),</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>            <span class="st">"t-SNE"</span>: TSNE(n_components<span class="op">=</span><span class="dv">2</span>, perplexity<span class="op">=</span><span class="dv">30</span>, random_state<span class="op">=</span>SEED).fit_transform(toy),</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>            <span class="st">"UMAP"</span>: umap.UMAP(n_neighbors<span class="op">=</span><span class="dv">15</span>, random_state<span class="op">=</span>SEED).fit_transform(toy)}</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> draw_map(ax, xy, labels, names, title):</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Scatter plot of a two-dimensional map, coloured by class."""</span></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k, name <span class="kw">in</span> <span class="bu">enumerate</span>(names):</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>        ax.scatter(<span class="op">*</span>xy[labels <span class="op">==</span> k].T, s<span class="op">=</span><span class="dv">7</span>, color<span class="op">=</span>colours[k], alpha<span class="op">=</span><span class="fl">0.6</span>, linewidths<span class="op">=</span><span class="dv">0</span>, label<span class="op">=</span>name)</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>    ax.<span class="bu">set</span>(title<span class="op">=</span>title, xticks<span class="op">=</span>[], yticks<span class="op">=</span>[])</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">3</span>, figsize<span class="op">=</span>(<span class="dv">11</span>, <span class="fl">3.4</span>), layout<span class="op">=</span><span class="st">"constrained"</span>)</span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax, (name, xy) <span class="kw">in</span> <span class="bu">zip</span>(axes, toy_maps.items()):</span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>    draw_map(ax, xy, toy_label, [<span class="st">"A"</span>, <span class="st">"B"</span>, <span class="st">"C"</span>], name)</span>
+<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">0</span>].legend(markerscale<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+</section>
+<section id="the-two-networks" class="level2">
+<h2 class="anchored" data-anchor-id="the-two-networks">The two networks</h2>
+<p>We compare a small and a deeper convolutional network. Both end with an ordinary layer of the kind described first.</p>
+<p>A multilayer perceptron (MLP) is a chain of layers. Each layer multiplies its input <span class="math inline">\(h\)</span> by a matrix of weights, adds a bias and applies a simple nonlinear function,</p>
+<p><span class="math display">\[ h'=\max(0,\;Wh+b). \tag{3} \]</span></p>
+<p>The matrix <span class="math inline">\(W\)</span> and the vector <span class="math inline">\(b\)</span> are learned. The function <span class="math inline">\(\max(0,\cdot)\)</span> is called ReLU. Without it, several layers would collapse into a single linear map.</p>
+<p>A convolutional neural network (CNN) keeps the picture as a grid. A small filter <span class="math inline">\(K\)</span> of <span class="math inline">\(3\times3\)</span> learned numbers slides over the picture <span class="math inline">\(x\)</span>, and at every position it computes the same weighted sum of the pixels under it,</p>
+<p><span class="math display">\[ (K*x)_{ij}=\sum_{a=-1}^{1}\sum_{b=-1}^{1}K_{ab}\,x_{i+a,\,j+b}. \tag{4} \]</span></p>
+<p>One filter answers one question at every place, for example whether there is a vertical edge. The same nine numbers are used everywhere, so a CNN needs few weights and recognises a pattern wherever it appears. Pooling then keeps the largest value in each <span class="math inline">\(2\times2\)</span> block, which halves the picture and lets the next layer see a larger region.</p>
+<section id="a-filter-that-finds-an-edge" class="level3">
+<h3 class="anchored" data-anchor-id="a-filter-that-finds-an-edge">A filter that finds an edge</h3>
+<p>The picture has a dark left half and a bright right half. The filter subtracts the left neighbours from the right ones, so its output is large only at the edge.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>picture <span class="op">=</span> torch.zeros(<span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">5</span>, <span class="dv">6</span>)</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>picture[..., <span class="dv">3</span>:] <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>edge <span class="op">=</span> nn.Conv2d(<span class="dv">1</span>, <span class="dv">1</span>, kernel_size<span class="op">=</span><span class="dv">3</span>, bias<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>edge.weight.data <span class="op">=</span> torch.tensor([[[[<span class="op">-</span><span class="fl">1.</span>, <span class="dv">0</span>, <span class="dv">1</span>], [<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">1</span>], [<span class="op">-</span><span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">1</span>]]]])</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"picture</span><span class="ch">\n</span><span class="st">"</span>, picture[<span class="dv">0</span>, <span class="dv">0</span>].numpy())</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"output of the filter</span><span class="ch">\n</span><span class="st">"</span>, edge(picture)[<span class="dv">0</span>, <span class="dv">0</span>].detach().numpy())</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"after 2 x 2 pooling"</span>, <span class="bu">tuple</span>(nn.MaxPool2d(<span class="dv">2</span>)(picture).shape))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="pictures-of-a-network" class="level3">
+<h3 class="anchored" data-anchor-id="pictures-of-a-network">Pictures of a network</h3>
+<p>A reader understands an architecture faster from a figure than from code. Several tools draw it.</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Tool</th>
+<th>What it gives</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://github.com/TylerYep/torchinfo">torchinfo</a></td>
+<td>table with the output size and the number of weights of every layer</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/willyfh/visualtorch">visualtorch</a></td>
+<td>drawing of the layers, used in the function <code>draw_network</code></td>
+</tr>
+<tr class="odd">
+<td><a href="https://netron.app">Netron</a></td>
+<td>interactive diagram of a saved network in the browser</td>
+</tr>
+<tr class="even">
+<td><a href="https://alexlenail.me/NN-SVG/">NN-SVG</a></td>
+<td>drawing for a publication, made in the browser from the sizes you enter</td>
+</tr>
+</tbody>
+</table>
+<p>The function <code>draw_network</code> shows a multilayer perceptron as columns of units with their numbers below. A long column is shortened. A convolutional network appears as a row of blocks. The height of a block is the size of the picture, and its thickness grows with the number of channels. The example has 4 inputs, 6 hidden units and 3 outputs. Its table lists <span class="math inline">\(4\cdot6+6=30\)</span> and <span class="math inline">\(6\cdot3+3=21\)</span> weights.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> draw_network(ax, network, input_shape, title):</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Draw the layers of a network: units for a multilayer perceptron, blocks for a convolutional network."""</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    network <span class="op">=</span> copy.deepcopy(network)                       <span class="co"># the drawing must not change the network</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">with</span> torch.random.fork_rng():                          <span class="co"># nor the random numbers of the notebook</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">any</span>(<span class="bu">isinstance</span>(layer, nn.Conv2d) <span class="cf">for</span> layer <span class="kw">in</span> network.modules()):</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>            picture <span class="op">=</span> visualtorch.render(network, (<span class="dv">1</span>, <span class="op">*</span>input_shape), style<span class="op">=</span><span class="st">"flow"</span>, scale_xy<span class="op">=</span><span class="dv">5</span>, min_xy<span class="op">=</span><span class="dv">30</span>, scale_z<span class="op">=</span><span class="dv">1</span>, min_z<span class="op">=</span><span class="dv">16</span>,</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>                                         max_z<span class="op">=</span><span class="dv">60</span>, spacing<span class="op">=</span><span class="dv">24</span>, type_ignore<span class="op">=</span>[nn.Flatten, nn.Dropout], legend<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>            linear <span class="op">=</span> [layer <span class="cf">for</span> layer <span class="kw">in</span> network.modules() <span class="cf">if</span> <span class="bu">isinstance</span>(layer, nn.Linear)]</span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>            picture <span class="op">=</span> visualtorch.render(nn.Sequential(<span class="op">*</span>linear), (<span class="dv">1</span>, linear[<span class="dv">0</span>].in_features), style<span class="op">=</span><span class="st">"graph"</span>,</span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>                                         ellipsize_after<span class="op">=</span><span class="dv">8</span>, layer_spacing<span class="op">=</span><span class="dv">250</span>)</span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>            sizes <span class="op">=</span> [linear[<span class="dv">0</span>].in_features] <span class="op">+</span> [layer.out_features <span class="cf">for</span> layer <span class="kw">in</span> linear]</span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>            <span class="cf">for</span> x, size <span class="kw">in</span> <span class="bu">zip</span>(np.linspace(<span class="dv">35</span>, picture.size[<span class="dv">0</span>] <span class="op">-</span> <span class="dv">35</span>, <span class="bu">len</span>(sizes)), sizes):</span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a>                ax.text(x, picture.size[<span class="dv">1</span>] <span class="op">+</span> <span class="dv">10</span>, <span class="ss">f"</span><span class="sc">{</span>size<span class="sc">:,}</span><span class="ss">"</span>, ha<span class="op">=</span><span class="st">"center"</span>, va<span class="op">=</span><span class="st">"top"</span>)</span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a>    ax.imshow(picture)<span class="op">;</span> ax.set_title(title)<span class="op">;</span> ax.axis(<span class="st">"off"</span>)</span>
+<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a>tiny <span class="op">=</span> nn.Sequential(nn.Linear(<span class="dv">4</span>, <span class="dv">6</span>), nn.ReLU(), nn.Linear(<span class="dv">6</span>, <span class="dv">3</span>))</span>
+<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(torchinfo.summary(tiny, input_size<span class="op">=</span>(<span class="dv">1</span>, <span class="dv">4</span>), verbose<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">4</span>, <span class="fl">2.6</span>), layout<span class="op">=</span><span class="st">"constrained"</span>)</span>
+<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a>draw_network(ax, tiny, (<span class="dv">4</span>,), <span class="st">"4 inputs, 6 hidden units, 3 outputs"</span>)<span class="op">;</span> plt.show()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="loss-and-training" class="level3">
+<h3 class="anchored" data-anchor-id="loss-and-training">Loss and training</h3>
+<p>The last layer gives one score <span class="math inline">\(s_k\)</span> per class. The softmax function turns the scores into probabilities, and the loss is the mean negative logarithm of the probability <span class="math inline">\(p_{i,y_i}\)</span> given to the true class <span class="math inline">\(y_i\)</span> of example <span class="math inline">\(i\)</span>,</p>
+<p><span class="math display">\[ p_{ik}=\frac{e^{s_{ik}}}{\sum_{m}e^{s_{im}}},\qquad L=-\frac1n\sum_{i=1}^{n}\log p_{i,y_i}. \tag{5} \]</span></p>
+<p><strong>What is minimised.</strong> The loss <span class="math inline">\(L\)</span> depends on all weights of the network, written together as <span class="math inline">\(\theta\)</span>. The training looks for the weights <span class="math inline">\(\theta^\ast=\arg\min_\theta L(\theta)\)</span>. The loss is zero when every example receives probability one for its true class.</p>
+<p><strong>Which algorithm.</strong> The function uses Adam, a form of stochastic gradient descent. In step <span class="math inline">\(t\)</span> it takes a random batch <span class="math inline">\(B\)</span> of 64 examples, computes the gradient <span class="math inline">\(g_t=\nabla_\theta L_B(\theta_{t-1})\)</span> by backpropagation, and keeps running means of the gradient and of its square,</p>
+<p><span class="math display">\[ m_t=\beta_1m_{t-1}+(1-\beta_1)\,g_t,\qquad v_t=\beta_2v_{t-1}+(1-\beta_2)\,g_t^2. \tag{6} \]</span></p>
+<p>Every weight then changes by</p>
+<p><span class="math display">\[ \theta_t=\theta_{t-1}-\eta\,\frac{\hat m_t}{\sqrt{\hat v_t}+\epsilon},\qquad \hat m_t=\frac{m_t}{1-\beta_1^t},\quad \hat v_t=\frac{v_t}{1-\beta_2^t}. \tag{7} \]</span></p>
+<p>The learning rate <span class="math inline">\(\eta\)</span> sets the size of a step. The other constants keep their usual values <span class="math inline">\(\beta_1=0.9\)</span>, <span class="math inline">\(\beta_2=0.999\)</span> and <span class="math inline">\(\epsilon=10^{-8}\)</span>. One pass through the whole training set is an epoch.</p>
+<p>The function <code>train_network</code> contains this loop. After every epoch it measures the loss on the validation set, and at the end it restores the weights from the epoch where this loss was lowest. This protects against overfitting, in which the training loss keeps falling while the validation loss rises. Read the comments, because you will be asked to explain the loop.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> predict(network, x):</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Class probabilities, one row per example."""</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    network.<span class="bu">eval</span>()                                         <span class="co"># switches dropout off</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">with</span> torch.no_grad():</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> torch.cat([network(part).softmax(dim<span class="op">=</span><span class="dv">1</span>) <span class="cf">for</span> part <span class="kw">in</span> x.split(<span class="dv">256</span>)]).numpy()</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> train_network(network, x, y, train, val, epochs, learning_rate, class_weights<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Train on the rows `train`, watch the rows `val`, keep the best weights, return the history."""</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>    torch.manual_seed(SEED)</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>    loss_function <span class="op">=</span> nn.CrossEntropyLoss(weight<span class="op">=</span>class_weights)</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>    optimiser <span class="op">=</span> torch.optim.Adam(network.parameters(), lr<span class="op">=</span>learning_rate)</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>    train, history, best <span class="op">=</span> torch.as_tensor(train), [], np.inf</span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> epoch <span class="kw">in</span> <span class="bu">range</span>(epochs):</span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>        network.train()</span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>        total <span class="op">=</span> <span class="fl">0.0</span></span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> rows <span class="kw">in</span> train[torch.randperm(<span class="bu">len</span>(train))].split(<span class="dv">64</span>):</span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>            optimiser.zero_grad()                          <span class="co"># forget the previous gradient</span></span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>            loss <span class="op">=</span> loss_function(network(x[rows]), y[rows])</span>
+<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>            loss.backward()                                <span class="co"># gradient of the loss</span></span>
+<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>            optimiser.step()                               <span class="co"># small change of all weights</span></span>
+<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>            total <span class="op">+=</span> loss.item() <span class="op">*</span> <span class="bu">len</span>(rows)</span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>        p <span class="op">=</span> predict(network, x[val])</span>
+<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>        truth <span class="op">=</span> y[val].numpy()</span>
+<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>        val_loss <span class="op">=</span> <span class="op">-</span>np.log(p[np.arange(<span class="bu">len</span>(truth)), truth] <span class="op">+</span> <span class="fl">1e-12</span>).mean()</span>
+<span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>        history.append({<span class="st">"epoch"</span>: epoch <span class="op">+</span> <span class="dv">1</span>, <span class="st">"training loss"</span>: total <span class="op">/</span> <span class="bu">len</span>(train), <span class="st">"validation loss"</span>: val_loss,</span>
+<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a>                        <span class="st">"validation score"</span>: balanced_accuracy_score(truth, p.argmax(axis<span class="op">=</span><span class="dv">1</span>))})</span>
+<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> val_loss <span class="op">&lt;</span> best:                                <span class="co"># remember the best epoch</span></span>
+<span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a>            best, weights <span class="op">=</span> val_loss, {k: v.clone() <span class="cf">for</span> k, v <span class="kw">in</span> network.state_dict().items()}</span>
+<span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>    network.load_state_dict(weights)</span>
+<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> pd.DataFrame(history)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="scores" class="level3">
+<h3 class="anchored" data-anchor-id="scores">Scores</h3>
+<p>Accuracy is the fraction of all correct predictions. It can hide a class that the network never recognises, especially a rare one. The recall of class <span class="math inline">\(k\)</span> is the fraction of its members that are found, and the balanced accuracy is the mean recall over the <span class="math inline">\(C\)</span> classes,</p>
+<p><span class="math display">\[ R_k=\frac{\text{correct in class }k}{\text{members of class }k},\qquad A_{\mathrm{bal}}=\frac1C\sum_{k=1}^{C}R_k. \tag{8} \]</span></p>
+<p>A score measured on <span class="math inline">\(n\)</span> test examples is itself uncertain. For an accuracy <span class="math inline">\(a\)</span>, the standard error is about</p>
+<p><span class="math display">\[ \sigma_a=\sqrt{\frac{a(1-a)}{n}}. \tag{9} \]</span></p>
+<p>Two networks whose accuracies differ by less than about two standard errors may be equally good.</p>
+</section>
+<section id="a-rare-class-that-is-missed" class="level3">
+<h3 class="anchored" data-anchor-id="a-rare-class-that-is-missed">A rare class that is missed</h3>
+<p>In this example 8 objects belong to the common class and 2 to the rare one. A classifier that always answers “common” reaches an accuracy of 80 percent.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>truth <span class="op">=</span> np.array([<span class="dv">0</span>] <span class="op">*</span> <span class="dv">8</span> <span class="op">+</span> [<span class="dv">1</span>] <span class="op">*</span> <span class="dv">2</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>answer <span class="op">=</span> np.zeros(<span class="dv">10</span>, dtype<span class="op">=</span><span class="bu">int</span>)</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"accuracy"</span>, accuracy_score(truth, answer), <span class="st">"| balanced accuracy"</span>, balanced_accuracy_score(truth, answer))</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(confusion_matrix(truth, answer), <span class="st">" rows are true classes, columns are predictions"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="confusion-matrix-in-percent" class="level3">
+<h3 class="anchored" data-anchor-id="confusion-matrix-in-percent">Confusion matrix in percent</h3>
+<p>A confusion matrix has one row for each true class and one column for each predicted class. The entry <span class="math inline">\(N_{kl}\)</span> is the number of examples of class <span class="math inline">\(k\)</span> that the network assigns to class <span class="math inline">\(l\)</span>. The numbers are easier to compare when every row is divided by the size of its class,</p>
+<p><span class="math display">\[ P_{kl}=100\,\%\,\cdot\frac{N_{kl}}{\sum_{m=1}^{C}N_{km}}. \tag{10} \]</span></p>
+<p>Each row then adds up to 100 percent. The diagonal shows the recall of every class, and the other entries show where its missing examples went.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> draw_confusion(ax, truth, answer, title, rotation<span class="op">=</span><span class="dv">90</span>):</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Confusion matrix in percent of the true class. Every row adds up to 100."""</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    percent <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> confusion_matrix(truth, answer, labels<span class="op">=</span><span class="bu">range</span>(<span class="bu">len</span>(classes)), normalize<span class="op">=</span><span class="st">"true"</span>)</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    ConfusionMatrixDisplay(percent, display_labels<span class="op">=</span>classes).plot(</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>        ax<span class="op">=</span>ax, cmap<span class="op">=</span><span class="st">"Blues"</span>, colorbar<span class="op">=</span><span class="va">False</span>, xticks_rotation<span class="op">=</span>rotation, values_format<span class="op">=</span><span class="st">".0f"</span>, im_kw<span class="op">=</span>{<span class="st">"vmin"</span>: <span class="dv">0</span>, <span class="st">"vmax"</span>: <span class="dv">100</span>})</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    ax.<span class="bu">set</span>(title<span class="op">=</span>title, xlabel<span class="op">=</span><span class="st">"Predicted class"</span>, ylabel<span class="op">=</span><span class="st">"True class (rows in percent)"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+</section>
+<section id="search-for-good-settings-with-optuna" class="level2">
+<h2 class="anchored" data-anchor-id="search-for-good-settings-with-optuna">Search for good settings with Optuna</h2>
+<p>Weights are learned from the data. Other numbers have to be chosen before training, such as the learning rate, the number of units in a layer and the dropout, which is the fraction of units switched off at random during training. They are called hyperparameters.</p>
+<p><a href="https://optuna.org">Optuna</a> is a library that searches for good values. We write a function <code>objective(trial)</code> that asks for values with <code>trial.suggest_...</code>, trains a network and returns its validation score. Optuna calls the function many times. Its default method uses the earlier trials to propose more promising values for the next one, which is usually more efficient than trying a full grid.</p>
+<p>A search can also overfit. If we try many settings, the best validation score is partly luck. For this reason the final result comes from the test set, which the search never sees.</p>
+<section id="the-three-parts-of-an-optuna-search" class="level3">
+<h3 class="anchored" data-anchor-id="the-three-parts-of-an-optuna-search">The three parts of an Optuna search</h3>
+<table class="table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>Code</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>objective</td>
+<td><code>def objective(trial): ... return score</code></td>
+<td>one experiment, which returns the number to optimise</td>
+</tr>
+<tr class="even">
+<td>study</td>
+<td><code>optuna.create_study(direction="maximize")</code></td>
+<td>the collection of all experiments</td>
+</tr>
+<tr class="odd">
+<td>run</td>
+<td><code>study.optimize(objective, n_trials=15)</code></td>
+<td>calls the objective 15 times</td>
+</tr>
+</tbody>
+</table>
+<p>Inside the objective, the trial proposes the values.</p>
+<table class="table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Call</th>
+<th>Suitable for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>trial.suggest_float("learning_rate", 1e-4, 1e-2, log=True)</code></td>
+<td>quantities that vary over powers of ten</td>
+</tr>
+<tr class="even">
+<td><code>trial.suggest_float("dropout", 0.0, 0.5)</code></td>
+<td>fractions</td>
+</tr>
+<tr class="odd">
+<td><code>trial.suggest_int("layers", 1, 4)</code></td>
+<td>whole numbers</td>
+</tr>
+<tr class="even">
+<td><code>trial.suggest_categorical("width", [16, 32, 64])</code></td>
+<td>a list of choices</td>
+</tr>
+</tbody>
+</table>
+<p>Afterwards <code>study.best_params</code> holds the best settings, <code>study.best_value</code> the best score and <code>study.trials_dataframe()</code> a table of all trials.</p>
+<p>The first example looks for the minimum of <span class="math inline">\((x-2)^2+|\log_{10}(r)+3|\)</span>, whose solution is known to be <span class="math inline">\(x=2\)</span> and <span class="math inline">\(r=0.001\)</span>.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> toy_objective(trial):</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> trial.suggest_float(<span class="st">"x"</span>, <span class="op">-</span><span class="dv">5</span>, <span class="dv">5</span>)</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    r <span class="op">=</span> trial.suggest_float(<span class="st">"r"</span>, <span class="fl">1e-5</span>, <span class="fl">1e-1</span>, log<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (x <span class="op">-</span> <span class="dv">2</span>)<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> <span class="bu">abs</span>(np.log10(r) <span class="op">+</span> <span class="dv">3</span>)</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>toy_study <span class="op">=</span> optuna.create_study(direction<span class="op">=</span><span class="st">"minimize"</span>, sampler<span class="op">=</span>optuna.samplers.TPESampler(seed<span class="op">=</span>SEED))</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>toy_study.optimize(toy_objective, n_trials<span class="op">=</span><span class="dv">40</span>)</span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"best value"</span>, <span class="bu">round</span>(toy_study.best_value, <span class="dv">3</span>), <span class="st">"| best settings"</span>, toy_study.best_params)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="a-small-network-tuned-with-optuna" class="level3">
+<h3 class="anchored" data-anchor-id="a-small-network-tuned-with-optuna">A small network tuned with Optuna</h3>
+<p>The second example tunes a real network on the three toy groups from the section on maps. The objective builds a network with the proposed settings, trains it and returns the validation score. The task for the project data has the same form.</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>toy_x, toy_y <span class="op">=</span> torch.tensor(toy, dtype<span class="op">=</span>torch.float32), torch.tensor(toy_label)</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>order <span class="op">=</span> np.random.default_rng(SEED).permutation(<span class="dv">240</span>)</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>toy_train, toy_val <span class="op">=</span> order[:<span class="dv">160</span>], order[<span class="dv">160</span>:]</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> network_objective(trial):</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>    width <span class="op">=</span> trial.suggest_categorical(<span class="st">"width"</span>, [<span class="dv">2</span>, <span class="dv">8</span>, <span class="dv">32</span>])</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>    learning_rate <span class="op">=</span> trial.suggest_float(<span class="st">"learning_rate"</span>, <span class="fl">1e-4</span>, <span class="fl">1e-1</span>, log<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>    torch.manual_seed(SEED)                                <span class="co"># every trial starts from the same random state</span></span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    network <span class="op">=</span> nn.Sequential(nn.Linear(<span class="dv">10</span>, width), nn.ReLU(), nn.Linear(width, <span class="dv">3</span>))</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>    history <span class="op">=</span> train_network(network, toy_x, toy_y, toy_train, toy_val, epochs<span class="op">=</span><span class="dv">5</span>, learning_rate<span class="op">=</span>learning_rate)</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> history[<span class="st">"validation score"</span>].<span class="bu">max</span>()</span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>toy_study <span class="op">=</span> optuna.create_study(direction<span class="op">=</span><span class="st">"maximize"</span>, sampler<span class="op">=</span>optuna.samplers.TPESampler(seed<span class="op">=</span>SEED))</span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>toy_study.optimize(network_objective, n_trials<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>trials <span class="op">=</span> toy_study.trials_dataframe()[[<span class="st">"number"</span>, <span class="st">"params_width"</span>, <span class="st">"params_learning_rate"</span>, <span class="st">"value"</span>]]</span>
+<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>display(trials.sort_values(<span class="st">"value"</span>, ascending<span class="op">=</span><span class="va">False</span>).head(<span class="dv">4</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="hints-for-the-search" class="level3">
+<h3 class="anchored" data-anchor-id="hints-for-the-search">Hints for the search</h3>
+<ul>
+<li>Begin with three trials to see that the code runs. Then increase the number.</li>
+<li>Search the learning rate on a logarithmic scale. It is usually the most important setting.</li>
+<li>If the best value lies at the edge of a range, extend the range and search again.</li>
+<li>Train briefly inside the objective and longer once, with the best settings.</li>
+<li>Compare the best score with the score before the search. A gain smaller than the uncertainty of the score is no evidence of improvement, and this is a valid result.</li>
+<li>The score to maximise is the balanced accuracy, so the rare classes count as much as the common ones.</li>
+<li>The validation set has only 11 bright dunes and 12 dark dunes. The score is noisy, so small differences between trials mean little.</li>
+<li>Three epochs per trial are enough for a first search. The final training is longer.</li>
+</ul>
+<p>The <a href="https://optuna.readthedocs.io/en/stable/tutorial/index.html">official tutorial</a> contains more examples.</p>
+</section>
+</section>
+<section id="tasks" class="level1">
+<h1>Tasks</h1>
+<section id="task-1.-a-first-look-at-the-data" class="level2">
+<h2 class="anchored" data-anchor-id="task-1.-a-first-look-at-the-data">Task 1. A first look at the data</h2>
+<ul>
+<li>Make a table <code>counts</code> with the number of examples of every class in the three sets.</li>
+<li>Draw the mean picture of every class and compare the brightness of the classes.</li>
+<li>Compare the number of examples per class. Find the rarest one, and compute the accuracy of a network that always answers with the most common class.</li>
+</ul>
+<p>[Describe two observations that could matter for a classifier.]</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># </span><span class="al">TODO</span><span class="co"> Task 1</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>counts <span class="op">=</span> <span class="va">None</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="co"># counts = pd.DataFrame({name: np.bincount(y[rows], minlength=len(classes))</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co">#                        for name, rows in {"training": ..., "validation": ..., "test": ...}.items()}, index=classes)</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Then draw your figure.</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> ready(<span class="st">"counts"</span>):</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> counts.shape <span class="op">==</span> (<span class="bu">len</span>(classes), <span class="dv">3</span>) <span class="kw">and</span> counts.to_numpy().<span class="bu">sum</span>() <span class="op">==</span> <span class="bu">len</span>(train) <span class="op">+</span> <span class="bu">len</span>(val) <span class="op">+</span> <span class="bu">len</span>(test)</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Task 1 checks passed"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="task-2.-three-maps-and-a-prediction" class="level2">
+<h2 class="anchored" data-anchor-id="task-2.-three-maps-and-a-prediction">Task 2. Three maps and a prediction</h2>
+<p>The next cell chooses at most 3,000 training examples and prepares the array <code>vectors</code>, with one row per example. The pictures are reduced to 16 by 16 pixels and then to 50 numbers with PCA, which makes t-SNE and UMAP faster.</p>
+<ul>
+<li>Compute a map with each of the three methods and store them in the dictionary <code>maps</code> under the names <code>"PCA"</code>, <code>"t-SNE"</code> and <code>"UMAP"</code>. Draw them side by side, coloured by class.</li>
+<li>Repeat t-SNE and UMAP with a much smaller number of neighbours, for example 5. Describe what changes and what stays.</li>
+<li>Before any training, write down which two classes a network will confuse most often and which class will be easiest. You will test this prediction in Task 5.</li>
+</ul>
+<p>[Describe the maps, the effect of the setting, and your prediction with a reason.]</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(SEED)</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>chosen <span class="op">=</span> rng.permutation(train)[:<span class="dv">3000</span>]</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>small <span class="op">=</span> images[chosen].reshape(<span class="bu">len</span>(chosen), <span class="dv">16</span>, <span class="dv">4</span>, <span class="dv">16</span>, <span class="dv">4</span>, <span class="op">-</span><span class="dv">1</span>).mean(axis<span class="op">=</span>(<span class="dv">2</span>, <span class="dv">4</span>))      <span class="co"># mean of each 4 x 4 block</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>flat <span class="op">=</span> StandardScaler().fit_transform(small.reshape(<span class="bu">len</span>(chosen), <span class="op">-</span><span class="dv">1</span>))</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>vectors, vector_label <span class="op">=</span> PCA(n_components<span class="op">=</span><span class="dv">50</span>, random_state<span class="op">=</span>SEED).fit_transform(flat), y[chosen]</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"flattened pictures"</span>, flat.shape, <span class="st">"| vectors"</span>, vectors.shape)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co"># </span><span class="al">TODO</span><span class="co"> Task 2</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>maps <span class="op">=</span> <span class="va">None</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="co"># maps = {"PCA": PCA(n_components=2).fit_transform(vectors),</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="co">#         "t-SNE": TSNE(perplexity=..., random_state=SEED).fit_transform(...),</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="co">#         "UMAP": umap.UMAP(n_neighbors=..., random_state=SEED).fit_transform(...)}</span></span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="co"># fig, axes = plt.subplots(1, 3, figsize=(14, 4.4), layout="constrained")</span></span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a><span class="co"># draw_map(axes[0], maps["PCA"], vector_label, classes, "PCA")</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> ready(<span class="st">"maps"</span>):</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">set</span>(maps) <span class="op">==</span> {<span class="st">"PCA"</span>, <span class="st">"t-SNE"</span>, <span class="st">"UMAP"</span>}</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">all</span>(np.shape(xy) <span class="op">==</span> (<span class="bu">len</span>(chosen), <span class="dv">2</span>) <span class="kw">and</span> np.isfinite(xy).<span class="bu">all</span>() <span class="cf">for</span> xy <span class="kw">in</span> maps.values())</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Task 2 checks passed"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="task-3.-two-networks" class="level2">
+<h2 class="anchored" data-anchor-id="task-3.-two-networks">Task 3. Two networks</h2>
+<p>Write two functions, <code>build_first</code> and <code>build_second</code>, that return a new network. Both take the width and the dropout as arguments, so that Task 4 can change them. The first network has two convolution blocks and the second has four. The function <code>block</code> is given.</p>
+<ul>
+<li>Print the table of layers of both networks with <code>torchinfo.summary</code>, and state their numbers of adjustable weights.</li>
+<li>Draw both architectures side by side with <code>draw_network</code> or another tool, and save the figure as <code>fig_architecture.pdf</code> for your report.</li>
+<li>Train both with <code>train_network</code>, 15 epochs and a learning rate of 0.001. Keep the networks in <code>networks</code> and the returned tables in <code>histories</code>.</li>
+<li>Draw the training loss and the validation loss of each network against the epoch.</li>
+</ul>
+<p>[Explain the training loop in your own words. Then describe the learning curves. Say where overfitting begins, if it does.]</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># </span><span class="al">TODO</span><span class="co"> Task 3</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>CHANNELS <span class="op">=</span> inputs.shape[<span class="dv">1</span>]</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> block(before, after):</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Convolution, normalisation of the batch, ReLU and pooling. The picture becomes two times smaller."""</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [nn.Conv2d(before, after, <span class="dv">3</span>, padding<span class="op">=</span><span class="dv">1</span>), nn.BatchNorm2d(after), nn.ReLU(), nn.MaxPool2d(<span class="dv">2</span>)]</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>build_first, build_second <span class="op">=</span> <span class="va">None</span>, <span class="va">None</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a><span class="co"># def build_first(width=16, dropout=0.0):                 # two blocks, then nn.AdaptiveAvgPool2d(4)</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a><span class="co">#     return nn.Sequential(...)</span></span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a><span class="co"># def build_second(width=16, dropout=0.0):                 # four blocks, the picture shrinks from 64 to 4</span></span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a><span class="co">#     return nn.Sequential(*block(CHANNELS, width), *block(width, 2 * width), ..., nn.Flatten(),</span></span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a><span class="co">#                          nn.Dropout(dropout), nn.Linear(4 * width * 4 * 4, len(classes)))</span></span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a>networks, histories <span class="op">=</span> <span class="va">None</span>, <span class="va">None</span></span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a><span class="co"># torch.manual_seed(SEED)</span></span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a><span class="co"># networks = {"Small CNN": build_first(), "Deeper CNN": build_second()}</span></span>
+<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a><span class="co"># fig, axes = plt.subplots(1, 2, figsize=(12, 4.2), layout="constrained")</span></span>
+<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a><span class="co"># draw_network(axes[0], networks["Small CNN"], tuple(inputs.shape[1:]), "Small CNN")</span></span>
+<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a><span class="co"># ...</span></span>
+<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a><span class="co"># fig.savefig("fig_architecture.pdf", dpi=300)</span></span>
+<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a><span class="co"># histories = {name: train_network(network, inputs, targets, train, val, epochs=15, learning_rate=1e-3)</span></span>
+<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a><span class="co">#              for name, network in networks.items()}</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> ready(<span class="st">"build_first"</span>, <span class="st">"build_second"</span>, <span class="st">"networks"</span>, <span class="st">"histories"</span>):</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">len</span>(networks) <span class="op">==</span> <span class="bu">len</span>(histories) <span class="op">==</span> <span class="dv">2</span></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> Path(<span class="st">"fig_architecture.pdf"</span>).exists(), <span class="st">"save the drawing of the two architectures as fig_architecture.pdf"</span></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> network <span class="kw">in</span> networks.values():</span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> np.allclose(predict(network, inputs[val[:<span class="dv">5</span>]]).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>), <span class="dv">1</span>, atol<span class="op">=</span><span class="fl">1e-5</span>)</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> predict(network, inputs[val[:<span class="dv">5</span>]]).shape <span class="op">==</span> (<span class="dv">5</span>, <span class="bu">len</span>(classes))</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Task 3 checks passed"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="task-4.-search-for-better-settings" class="level2">
+<h2 class="anchored" data-anchor-id="task-4.-search-for-better-settings">Task 4. Search for better settings</h2>
+<ul>
+<li>Write an <code>objective</code> that suggests a width, a dropout and a learning rate, trains a network for 3 epochs and returns its best validation score. The search can take about ten minutes on a laptop.</li>
+<li>Run one study per network with at least 15 trials each. Store them in <code>studies</code>.</li>
+<li>Train each network once more with its best settings for 15 epochs and store the results in <code>tuned</code>.</li>
+<li>Make a table with the validation scores before and after the search. For each study, draw the score of every trial against the learning rate.</li>
+</ul>
+<p>Use the training and validation sets only.</p>
+<p>[State which setting mattered most, whether the search helped, and whether the gain is larger than the uncertainty of the score.]</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># </span><span class="al">TODO</span><span class="co"> Task 4</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>studies, tuned <span class="op">=</span> <span class="va">None</span>, <span class="va">None</span></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a><span class="co"># def search(build, widths):</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a><span class="co">#     def objective(trial):</span></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a><span class="co">#         width = trial.suggest_categorical("width", widths)</span></span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a><span class="co">#         dropout = trial.suggest_float("dropout", 0.0, 0.5)</span></span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a><span class="co">#         learning_rate = trial.suggest_float("learning_rate", 1e-4, 1e-2, log=True)</span></span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a><span class="co">#         torch.manual_seed(SEED)</span></span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a><span class="co">#         history = train_network(build(width, dropout), ...)</span></span>
+<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a><span class="co">#         return history["validation score"].max()</span></span>
+<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a><span class="co">#     study = optuna.create_study(direction="maximize", sampler=optuna.samplers.TPESampler(seed=SEED))</span></span>
+<span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a><span class="co">#     study.optimize(objective, n_trials=15)</span></span>
+<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a><span class="co">#     return study</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> ready(<span class="st">"studies"</span>, <span class="st">"tuned"</span>):</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">len</span>(studies) <span class="op">==</span> <span class="bu">len</span>(tuned) <span class="op">==</span> <span class="dv">2</span> <span class="kw">and</span> <span class="bu">all</span>(<span class="bu">len</span>(s.trials) <span class="op">&gt;=</span> <span class="dv">15</span> <span class="cf">for</span> s <span class="kw">in</span> studies.values())</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">all</span>({<span class="st">"width"</span>, <span class="st">"dropout"</span>, <span class="st">"learning_rate"</span>} <span class="op">&lt;=</span> <span class="bu">set</span>(s.best_params) <span class="cf">for</span> s <span class="kw">in</span> studies.values())</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Task 4 checks passed"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="task-5.-final-comparison-on-the-test-set" class="level2">
+<h2 class="anchored" data-anchor-id="task-5.-final-comparison-on-the-test-set">Task 5. Final comparison on the test set</h2>
+<p>From now on the settings are fixed. For each of the two tuned networks, predict the classes of the test set and keep them in <code>predictions</code>.</p>
+<ul>
+<li>Report accuracy, balanced accuracy and the standard error of the accuracy.</li>
+<li>Draw the two confusion matrices side by side in percent with <code>draw_confusion</code>.</li>
+<li>Give the recall of every class for both networks.</li>
+<li>Compare the most frequent mistake with your prediction from Task 2.</li>
+</ul>
+<p>[Write a caption for the figure. Explain one frequent mistake using what you know about the landforms. State whether the difference between the networks is larger than its uncertainty.]</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># </span><span class="al">TODO</span><span class="co"> Task 5</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>predictions <span class="op">=</span> <span class="va">None</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="co"># predictions = {name: predict(network, inputs[test]).argmax(axis=1) for name, network in tuned.items()}</span></span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a><span class="co"># draw_confusion(ax, y[test], ..., title)</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> ready(<span class="st">"predictions"</span>):</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> name, answer <span class="kw">in</span> predictions.items():</span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> np.shape(answer) <span class="op">==</span> (<span class="bu">len</span>(test),)</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> (confusion_matrix(y[test], answer, labels<span class="op">=</span><span class="bu">range</span>(<span class="bu">len</span>(classes))).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>) <span class="op">==</span> np.bincount(y[test])).<span class="bu">all</span>()</span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Task 5 checks passed"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="task-6.-weights-for-the-rare-classes" class="level2">
+<h2 class="anchored" data-anchor-id="task-6.-weights-for-the-rare-classes">Task 6. Weights for the rare classes</h2>
+<p>A network trained on uneven classes pays most attention to the common ones. A simple remedy multiplies the loss of each example by a weight that depends on its class,</p>
+<p><span class="math display">\[ w_k=\frac{n}{C\,n_k}, \tag{11} \]</span></p>
+<p>where <span class="math inline">\(n\)</span> is the number of training examples, <span class="math inline">\(C\)</span> the number of classes and <span class="math inline">\(n_k\)</span> the number of examples of class <span class="math inline">\(k\)</span>. Mistakes in a rare class then cost more.</p>
+<p>Train the deeper network again with <code>class_weights</code> and its best settings. Call it <code>extra</code>. Compare the recall of every class with and without the weights.</p>
+<p>[Describe which classes gained and which lost. Look at a few spiders from the training set and from the test set, and discuss why the class is difficult.]</p>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="co"># </span><span class="al">TODO</span><span class="co"> Task 6</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>extra <span class="op">=</span> <span class="va">None</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a><span class="co"># number = np.bincount(y[train])</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a><span class="co"># weights = torch.tensor(..., dtype=torch.float32)</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a><span class="co"># extra = build_second(...)</span></span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a><span class="co"># train_network(extra, inputs, targets, train, val, epochs=15, learning_rate=..., class_weights=weights)</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div class="cell">
+<details open="">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> ready(<span class="st">"extra"</span>):</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> predict(extra, inputs[test]).shape <span class="op">==</span> (<span class="bu">len</span>(test), <span class="bu">len</span>(classes))</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Task 6 checks passed"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section>
+<section id="discussion" class="level2">
+<h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
+<p>[Answer the project question in one paragraph, with the numbers you obtained. Compare them with your prediction from Task 2. Describe one limitation and one new measurement or test that could check your conclusion. Finish with one thing that surprised you.]</p>
+</section>
+<section id="acknowledgements-and-reproducibility" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgements-and-reproducibility">Acknowledgements and reproducibility</h2>
+<p>G. Doran, E. Dunkel, S. Lu and K. Wagstaff, <a href="https://doi.org/10.5281/zenodo.4002935">Mars orbital image (HiRISE) labeled data set, version 3.2</a> (2020).</p>
+<p>[Keep the data citation and the printed software versions. Credit this starter, any course code you reused, other sources and helpful discussions.]</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  let localAlternateSentinel = 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    target: function(trigger) {
+      return trigger.previousElementSibling;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  const viewSource = window.document.getElementById('quarto-view-source') ||
+                     window.document.getElementById('quarto-code-tools-source');
+  if (viewSource) {
+    const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+    viewSource.addEventListener("click", function(e) {
+      if (sourceUrl) {
+        // rstudio viewer pane
+        if (/\bcapabilities=\b/.test(window.location)) {
+          window.open(sourceUrl);
+        } else {
+          window.location.href = sourceUrl;
+        }
+      } else {
+        const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+        modal.show();
+      }
+      return false;
+    });
+  }
+  function toggleCodeHandler(show) {
+    return function(e) {
+      const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
+      for (let i=0; i<detailsSrc.length; i++) {
+        const details = detailsSrc[i].parentElement;
+        if (show) {
+          details.open = true;
+        } else {
+          details.removeAttribute("open");
+        }
+      }
+      const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
+      const fromCls = show ? "hidden" : "unhidden";
+      const toCls = show ? "unhidden" : "hidden";
+      for (let i=0; i<cellCodeDivs.length; i++) {
+        const codeDiv = cellCodeDivs[i];
+        if (codeDiv.classList.contains(fromCls)) {
+          codeDiv.classList.remove(fromCls);
+          codeDiv.classList.add(toCls);
+        } 
+      }
+      return false;
+    }
+  }
+  const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+  if (hideAllCode) {
+    hideAllCode.addEventListener("click", toggleCodeHandler(false));
+  }
+  const showAllCode = window.document.getElementById("quarto-show-all-code");
+  if (showAllCode) {
+    showAllCode.addEventListener("click", toggleCodeHandler(true));
+  }
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../projects/P02_description.html" class="pagination-link">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">2 · Mars surface, description</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../projects/P03_description.html" class="pagination-link">
+        <span class="nav-page-text">3 · Land from space, description</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">© 2026 Marcin Płodzień</div>   
+    <div class="nav-footer-right"><a href="https://chaos.if.uj.edu.pl/marcinplodzien/">Homepage</a> · <a href="mailto:marcin.plodzien@uj.edu.pl">Email</a> · <a href="https://orcid.org/0000-0002-0835-1644">ORCID</a> · <a href="https://scholar.google.com/citations?user=eC9nCmgAAAAJ&amp;hl=en">Scholar</a> · <a href="https://github.com/MarcinPlodzien">GitHub</a></div>
+  </div>
+</footer>
+
+
+
+</body></html>

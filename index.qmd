@@ -51,6 +51,10 @@ The course is for doctoral students of physics, mathematics, chemistry, biology 
 | 14 | [Attention and Transformers](lectures/lecture-14.qmd) | word vectors and their limits, recurrent networks and LSTM, attention, queries, keys and values, positions and the causal mask, the transformer block, large language models, tools and agents, model collapse; proteins, Polish poetry, time series |
 | 15 | [Energy Landscapes, Associative Memory and Joint-Embedding Predictive Architectures](lectures/lecture-15.qmd) | energy-based models, Hopfield networks and the Hebbian rule, restoring images, modern Hopfield networks and attention, Gibbs sampling, Boltzmann machines and RBMs, universal approximation of probabilities, contrastive divergence, Langevin dynamics, JEPA, collapse and VICReg, world models, slow variables of a molecule |
 
+## Credit projects and examination {#credit}
+
+To pass the course you complete one [credit project](projects/index.qmd) and answer three [oral exam questions](exam-questions.qmd). You can choose a project on exoplanets, the surface of Mars, satellite images, cancer tissue or scientific abstracts, or propose your own. A project on particle jets is solved as an example.
+
 ## Main reading
 
 - T. Heightman, M. Płodzień, *Deep Learning in Classical and Quantum Physics*, Springer (to appear, 2027), [arXiv:2508.10666](https://arxiv.org/abs/2508.10666)

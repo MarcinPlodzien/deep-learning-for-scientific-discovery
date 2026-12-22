@@ -1,0 +1,26 @@
+---
+title: "Oral exam questions"
+code-tools: false
+---
+
+We discuss your [credit project](projects/index.qmd) first. Then you answer three questions from this list in your own words. The questions follow the order of the lectures.
+
+1. What are the main paradigms of artificial intelligence (AI)? Where does today's mainstream AI, such as ChatGPT, fit among them?
+2. What does it mean to learn from data? How does deep learning differ from other machine learning methods?
+3. What does the universal approximation theorem say about neural networks, and what does it not guarantee?
+4. Describe the steps of a deep learning project, from defining the task to testing the model. What happens during one epoch of training?
+5. Which loss function would you choose for regression, and which for classification? Why?
+6. How can you recognise that a network is overfitting?
+7. What does a convolutional filter do, and what is trained in a convolutional neural network (CNN)? Why do CNNs usually work better on images than a multilayer perceptron (MLP)?
+8. How do PCA, t-SNE and autoencoders represent data in fewer dimensions?
+9. What is anomaly detection? How can an autoencoder find unusual observations, such as abnormal cells?
+10. How does a variational autoencoder generate new images?
+11. What is the goal of time series forecasting? Compare linear models (AR, MA, ARMA), the nonlinear NVAR model and neural networks. Why do we embed a series in a higher-dimensional space?
+12. How does reinforcement learning (RL) differ from supervised and unsupervised learning, and what are its main elements? What do the state-value and action-value functions tell us, and how do the Bellman equations and Q-learning use them?
+13. How can you represent a document as a vector, using bag of words or TF–IDF?
+14. How can you find the main topics in a collection of scientific abstracts?
+15. How does word2vec learn word vectors? Why do words used in similar contexts get similar vectors?
+16. How does self-attention let a transformer use the context of a word?
+17. What is a large language model, and how is it trained? What turns it into an agent?
+
+[Oral exam questions (PDF)](projects/oral_questions.pdf){.btn .btn-outline-primary}

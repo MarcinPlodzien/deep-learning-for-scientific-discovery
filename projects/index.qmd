@@ -1,0 +1,68 @@
+---
+title: "Credit projects"
+toc: true
+code-tools: false
+---
+
+Project 4 is a **solved example**. Its [notebook](P04_example_solution.ipynb) and its [report](P04_example_report.pdf) show what we expect. Choose one of the other five projects and work on it individually. Several students may choose the same topic. Send the lecturer an email with your choice before you begin. You may also propose a project on data from your own research. It follows the same six steps and has the number 00.
+
+All projects follow the same path. You explore the data, draw maps with PCA, t-SNE and UMAP, train two neural networks, tune them with Optuna, test them once and carry out one small experiment of your own. A laptop without a graphics card is sufficient.
+
+## The projects
+
+| | Project | Field and data | Notebooks | Download |
+|---|---|---|---|---|
+| 01 | **Exoplanets in the Kepler data**<br>Which dips in the light of a star are caused by a planet? | Astronomy, table | [Description](P01_description.ipynb) · [Starter](P01_starter.ipynb) · [Open starter in Colab](https://colab.research.google.com/github/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P01_starter.ipynb) | [Notebooks (ZIP)](P01_notebooks.zip) · [Data](https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery/raw/main/projects/P01_data.csv) · [Brief (PDF)](P01_brief.pdf) |
+| 02 | **Landforms on the surface of Mars**<br>Which landforms can a network recognise, and what happens to the rare ones? | Planetary science, images | [Description](P02_description.ipynb) · [Starter](P02_starter.ipynb) · [Open starter in Colab](https://colab.research.google.com/github/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P02_starter.ipynb) | [Notebooks (ZIP)](P02_notebooks.zip) · [Data](https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery/raw/main/projects/P02_data.npz) · [Brief (PDF)](P02_brief.pdf) |
+| 03 | **Land cover in satellite images**<br>What does a convolutional network see that a perceptron misses? | Earth science, images | [Description](P03_description.ipynb) · [Starter](P03_starter.ipynb) · [Open starter in Colab](https://colab.research.google.com/github/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P03_starter.ipynb) | [Notebooks (ZIP)](P03_notebooks.zip) · [Data](https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery/raw/main/projects/P03_data.npz) · [Brief (PDF)](P03_brief.pdf) |
+| 04 | **Particle jets at the Large Hadron Collider**<br>**Solved example.** Which particle started the jet? | Physics, table | [Description](P04_description.ipynb) · [Solved notebook](P04_example_solution.ipynb) · [Open in Colab](https://colab.research.google.com/github/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P04_example_solution.ipynb) | [Example report (PDF)](P04_example_report.pdf) · [Example files (ZIP)](P04_example.zip) · [Data](https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery/raw/main/projects/P04_data.csv) |
+| 05 | **Tissue types in colorectal cancer**<br>Does a network recognise tissue by its colour or by its texture? | Biology and medicine, images | [Description](P05_description.ipynb) · [Starter](P05_starter.ipynb) · [Open starter in Colab](https://colab.research.google.com/github/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P05_starter.ipynb) | [Notebooks (ZIP)](P05_notebooks.zip) · [Data](https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery/raw/main/projects/P05_data.npz) · [Brief (PDF)](P05_brief.pdf) |
+| 06 | **Fields of science in the words of abstracts**<br>Are learned word vectors enough to recognise the field of an article? | Language, table with text | [Description](P06_description.ipynb) · [Starter](P06_starter.ipynb) · [Open starter in Colab](https://colab.research.google.com/github/MarcinPlodzien/deep-learning-for-scientific-discovery/blob/main/projects/P06_starter.ipynb) | [Notebooks (ZIP)](P06_notebooks.zip) · [Data](https://github.com/MarcinPlodzien/deep-learning-for-scientific-discovery/raw/main/projects/P06_data.csv) · [Brief (PDF)](P06_brief.pdf) |
+
+: {tbl-colwidths="[4,34,16,24,22]"}
+
+Read the description first. It explains the goal, the data, what we expect and the six tasks. Then work in the starter notebook, which introduces every method with a small example. The starter downloads its data automatically.
+
+## What we expect
+
+1. The question in your own words.
+2. A description of the data with one figure.
+3. Three maps, coloured by class, and a written prediction of the most frequent mistake.
+4. Two different architectures, described by their layers and numbers of weights and shown in a figure, with their training and validation curves.
+5. A search for good settings with Optuna, and a comment on whether it helped.
+6. One final test with accuracy, its standard error, the recall of every class and two confusion matrices in percent.
+7. Your own small experiment, described in Task 6.
+8. A discussion with one mistake explained, one limitation and one idea for a further test.
+9. A short report in the LaTeX template.
+
+A high score of the network is not required. An unexpected result that is well explained is as good as an expected one.
+
+## The report
+
+The report has three to five pages and the form of a short scientific article. Every number and figure in it comes from your notebook. A figure shows both architectures, and equations state the loss function and the algorithm that minimises it. The template lists the required content of each section.
+
+[LaTeX template (ZIP)](report_template.zip){.btn .btn-primary} [Preview (PDF)](report_template.pdf){.btn .btn-outline-primary} [Student guide (PDF)](student_guide.pdf){.btn .btn-outline-primary}
+
+The [example report](P04_example_report.pdf) shows a finished one. The ZIP file can be opened directly in Overleaf with *New project*, *Upload project*.
+
+## Upload and file names
+
+Everyone uploads **one ZIP file**. The upload page asks for a password, which you receive from the lecturer. Bobby the Builder, who chose Project 03, sends `PROJECT_03_BUILDER_BOBBY.zip`, which contains
+
+| File | Name inside the ZIP |
+|---|---|
+| notebook, with all cells run in order and the outputs saved | `PROJECT_03_BUILDER_BOBBY.ipynb` |
+| report | `PROJECT_03_BUILDER_BOBBY.pdf` |
+| folder with the sources of the report (`.tex`, `.bib` and figures) | `PROJECT_03_BUILDER_BOBBY_report` |
+
+- Use capital letters and the order project number, surname, first name, separated by underscores.
+- Write no Polish letters and no spaces. Łukasz Żak writes `ZAK_LUKASZ`.
+- For a corrected version add `_v2` to the name of the ZIP file, for example `PROJECT_03_BUILDER_BOBBY_v2.zip`.
+- A project on your own topic has the number `00`. Bobby the Builder then sends `PROJECT_00_BUILDER_BOBBY.zip`, with the same number in the names inside.
+- Do not include the data file.
+
+[Upload your ZIP file](https://www.dropbox.com/request/kcxwubloocla3i3844at){.btn .btn-primary}
+
+## Oral examination
+
+At the examination you show one figure from your project, explain one decision you made and answer three questions from the [list of oral exam questions](../exam-questions.qmd).
