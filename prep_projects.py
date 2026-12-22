@@ -134,7 +134,7 @@ Everyone uploads **one ZIP file**. The upload page asks for a password, which yo
 
 ## Oral examination
 
-At the examination you show one figure from your project, explain one decision you made and answer three questions from the [list of oral exam questions](../exam-questions.qmd).
+At the examination you show one figure from your project, explain one decision you made and answer three questions, which you draw from the [list of oral exam questions](../exam-questions.qmd).
 ''')
 tex = (source / "oral_exam/questions.tex").read_text()
 questions = [q.replace("--", "–").replace("~", " ") for q in re.findall(r"\\newcommand\{\\q\w\}\{(.*)\}\s*$", tex, re.M)]
@@ -144,7 +144,15 @@ title: "Oral exam questions"
 code-tools: false
 ---
 
-We discuss your [credit project](projects/index.qmd) first. Then you answer three questions from this list in your own words. The questions follow the order of the lectures.
+We discuss your [credit project](projects/index.qmd) first. Then you draw three questions from this list, one from each part, and answer them in your own words.
+
+- **Part 1**, questions 1 to 6: basics of artificial intelligence, data, training and overfitting.
+- **Part 2**, questions 7 to 12: convolutional networks, dimensionality reduction, anomaly detection, autoencoders, time series and reinforcement learning.
+- **Part 3**, questions 13 to 17: text, word vectors, attention and language models.
+
+You may exchange one question once. You then draw another question from the same part.
+
+## Questions
 
 ''' + "\n".join(f"{i}. {q}" for i, q in enumerate(questions, 1)) + '''
 

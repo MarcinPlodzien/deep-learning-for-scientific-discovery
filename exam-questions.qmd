@@ -3,7 +3,15 @@ title: "Oral exam questions"
 code-tools: false
 ---
 
-We discuss your [credit project](projects/index.qmd) first. Then you answer three questions from this list in your own words. The questions follow the order of the lectures.
+We discuss your [credit project](projects/index.qmd) first. Then you draw three questions from this list, one from each part, and answer them in your own words.
+
+- **Part 1**, questions 1 to 6: basics of artificial intelligence, data, training and overfitting.
+- **Part 2**, questions 7 to 12: convolutional networks, dimensionality reduction, anomaly detection, autoencoders, time series and reinforcement learning.
+- **Part 3**, questions 13 to 17: text, word vectors, attention and language models.
+
+You may exchange one question once. You then draw another question from the same part.
+
+## Questions
 
 1. What are the main paradigms of artificial intelligence (AI)? Where does today's mainstream AI, such as ChatGPT, fit among them?
 2. What does it mean to learn from data? How does deep learning differ from other machine learning methods?

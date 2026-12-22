@@ -69,4 +69,4 @@ Everyone uploads **one ZIP file**. The upload page asks for a password, which yo
 
 ## Oral examination
 
-At the examination you show one figure from your project, explain one decision you made and answer three questions from the [list of oral exam questions](../exam-questions.qmd).
+At the examination you show one figure from your project, explain one decision you made and answer three questions, which you draw from the [list of oral exam questions](../exam-questions.qmd).

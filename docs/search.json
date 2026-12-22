@@ -18,7 +18,7 @@
     "href": "exam-questions.html",
     "title": "Oral exam questions",
     "section": "",
-    "text": "We discuss your credit project first. Then you answer three questions from this list in your own words. The questions follow the order of the lectures.\n\nWhat are the main paradigms of artificial intelligence (AI)? Where does today’s mainstream AI, such as ChatGPT, fit among them?\nWhat does it mean to learn from data? How does deep learning differ from other machine learning methods?\nWhat does the universal approximation theorem say about neural networks, and what does it not guarantee?\nDescribe the steps of a deep learning project, from defining the task to testing the model. What happens during one epoch of training?\nWhich loss function would you choose for regression, and which for classification? Why?\nHow can you recognise that a network is overfitting?\nWhat does a convolutional filter do, and what is trained in a convolutional neural network (CNN)? Why do CNNs usually work better on images than a multilayer perceptron (MLP)?\nHow do PCA, t-SNE and autoencoders represent data in fewer dimensions?\nWhat is anomaly detection? How can an autoencoder find unusual observations, such as abnormal cells?\nHow does a variational autoencoder generate new images?\nWhat is the goal of time series forecasting? Compare linear models (AR, MA, ARMA), the nonlinear NVAR model and neural networks. Why do we embed a series in a higher-dimensional space?\nHow does reinforcement learning (RL) differ from supervised and unsupervised learning, and what are its main elements? What do the state-value and action-value functions tell us, and how do the Bellman equations and Q-learning use them?\nHow can you represent a document as a vector, using bag of words or TF–IDF?\nHow can you find the main topics in a collection of scientific abstracts?\nHow does word2vec learn word vectors? Why do words used in similar contexts get similar vectors?\nHow does self-attention let a transformer use the context of a word?\nWhat is a large language model, and how is it trained? What turns it into an agent?\n\nOral exam questions (PDF)"
+    "text": "We discuss your credit project first. Then you draw three questions from this list, one from each part, and answer them in your own words.\nYou may exchange one question once. You then draw another question from the same part."
   },
   {
     "objectID": "index.html",
@@ -389,7 +389,7 @@
     "href": "projects/index.html#oral-examination",
     "title": "Credit projects",
     "section": "Oral examination",
-    "text": "Oral examination\nAt the examination you show one figure from your project, explain one decision you made and answer three questions from the list of oral exam questions."
+    "text": "Oral examination\nAt the examination you show one figure from your project, explain one decision you made and answer three questions, which you draw from the list of oral exam questions."
   },
   {
     "objectID": "notebooks/lecture-01/lab-001-python-matplotlib-pandas.html#python-in-10-minutes",
@@ -6319,5 +6319,12 @@
     "title": "Fields of science in the words of abstracts",
     "section": "Acknowledgements and reproducibility",
     "text": "Acknowledgements and reproducibility\nThank you to arXiv for use of its open access interoperability. Word2vec: T. Mikolov and others, arXiv:1301.3781 (2013).\n[Keep the data citation and the printed software versions. Credit this starter, any course code you reused, other sources and helpful discussions.]"
+  },
+  {
+    "objectID": "exam-questions.html#questions",
+    "href": "exam-questions.html#questions",
+    "title": "Oral exam questions",
+    "section": "Questions",
+    "text": "Questions\n\nWhat are the main paradigms of artificial intelligence (AI)? Where does today’s mainstream AI, such as ChatGPT, fit among them?\nWhat does it mean to learn from data? How does deep learning differ from other machine learning methods?\nWhat does the universal approximation theorem say about neural networks, and what does it not guarantee?\nDescribe the steps of a deep learning project, from defining the task to testing the model. What happens during one epoch of training?\nWhich loss function would you choose for regression, and which for classification? Why?\nHow can you recognise that a network is overfitting?\nWhat does a convolutional filter do, and what is trained in a convolutional neural network (CNN)? Why do CNNs usually work better on images than a multilayer perceptron (MLP)?\nHow do PCA, t-SNE and autoencoders represent data in fewer dimensions?\nWhat is anomaly detection? How can an autoencoder find unusual observations, such as abnormal cells?\nHow does a variational autoencoder generate new images?\nWhat is the goal of time series forecasting? Compare linear models (AR, MA, ARMA), the nonlinear NVAR model and neural networks. Why do we embed a series in a higher-dimensional space?\nHow does reinforcement learning (RL) differ from supervised and unsupervised learning, and what are its main elements? What do the state-value and action-value functions tell us, and how do the Bellman equations and Q-learning use them?\nHow can you represent a document as a vector, using bag of words or TF–IDF?\nHow can you find the main topics in a collection of scientific abstracts?\nHow does word2vec learn word vectors? Why do words used in similar contexts get similar vectors?\nHow does self-attention let a transformer use the context of a word?\nWhat is a large language model, and how is it trained? What turns it into an agent?\n\nOral exam questions (PDF)"
   }
 ]
